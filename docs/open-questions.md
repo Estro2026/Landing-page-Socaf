@@ -13,8 +13,8 @@
 | Q09 | Privacy, CRM, thank-you, tracking; conferma 800 480110 anche per WhatsApp | copy §2 | Sviluppo/ADV | Form, sticky bar | Aperta |
 | Q10 | KPI per campagna e split PMax | brief | ADV | Nessuno sul design | Aperta |
 | Q11 | Repository `Estro2026/Landing-page-Socaf` pubblica per decisione di Sara (14/12/2026), in deroga a CLAUDE.md §3 | bootstrap | Sara | Documenti interni visibili | Chiusa |
-| Q12 | BC Novatica in versione «TEST»; nessun file Neue Haas Unica; la repo del sito è pubblica | handoff, sito | Sara/cliente | VI finale, licenze | **Aperta, bloccante per la pubblicazione** |
-| Q13 | Telefono fisso: +39 035 4876054 (VI) contro 4878054 (brochure) | VI p. 31, brochure | Cliente | Footer | Aperta |
+| Q12 | Font: file locali BC Novatica «TEST», non usabili. BC Novatica e Neue Haas Unica risultano su Adobe Fonts (web): serve un Web Project con account Creative Cloud. La repo del sito pubblica contiene i file di prova | handoff, sito, fonts.adobe.com | Sara | VI finale | **Aperta, bloccante per la pubblicazione** |
+| Q13 | Contatto landing: 800 480110 (copy lavapavimenti, anche WhatsApp). Resta solo il fisso per un eventuale footer: 035 4876054 (VI) o 4878054 (brochure); i due brief non lo riportano | brief, VI, brochure | Sara | Solo footer | Aperta (parziale) |
 | Q14 | Tipologie: brochure «Verticali», copy e brief «Piccole» + «i-mop». Idem per le altre famiglie (es. «Autonome», «Elettriche») | brochure, brief | Lucia | Sez. 04 | Aperta |
 | Q15 | Foto: origine reale o generata, modello raffigurato, diritti | Assets | Sara | Tutte | Aperta |
 | Q16 | `spazzatrice copia.webp` mostra una lavasciuga compatta, non una spazzatrice (usata anche nella card Spazzatrici del sito) | Assets, sito | Sara | Spazzatrici, sito | Aperta |
