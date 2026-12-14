@@ -12,7 +12,7 @@
 | Q08 | Contatto entro 12–24 h, ricontatto entro 48 h (copy), «pronto intervento entro 48 ore» (sito) | brief, copy, sito | Cliente | Form | Aperta |
 | Q09 | Privacy, CRM, thank-you, tracking; conferma 800 480110 anche per WhatsApp | copy §2 | Sviluppo/ADV | Form, sticky bar | Aperta |
 | Q10 | KPI per campagna e split PMax | brief | ADV | Nessuno sul design | Aperta |
-| Q11 | Repository GitHub privata da creare | bootstrap | Sara | Sincronizzazione | Aperta |
+| Q11 | Repository `Estro2026/Landing-page-Socaf` creata e collegata come `origin`, ma è pubblica: push sospeso finché non è privata (CLAUDE.md §3) | bootstrap | Sara | Sincronizzazione | Aperta |
 | Q12 | BC Novatica in versione «TEST»; nessun file Neue Haas Unica; la repo del sito è pubblica | handoff, sito | Sara/cliente | VI finale, licenze | **Aperta, bloccante per la pubblicazione** |
 | Q13 | Telefono fisso: +39 035 4876054 (VI) contro 4878054 (brochure) | VI p. 31, brochure | Cliente | Footer | Aperta |
 | Q14 | Tipologie: brochure «Verticali», copy e brief «Piccole» + «i-mop». Idem per le altre famiglie (es. «Autonome», «Elettriche») | brochure, brief | Lucia | Sez. 04 | Aperta |
