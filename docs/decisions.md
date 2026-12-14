@@ -1,0 +1,7 @@
+# Decisioni
+
+| Data | Decisione | Stato |
+|---|---|---|
+| 14/12/2026 | Progetto separato dal sito; repo del sito usata in sola lettura | APPROVATO (istruzione di Sara) |
+| 14/12/2026 | Font, documenti interni e originali fuori da Git | APPROVATO (CLAUDE.md §3) |
+| 14/12/2026 | Stack statico con generatore Node (design-system.md) | PROPOSTA |

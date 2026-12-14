@@ -1,0 +1,42 @@
+# Registro asset
+
+Nessun file è `approved`: fonte e diritti vanno confermati. Originali in `Assets/` e `Lavapavimenti/` (fuori da Git). Nessuna foto è scontornata.
+
+| File | Famiglia / uso | Dimensione | Stato / nota |
+|---|---|---|---|
+| Lavapavimenti/…/lavapavimenti.webp | Lavapavimenti uomo a bordo, ambientata | 1254×1254 | pending; risoluzione bassa per hero full width; modello da confermare |
+| macchinari/aspiratori.webp | Aspiratori | 1254×1254 | pending |
+| macchinari/idropulitrici.webp | Idropulitrici | 1254×1254 | pending |
+| macchinari/spazzatrice copia.webp | — | 1254×1254 | pending; soggetto errato (Q16) |
+| macchinari/robot.webp | Robot (fuori dalle sei landing) | 1254×1254 | pending |
+| macchinari/altri macchinari.webp | Dettaglio ruota | 1254×1254 | pending |
+| Noleggio/noleggio -1, - 2.webp | Sez. 07 noleggio, fondo chiaro / scuro | 1500×1200 | pending; include un aspiratore |
+| Usato garantito/… (2) | Sez. 07 usato | 1500×1200 | pending |
+| Detergenti…/… (3) | Lavastoviglie, consumabili | 1943×1200, 1500×1200 | pending; marchio BClean |
+| shared/assets/logo/*.svg | Logo ufficiale (colore, bianco, nero) | vettoriale | da handoff cliente |
+
+## Riutilizzabili dalla repo del sito (`references/site-socaf/assets/`)
+
+`bolla.webp` (sfera di vetro con trasparenza, 1100×1062: candidata `glass-object`), `logo/` (Bottoni, Tecno-Clean, BClean), `Bottoni.webp`, `Tecnoclean.webp`, `certificazioni/`, `STATICHE/` (foto Lavapavimenti, Idropulitrici, Spazzatrici da verificare per modello), `icone/`. Diritti e approvazione da confermare.
+
+## Mancanti
+
+- Webfont con licenza: BC Novatica (WOFF2) e Neue Haas Unica.
+- Render Liquid Glass tubolari/anelli della brochure e gradienti ufficiali (disponibile solo la sfera `bolla.webp`).
+- Foto scontornate di ogni modello (6 lavapavimenti in tabella) e per tipologia (5).
+- Immagine hero lavapavimenti ad alta risoluzione, con crop desktop e mobile.
+- Foto dei 5 settori della lavapavimenti (con operatori).
+- Lavastoviglie e lavatrici/essiccatoi: nessuna foto di macchina in `Assets/`.
+- Loghi ufficiali Bottoni e Tecno-Clean (per ora solo dalla repo del sito) e loghi delle certificazioni (nella repo c'è solo il PDF ISO 9001).
+- Numero WhatsApp autorizzato, testo privacy.
+
+## Copertura foto dei modelli in tabella (lavapavimenti, verifica sui nomi file)
+
+| Modello del copy | Nella repo del sito |
+|---|---|
+| Socaf MINI | sì (`STATICHE/…/MINI`, `images/macchine/mini.jpg`) |
+| LA 560-67 B | sì |
+| LA 511-40 BT | sì (`images/la511-40-bt-01.png`, `-02.jpg`) |
+| LA 500-30 | non trovata |
+| i-mop XL | non trovata |
+| Magna | non trovata |
