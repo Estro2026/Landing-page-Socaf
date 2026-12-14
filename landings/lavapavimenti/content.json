@@ -14,11 +14,11 @@
  "models":{"title":"Le lavapavimenti più richieste dai nostri clienti","intro":"I modelli che installiamo di più nelle aziende come la tua.","cta":"Richiedi informazioni",
   "labels":["Larghezza di lavoro","Resa oraria (fino a)","Alimentazione","Serbatoi soluzione / recupero"],
   "items":[
-   {"id":"socaf-mini","name":"Socaf MINI","type":"piccole","specs":["34 cm","680 m²/h","Batteria al litio 25,6 V","1,2 l / 1 l"],"img":"mini"},
+   {"id":"socaf-mini","name":"Socaf MINI","type":"piccole","specs":["34 cm","680 m²/h","Batteria al litio 25,6 V","1,2 l / 1 l"],"img":"mini","cut":true},
    {"id":"i-mop-xl","name":"i-mop XL","type":"i-mop","specs":["46 cm","1.800 m²/h","2 batterie 24 V, 60–70 min ciascuna","4 l / fino a 8 l"],"img":null},
    {"id":"la-500-30","name":"LA 500-30","type":"uomo-a-terra","specs":["51 cm","1.850 m²/h","24 V","30 l / 33 l"],"img":null},
    {"id":"la-511-40-bt","name":"LA 511-40 BT","type":"uomo-a-terra","specs":["51 cm","2.040 m²/h","Batteria 24 V, fino a 2 h","40 l / 40 l"],"img":"la511","cut":true},
-   {"id":"la-560-67-b","name":"LA 560-67 B","type":"uomo-a-bordo","specs":["56 cm","3.000 m²/h","24 V","67 l / 66 l"],"img":"la560"},
+   {"id":"la-560-67-b","name":"LA 560-67 B","type":"uomo-a-bordo","specs":["56 cm","3.000 m²/h","24 V","67 l / 66 l"],"img":"la560","cut":true},
    {"id":"magna","name":"Magna","type":"uomo-a-bordo","specs":["100 cm","6.300 m²/h (reale)","Batteria 36 V, fino a 7 h","190 l / 195 l"],"img":null}
   ]},
  "sectors":{"title":"Una lavapavimenti per ogni modo di lavorare","intro":"Ogni settore ha i suoi tempi e i suoi spazi. Ecco come ti aiutiamo nel tuo.",

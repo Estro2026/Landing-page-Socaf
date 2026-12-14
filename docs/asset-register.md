@@ -40,3 +40,7 @@ Nessun file è `approved`: fonte e diritti vanno confermati. Originali in `Asset
 | LA 500-30 | non trovata |
 | i-mop XL | non trovata |
 | Magna | non trovata |
+
+## Scontorni web (14/12/2026)
+
+`landings/lavapavimenti/assets/`: `mini.webp` (da `STATICHE/Lavapavimenti/Piccole/MINI/SOCAF-35.jpg`), `la560.webp` (da `STATICHE/Lavapavimenti/Uomo a bordo/LA 560-67B/SOCAF-7.jpg`). Solo rimozione dello sfondo, in locale con rembg 2.0.69 (modello isnet-general-use); sulla LA 560 cancellati a mano i residui di scaffale. Stato: `pending` (controllo grafico dei bordi).

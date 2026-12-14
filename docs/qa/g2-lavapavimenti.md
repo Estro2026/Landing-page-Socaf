@@ -13,4 +13,4 @@ Avvio: `node tools/build.js`, poi server `landing-preview` (porta 4173) → `/la
 Navigazione completa da tastiera e screen reader, audit accessibilità automatico, performance, dispositivo reale, Safari/Firefox, stato di invio fallito (`?fail`), 360 px, sezioni a 768 px una per una. Screenshot non salvati come file.
 
 ## Limiti della preview
-Mancano le foto di i-mop (tipologia), i-mop XL, LA 500-30, Magna. Due settori senza foto. MINI e LA 560-67 B con sfondo (scontorno da fare). WhatsApp senza link. Privacy senza testo né link. Font di prova.
+Mancano le foto di i-mop (tipologia), i-mop XL, LA 500-30, Magna. Due settori senza foto. Scontorni di MINI e LA 560-67 B fatti in locale, da controllare dal grafico. WhatsApp senza link. Privacy senza testo né link. Font di prova.
