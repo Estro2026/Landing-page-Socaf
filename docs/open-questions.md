@@ -20,5 +20,5 @@
 | Q16 | `spazzatrice copia.webp` mostra una lavasciuga compatta, non una spazzatrice (usata anche nella card Spazzatrici del sito) | Assets, sito | Sara | Spazzatrici, sito | Aperta |
 | Q17 | Refusi nella brochure: «passta», pannello «TBD» | brochure | Grafica | Fuori perimetro | Segnalata |
 | Q18 | Vetro liquido: in pagina c'è un nastro ritagliato dalla brochure (2809 px di larghezza, bassa risoluzione). Servono i render originali delle forme di vetro | brochure | Grafica | Tutte | Aperta |
-| Q19 | Hero mobile a tutta altezza: il form arriva dopo uno scroll (restano il pulsante in hero e la barra fissa). Confermare | feedback G3 | Sara | Tutte | Da confermare |
+| Q19 | Hero mobile: accorciata su richiesta di Sara, il form si vede nella prima schermata | feedback G3 | Sara | Tutte | Risolta |
 | Q20 | Etichette del menu e delle sezioni («Tipologie», «Modelli», «Settori», «Noleggio e usato», «FAQ»): proposta, non sono nel copy | proposta | Lucia | Tutte | Da confermare |

@@ -23,6 +23,6 @@ Token in `shared/styles/tokens.css`; componenti in `shared/components/sections.j
 
 - Header: capsula di vetro fissa, scura sulla hero e chiara sul resto; voci da `shared/content.json` → `nav`; sotto 1180 px diventa menu.
 - Vetro: ricetta del sito (`--glass-hi`, `--glass-blur`) per form, card e header; forme liquide `shared/assets/img/glass-ribbon.webp` (classe `.ribbon`) al posto della sfera.
-- Hero: 100svh, foto sfocata di fondo, macchina scontornata in primo piano, form a destra; su mobile hero a tutta altezza e form subito sotto.
+- Hero: 100svh, foto sfocata di fondo, macchina scontornata in primo piano, form a destra; su mobile hero corta, con il form che entra nella prima schermata.
 - Sezioni al vivo: settori a mosaico da bordo a bordo, formule in due metà, fascia assistenza piena. Testo delle foto in alto, in basso o a destra (`text_pos`) per non coprire la macchina.
 - Footer scuro come nel sito: contatti, voci di pagina, marchi del gruppo.
