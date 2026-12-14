@@ -4,11 +4,13 @@ Un solo sistema di landing per le campagne Google Ads. Regole in [CLAUDE.md](CLA
 
 ## Stato
 
-Fase G0 (setup e audit). Nessuna landing implementata, nessun deploy, nessun URL di preview.
+Fase G2: master lavapavimenti in preview locale, in attesa di review (G3). Nessun deploy.
+
+Avvio: `node tools/build.js`, poi `python -m http.server 4173 -d dist`.
 
 | Landing | Stato |
 |---|---|
-| lavapavimenti (master) | in attesa di brief operativo |
+| lavapavimenti (master) | in review |
 | idropulitrici, spazzatrici, aspiratori, lavastoviglie, lavatrici | in attesa di brief |
 
 ## Documenti

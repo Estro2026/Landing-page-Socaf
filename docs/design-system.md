@@ -1,4 +1,4 @@
-# Design system — PROPOSTA, non ancora congelato
+# Design system — v0 implementata, non ancora congelata
 
 La v1 si congela dopo l'approvazione del master (G3).
 
@@ -14,3 +14,7 @@ La v1 si congela dopo l'approvazione del master (G3).
 ## Token di partenza
 
 Colori: CLAUDE.md §5.1 (A). Font: `BC Novatica` / `Neue Haas Unica` con fallback di sistema marcato «non conforme» finché manca la licenza. Da valutare dal sito: `--glass`, `--vetro`, `--vetro-blur`, ombre, `--maxw: 1120px`. Da correggere: taglio 42°, contrasto su blu.
+
+## v0 implementata
+
+Token in `shared/styles/tokens.css`; componenti in `shared/components/sections.js`; contenuti comuni in `shared/content.json`; per landing `landings/<slug>/content.json` + `assets/`. Vetro: `.glass-surface` (form, usato) e `.glass-visual` (tipologie); sfera `bolla.webp` come glass object. Breakpoint 1024, 820, 640, 420. Nuova landing: aggiungere la cartella e lanciare il build.

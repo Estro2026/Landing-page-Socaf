@@ -1,0 +1,16 @@
+# QA G2 — lavapavimenti (14/12/2026, preview locale)
+
+Avvio: `node tools/build.js`, poi server `landing-preview` (porta 4173) → `/lavapavimenti/`.
+
+## Verificato
+- 1440×900 e 1280×720: form completo di pulsante nella prima schermata.
+- 768, 390, 320 px: nessuno scorrimento orizzontale.
+- 17 CTA verso il form: contesto e formula secondo BRIEF §7; dati digitati conservati.
+- Form vuoto: errori e focus sul primo campo; doppio clic: un solo `Ads_form_submit` (mock).
+- FAQ apre/chiude; BC Novatica 400 e 700 caricati; console senza errori.
+
+## Non verificato
+Navigazione completa da tastiera e screen reader, audit accessibilità automatico, performance, dispositivo reale, Safari/Firefox, stato di invio fallito (`?fail`), 360 px, sezioni a 768 px una per una. Screenshot non salvati come file.
+
+## Limiti della preview
+Mancano le foto di i-mop (tipologia), i-mop XL, LA 500-30, Magna. Due settori senza foto. MINI e LA 560-67 B con sfondo (scontorno da fare). WhatsApp senza link. Privacy senza testo né link. Font di prova.
