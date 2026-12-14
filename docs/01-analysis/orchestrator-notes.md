@@ -1,3 +1,6 @@
 # Note dell'orchestratore
 
 - Per tutti: G1 lavapavimenti svolto senza agenti. Piano in `g1-lavapavimenti.md`, in attesa di approvazione.
+- 14/12/2026 · Per ui-art-direction: applicare il feedback G3 di Sara (vetro della brochure, header/footer dal sito, hero 100vh, sezioni al vivo) in `shared/styles/sections.css`.
+- 14/12/2026 · Per image-curator: nessuna macchina coperta da box; vetri estratti dalla brochure solo come provvisori, chiedere i render originali.
+- 14/12/2026 · Per responsive-device: verificare hero 100vh e header fisso a 1440, 1280, 768, 390, 320.

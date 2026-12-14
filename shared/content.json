@@ -1,6 +1,7 @@
 {
  "phone":{"label":"800 480110","href":"tel:800480110"},
  "whatsapp":null,
+ "nav":[["tipologie","Tipologie"],["modelli","Modelli"],["settori","Settori"],["formule","Noleggio e usato"],["faq","FAQ"]],
  "trust":{"title":"Socaf, Bottoni e Tecno-Clean: un unico gruppo per la pulizia professionale","items":["Dal 1982 al fianco delle aziende","Presenti in tutto il Nord Italia","Oltre 40.000 clienti","Assistenza e pronto intervento","Certificazioni ISO 9001, ISO 14001 e ISO 45001"]},
  "assistance":{"text":"Qualunque formula scegli, ti segue l'assistenza Socaf: pronto intervento, ricambi originali e manutenzione programmata.","cta":"Parla con un consulente"},
  "footer":{"address":"Via Trieste 14, 24046 Osio Sotto (BG)","email":"info@socaf.it"}

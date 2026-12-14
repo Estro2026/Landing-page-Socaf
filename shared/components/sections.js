@@ -3,18 +3,30 @@ const e = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g
 const img = (name, alt, cls='', eager=false) => `<img class="${cls}" src="assets/${name}.webp" alt="${e(alt)}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async">`;
 const missing = label => `<div class="ph" role="img" aria-label="Foto ${e(label)} non disponibile">Foto ${e(label)} da fornire</div>`;
 const cta = (label, ctx, cls='btn') => `<a class="${cls}" href="#contatti" ${Object.entries(ctx).map(([k,v])=>`data-${k}="${e(v)}"`).join(' ')}>${e(label)}</a>`;
+// Vetro liquido: forma estratta dalla brochure V2, solo decorativa.
+const ribbon = cls => `<img class="ribbon ${cls}" src="shared/img/glass-ribbon.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">`;
+const eyebrow = (g, id) => { const n = g.nav.find(([k]) => k === id); return n ? `<p class="eyebrow">${e(n[1])}</p>` : ''; };
+const phoneIcon = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>';
 
-exports.header = g => `<header class="site-header"><div class="wrap">
-<img class="logo" src="shared/logo/socaf21-payoff-rgb.svg" alt="Socaf, soluzioni per il cleaning" width="132">
-<a class="phone" href="${g.phone.href}"><span>Chiama</span> ${g.phone.label}</a></div></header>`;
+exports.header = g => `<header class="site-header" id="top">
+<div class="hdr-shell">
+<a class="hdr-logo" href="#hero" aria-label="Socaf, soluzioni per il cleaning: torna all'inizio"><img class="logo-w" src="shared/logo/socaf21-payoff-rgb-white.svg" alt="" width="118" height="42"><img class="logo-c" src="shared/logo/socaf21-payoff-rgb.svg" alt="" width="118" height="42"></a>
+<nav class="hdr-nav" id="hdr-nav" aria-label="Sezioni della pagina"><ul>${g.nav.map(([id,l])=>`<li><a href="#${id}">${e(l)}</a></li>`).join('')}</ul></nav>
+<a class="hdr-phone" href="${g.phone.href}" aria-label="Chiama il numero verde ${g.phone.label}">${phoneIcon}<span>${g.phone.label}</span></a>
+${cta('Richiedi informazioni',{source:'header'},'btn btn-sm hdr-cta')}
+<button class="hdr-menu" type="button" aria-expanded="false" aria-controls="hdr-nav">Menu</button>
+</div></header>`;
 
 const field = (id,label,type,auto,extra='') => `<div class="field"><label for="${id}">${label} <span aria-hidden="true">*</span></label>
 <input id="${id}" name="${id}" type="${type}" autocomplete="${auto}" required aria-describedby="${id}-err" ${extra}><p class="err" id="${id}-err"></p></div>`;
 
-exports.hero = c => `<section id="hero" class="hero"><div class="hero-bg">${img(c.hero.img,c.hero.alt,'',true)}</div>
-<img class="bolla" src="shared/img/bolla.webp" alt="">
-<div class="wrap hero-grid">
-<div class="hero-copy"><h1>${e(c.hero.h1)}</h1><p>${e(c.hero.sub)}</p></div>
+exports.hero = c => `<section id="hero" class="hero"><div class="wrap hero-grid">
+<div class="hero-stage">
+<div class="hero-bg" aria-hidden="true">${img(c.hero.img,'','',true)}</div>
+${ribbon('r-hero')}${ribbon('r-hero2')}
+<div class="hero-copy"><h1>${e(c.hero.h1)}</h1><p class="sub">${e(c.hero.sub)}</p>${cta('Richiedi informazioni',{source:'hero'},'btn hero-cta')}</div>
+<figure class="hero-machine">${img(c.hero.cut,c.hero.alt,'',true)}</figure>
+</div>
 ${exports.leadForm(c)}
 </div></section>`;
 
@@ -38,49 +50,57 @@ exports.trust = g => `<section id="trust" class="trust on-red"><div class="wrap"
 <ul class="logos"><li><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf" loading="lazy"></li><li><img src="shared/logo/bottoni-bianco.svg" alt="Bottoni" loading="lazy"></li><li><img src="shared/logo/tecnoclean-bianco.svg" alt="Tecno-Clean" loading="lazy"></li></ul>
 <ul class="proofs">${g.trust.items.map(t=>`<li>${e(t)}</li>`).join('')}</ul></div></section>`;
 
-exports.types = c => `<section id="tipologie" class="types"><div class="wrap">
-<header class="head"><h2>${e(c.types.title)}</h2><p>${e(c.types.intro)}</p></header>
-<ul class="type-grid">${c.types.items.map(t=>`<li class="type-card glass-visual"><div class="media${t.cut?' cut':''}">${t.img?img(t.img,'Lavapavimenti '+t.name):missing(t.name)}</div>
+exports.types = (c,g) => `<section id="tipologie" class="types light">${ribbon('r-types-a')}${ribbon('r-types-b')}<div class="wrap">
+<header class="head reveal">${eyebrow(g,'tipologie')}<h2>${e(c.types.title)}</h2><p>${e(c.types.intro)}</p></header>
+<ul class="type-grid">${c.types.items.map(t=>`<li class="type-card glass-visual reveal"><div class="media${t.cut?' cut':''}">${t.img?img(t.img,'Lavapavimenti '+t.name):missing(t.name)}</div>
 <div class="body"><h3>${e(t.name)}</h3><p>${e(t.text)}</p><p class="tags">${e(t.tags)}</p></div></li>`).join('')}</ul>
-<p class="note">${e(c.types.note)}</p>
-${cta(c.types.cta,{source:'tipologie',request:'consultation'},'btn btn-ghost')}</div></section>`;
+<div class="types-foot reveal"><p class="note">${e(c.types.note)}</p>
+${cta(c.types.cta,{source:'tipologie',request:'consultation'},'btn btn-ghost')}</div></div></section>`;
 
-exports.models = c => { const m=c.models; const typeName = id => c.types.items.find(t=>t.id===id).name;
-return `<section id="modelli" class="models"><div class="wrap">
-<header class="head"><h2>${e(m.title)}</h2><p>${e(m.intro)}</p></header>
-<ul class="model-grid">${m.items.map(x=>`<li class="model">
+exports.models = (c,g) => { const m=c.models; const typeName = id => c.types.items.find(t=>t.id===id).name;
+return `<section id="modelli" class="models light">${ribbon('r-models')}<div class="wrap">
+<header class="head reveal">${eyebrow(g,'modelli')}<h2>${e(m.title)}</h2><p>${e(m.intro)}</p></header>
+<ul class="model-grid">${m.items.map(x=>`<li class="model glass-visual reveal">
 <div class="media${x.cut?' cut':''}">${x.img?img(x.img,x.name):missing(x.name)}</div>
-<h3>${e(x.name)}</h3><p class="kind">${e(typeName(x.type))}</p>
+<div class="model-body"><p class="kind">${e(typeName(x.type))}</p><h3>${e(x.name)}</h3>
 <dl>${x.specs.map((v,i)=>`<div><dt>${e(m.labels[i])}</dt><dd>${e(v)}</dd></div>`).join('')}</dl>
-${cta(m.cta,{source:'modello',model:x.id,type:x.type},'btn')}</li>`).join('')}</ul></div></section>`; };
+${cta(m.cta,{source:'modello',model:x.id,type:x.type},'btn')}</div></li>`).join('')}</ul></div></section>`; };
 
-exports.sectors = c => `<section id="settori" class="sectors"><div class="wrap">
-<header class="head"><h2>${e(c.sectors.title)}</h2><p>${e(c.sectors.intro)}</p></header>
-<ul class="sector-grid">${c.sectors.items.map(s=>`<li class="sector ${s.big?'big':''} ${s.img?'photo':s.style}">${s.img?img(s.img,''):''}
-<div class="body"><h3>${e(s.name)}</h3><p>${e(s.text)}</p>${cta(s.cta,{source:'settore',sector:s.id,request:s.request},'more')}</div></li>`).join('')}</ul></div></section>`;
+exports.sectors = (c,g) => `<section id="settori" class="sectors"><div class="wrap">
+<header class="head reveal">${eyebrow(g,'settori')}<h2>${e(c.sectors.title)}</h2><p>${e(c.sectors.intro)}</p></header></div>
+<ul class="sector-grid">${c.sectors.items.map(s=>`<li class="sector s-${e(s.id)} ${s.img?'photo text-'+(s.text_pos||'bottom'):s.style}">${s.img?img(s.img,''):''}${s.style==='glass'?ribbon('r-sector'):''}
+<div class="body"><h3>${e(s.name)}</h3><p>${e(s.text)}</p>${cta(s.cta,{source:'settore',sector:s.id,request:s.request},'more')}</div></li>`).join('')}</ul></section>`;
 
-exports.offers = (c,g) => { const {rental:r,used:u}=c.offers; return `<section id="formule" class="offers"><div class="wrap">
-<header class="head"><h2>${e(c.offers.title)}</h2></header>
+exports.offers = (c,g) => { const {rental:r,used:u}=c.offers; return `<section id="formule" class="offers">
+<div class="wrap offers-head">${eyebrow(g,'formule')}<h2 class="reveal">${e(c.offers.title)}</h2></div>
 <div class="offer-grid">
-<article class="offer-card on-red"><h3>${e(r.title)}</h3><p>${e(r.lead)}</p>
+<article class="offer rental on-red"><div class="offer-inner"><h3>${e(r.title)}</h3><p>${e(r.lead)}</p>
 <dl>${r.plans.map(([t,d])=>`<div><dt>${e(t)}</dt><dd>${e(d)}</dd></div>`).join('')}</dl>
-${cta(r.cta,{source:'noleggio',offer:'rental',request:'quote'},'btn btn-white')}
-<img class="product" src="assets/la511.webp" alt="" loading="lazy"></article>
-<article class="offer-card used">${img('usato','')}<div class="body glass-surface"><h3>${e(u.title)}</h3><p>${e(u.lead)}</p>
+${cta(r.cta,{source:'noleggio',offer:'rental',request:'quote'},'btn btn-white')}</div>
+<img class="product" src="assets/la511.webp" alt="" loading="lazy" decoding="async"></article>
+<article class="offer used">${img('usato','')}<div class="body glass-surface"><h3>${e(u.title)}</h3><p>${e(u.lead)}</p>
 ${cta(u.cta,{source:'usato',offer:'used',request:'availability'},'btn')}</div></article></div>
-<div class="assist"><p>${e(g.assistance.text)}</p>${cta(g.assistance.cta,{source:'assistenza',request:'assistance'},'btn btn-ghost')}</div></div></section>`; };
+<div class="assist"><div class="wrap"><p>${e(g.assistance.text)}</p>${cta(g.assistance.cta,{source:'assistenza',request:'assistance'},'btn btn-line')}</div></div></section>`; };
 
-exports.faq = c => `<section id="faq" class="faq"><div class="wrap narrow"><h2>${e(c.faq.title)}</h2>
-${c.faq.items.map(([q,a],i)=>`<div class="qa"><h3><button type="button" aria-expanded="true" aria-controls="a${i}">${e(q)}</button></h3><div class="answer" id="a${i}"><p>${e(a)}</p></div></div>`).join('')}</div></section>`;
+exports.faq = (c,g) => `<section id="faq" class="faq light">${ribbon('r-faq')}<div class="wrap faq-grid">
+<header class="head reveal">${eyebrow(g,'faq')}<h2>${e(c.faq.title)}</h2></header>
+<div class="faq-list glass-visual reveal">${c.faq.items.map(([q,a],i)=>`<div class="qa"><h3><button type="button" aria-expanded="true" aria-controls="a${i}">${e(q)}</button></h3><div class="answer" id="a${i}"><p>${e(a)}</p></div></div>`).join('')}</div></div></section>`;
 
 exports.finalCta = c => `<section id="cta-finale" class="final on-red"><div class="wrap">
-<div><h2>${e(c.finalCta.title)}</h2><p>${e(c.finalCta.text)}</p>${cta(c.finalCta.cta,{source:'cta-finale'},'btn btn-white')}</div>
-<div class="final-media"><img class="bolla" src="shared/img/bolla.webp" alt="" loading="lazy"><img class="product" src="assets/la511.webp" alt="Lavapavimenti LA 511-40 BT" loading="lazy"></div></div></section>`;
+<div class="final-copy reveal"><h2>${e(c.finalCta.title)}</h2><p>${e(c.finalCta.text)}</p>${cta(c.finalCta.cta,{source:'cta-finale'},'btn btn-white')}</div>
+<div class="final-media">${ribbon('r-final')}<img class="product" src="assets/${c.finalCta.img}.webp" alt="${e(c.finalCta.alt)}" loading="lazy" decoding="async"></div></div></section>`;
 
-exports.footer = g => `<footer class="site-footer"><div class="wrap"><img src="shared/logo/socaf21-payoff-rgb.svg" alt="Socaf" width="120" loading="lazy">
-<p>${e(g.footer.address)}<br><a href="mailto:${g.footer.email}">${g.footer.email}</a> · <a href="${g.phone.href}">${g.phone.label}</a></p></div></footer>`;
+exports.footer = g => `<footer class="site-footer"><div class="wrap">
+<div class="ft-top"><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf, soluzioni per il cleaning" width="150" height="54" loading="lazy">
+${cta('Richiedi informazioni',{source:'footer'},'btn')}</div>
+<div class="ft-cols">
+<div><h4>Contatti</h4><ul><li>Numero verde <a class="strong" href="${g.phone.href}">${g.phone.label}</a></li><li><a href="mailto:${g.footer.email}">${g.footer.email}</a></li><li>${e(g.footer.address)}</li></ul></div>
+<div><h4>In questa pagina</h4><ul>${g.nav.map(([id,l])=>`<li><a href="#${id}">${e(l)}</a></li>`).join('')}</ul></div>
+<div><h4>Il gruppo</h4><ul class="ft-logos"><li><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf" loading="lazy"></li><li><img src="shared/logo/bottoni-bianco.svg" alt="Bottoni" loading="lazy"></li><li><img src="shared/logo/tecnoclean-bianco.svg" alt="Tecno-Clean" loading="lazy"></li></ul></div>
+</div>
+<p class="ft-legal">Socaf · ${e(g.footer.address)}</p></div></footer>`;
 
 exports.stickyBar = g => `<nav class="sticky" aria-label="Contatti rapidi">
 ${cta('Richiedi informazioni',{source:'sticky'},'btn')}
-<a class="btn btn-ghost" href="${g.phone.href}">Chiama</a>
-<button class="btn btn-ghost" type="button" data-whatsapp>WhatsApp</button></nav>`;
+<a class="btn btn-glass" href="${g.phone.href}">Chiama</a>
+<button class="btn btn-glass" type="button" data-whatsapp>WhatsApp</button></nav>`;

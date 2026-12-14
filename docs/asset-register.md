@@ -44,3 +44,9 @@ Nessun file è `approved`: fonte e diritti vanno confermati. Originali in `Asset
 ## Scontorni web (14/12/2026)
 
 `landings/lavapavimenti/assets/`: `mini.webp` (da `STATICHE/Lavapavimenti/Piccole/MINI/SOCAF-35.jpg`), `la560.webp` (da `STATICHE/Lavapavimenti/Uomo a bordo/LA 560-67B/SOCAF-7.jpg`). Solo rimozione dello sfondo, in locale con rembg 2.0.69 (modello isnet-general-use); sulla LA 560 cancellati a mano i residui di scaffale. Stato: `pending` (controllo grafico dei bordi).
+
+## Review G3 (14/12/2026)
+
+- `landings/lavapavimenti/assets/hero-cut.webp`: LA 700-110R scontornata da `STATICHE/Lavapavimenti/Combinate/LA 700-110R/SOCAF-27.jpg` (rembg, solo sfondo). `pending`.
+- `shared/assets/img/glass-ribbon.webp`: nastro di vetro ritagliato dalla brochure (pagine esterne, copertina), trasparenza ricavata in locale. Provvisorio, vedi Q18.
+- `bolla.webp` non è più usata.

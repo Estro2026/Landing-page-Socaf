@@ -6,3 +6,4 @@
 | 14/12/2026 | G1 | Usare i font del sito `estro2026.github.io/Socaf` | APPROVATO (Sara) | nessuno attivato |
 | 14/12/2026 | G2 | Approvato il piano G1: procedere | APPROVATO (Sara) | nessuno attivato |
 | 14/12/2026 | G2 | Autorizzato il download di rembg e del modello per gli scontorni | APPROVATO (Sara) | nessuno attivato |
+| 14/12/2026 | G3 | Review master: liquid glass più evidente come nella brochure, al posto delle bolle gli elementi liquidi della brochure sugli sfondi chiari; header fisso con voci verso le sezioni; header e footer ispirati al sito; hero a tutta viewport e di maggiore impatto; sezioni al vivo; foto con macchine non coperte dai box; niente divisori neri tra le schede prodotto; CTA finale senza macchina nella bolla; percepito più alto, effetto wow | APPROVATO (Sara) | ui-art-direction, image-curator, responsive-device |

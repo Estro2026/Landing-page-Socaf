@@ -1,7 +1,7 @@
 {
  "slug":"lavapavimenti",
  "title":"Lavapavimenti professionali e industriali | Socaf",
- "hero":{"h1":"Lavapavimenti professionali e industriali","sub":"La lavasciuga giusta per la tua superficie: nuova, a noleggio o usata garantita, con l'assistenza Socaf in tutto il Nord Italia.","img":"hero","alt":"Lavapavimenti Socaf uomo a bordo in un magazzino"},
+ "hero":{"h1":"Lavapavimenti professionali e industriali","sub":"La lavasciuga giusta per la tua superficie: nuova, a noleggio o usata garantita, con l'assistenza Socaf in tutto il Nord Italia.","img":"hero","cut":"hero-cut","alt":"Lavapavimenti Socaf uomo a bordo"},
  "form":{"title":"Richiedi informazioni","text":"Raccontaci cosa devi pulire: un nostro consulente ti ricontatta entro 48 ore.","placeholder":"Es. magazzino di 2.000 m² in cemento, pulizia giornaliera","submit":"Invia richiesta","micro":"Preferisci parlarne? Chiama l'800 480110, anche su WhatsApp."},
  "types":{"title":"Quale lavapavimenti ti serve?","intro":"Dipende da quanto è grande la superficie, da quanti ostacoli ci sono e da quanto spesso pulisci. Parti dalla tipologia: al modello giusto pensiamo insieme.","note":"Alimentazione e autonomia cambiano da modello a modello: le trovi nella sezione 5. Quasi tutti i modelli sono a batteria; tra le piccole c'è anche una versione a cavo.","cta":"Non sai quale scegliere? Parla con un consulente",
   "items":[
@@ -23,11 +23,11 @@
   ]},
  "sectors":{"title":"Una lavapavimenti per ogni modo di lavorare","intro":"Ogni settore ha i suoi tempi e i suoi spazi. Ecco come ti aiutiamo nel tuo.",
   "items":[
-   {"id":"industria","name":"Industria","text":"Sopralluogo, demo e manutenzione programmata: puliamo i reparti senza fermare la produzione.","cta":"Richiedi un sopralluogo","request":"site_visit","img":"settore-industria","big":true},
-   {"id":"facility","name":"Imprese di pulizia e facility","text":"Macchine, noleggio, consumabili e assistenza prioritaria da un unico partner. Più efficienza, meno costi.","cta":"Richiedi una consulenza","request":"consultation","img":null,"big":true,"style":"red"},
-   {"id":"horeca","name":"HORECA","text":"Lavapavimenti compatte e i-mop facili da usare, con detergenti e consumabili dallo stesso partner.","cta":"Parla con un consulente","request":"consultation","img":"settore-horeca"},
+   {"id":"industria","name":"Industria","text":"Sopralluogo, demo e manutenzione programmata: puliamo i reparti senza fermare la produzione.","cta":"Richiedi un sopralluogo","request":"site_visit","img":"settore-industria","text_pos":"top"},
+   {"id":"facility","name":"Imprese di pulizia e facility","text":"Macchine, noleggio, consumabili e assistenza prioritaria da un unico partner. Più efficienza, meno costi.","cta":"Richiedi una consulenza","request":"consultation","img":null,"style":"red"},
+   {"id":"horeca","name":"HORECA","text":"Lavapavimenti compatte e i-mop facili da usare, con detergenti e consumabili dallo stesso partner.","cta":"Parla con un consulente","request":"consultation","img":"settore-horeca","text_pos":"right"},
    {"id":"retail-gdo","name":"Retail e GDO","text":"Pavimenti impeccabili anche in orario di apertura, con noleggio, service e assistenza rapida.","cta":"Richiedi una soluzione","request":"solution","img":null,"style":"glass"},
-   {"id":"logistica","name":"Logistica e grandi superfici","text":"Lavapavimenti uomo a bordo per pulire grandi superfici senza rallentare i carrelli.","cta":"Richiedi una demo","request":"demo","img":"settore-logistica"}
+   {"id":"logistica","name":"Logistica e grandi superfici","text":"Lavapavimenti uomo a bordo per pulire grandi superfici senza rallentare i carrelli.","cta":"Richiedi una demo","request":"demo","img":"settore-logistica","text_pos":"top"}
   ]},
  "offers":{"title":"Oltre all'acquisto, altre soluzioni per le tue esigenze",
   "rental":{"title":"Noleggio","lead":"Noleggi tutte le macchine del catalogo, senza immobilizzare capitale.","plans":[["Breve termine, da 1 giorno a 6 mesi","formazione all'uso e assistenza con materiali di consumo incluse."],["Full Rent, da 24 a 60 mesi","in più consegna e manutenzione, in un unico canone."]],"cta":"Richiedi preventivo"},
@@ -42,5 +42,5 @@
   ["Conviene comprarla, noleggiarla o prenderla usata?","Se la userai ogni giorno per anni, l'acquisto è un investimento che resta tuo. Il noleggio a breve termine, da 1 giorno a 6 mesi, copre i picchi di lavoro con formazione e assistenza incluse. Con il Full Rent a lungo termine, da 24 a 60 mesi, hai anche consegna e manutenzione in un unico canone. L'usato garantito ti fa risparmiare, con garanzia da 3 a 12 mesi."],
   ["Che assistenza è compresa?","Ti seguiamo con pronto intervento, ricambi originali e manutenzione programmata, per evitare i fermi macchina. La stessa assistenza vale anche per le macchine usate e a noleggio."]
  ]},
- "finalCta":{"title":"Più superfici pulite, in meno tempo","text":"Dicci quanto è grande la tua superficie e come la pulisci oggi. Ti proponiamo la lavapavimenti giusta, da comprare, noleggiare o prendere usata garantita.","cta":"Richiedi informazioni"}
+ "finalCta":{"title":"Più superfici pulite, in meno tempo","text":"Dicci quanto è grande la tua superficie e come la pulisci oggi. Ti proponiamo la lavapavimenti giusta, da comprare, noleggiare o prendere usata garantita.","cta":"Richiedi informazioni","img":"la511","alt":"Lavapavimenti LA 511-40 BT"}
 }

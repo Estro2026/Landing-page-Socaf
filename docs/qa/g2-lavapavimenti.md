@@ -14,3 +14,7 @@ Navigazione completa da tastiera e screen reader, audit accessibilità automatic
 
 ## Limiti della preview
 Mancano le foto di i-mop (tipologia), i-mop XL, LA 500-30, Magna. Due settori senza foto. Scontorni di MINI e LA 560-67 B fatti in locale, da controllare dal grafico. WhatsApp senza link. Privacy senza testo né link. Font di prova.
+
+## Review G3 (14/12/2026)
+Verificato: hero 100vh a 1440×900 e 1280×720 con form intero visibile; mobile 390 e tablet 768 con hero a tutta altezza; nessuno scorrimento orizzontale a 1440, 768, 390, 320; menu mobile apre e chiude; 20 pulsanti verso il form con contesto corretto; invio dimostrativo con un solo `Ads_form_submit`; console senza errori.
+Non verificato: tastiera e screen reader completi, Safari/Firefox, performance con blur su telefono reale, 360 px.

@@ -73,6 +73,33 @@ $$('.qa button').forEach(b => {
 $('[data-whatsapp]').addEventListener('click', () => { track('lead_whatsapp_click'); alert('Anteprima: numero WhatsApp da confermare.'); });
 $$('a[href^="tel:"]').forEach(a => a.addEventListener('click', () => track('lead_phone_click')));
 
+// Header: capsula scura sulla hero, chiara sul resto della pagina; menu e voce attiva.
+const header = $('.site-header'), menu = $('.hdr-menu'), nav = $('#hdr-nav');
+const hdrH = () => parseInt(getComputedStyle(document.documentElement).getPropertyValue('--hdr')) || 96;
+if ('IntersectionObserver' in window) {
+  const links = new Map($$('a', nav).map(a => [a.getAttribute('href').slice(1), a]));
+  new IntersectionObserver(([en]) => {
+    header.classList.toggle('solid', !en.isIntersecting);
+    if (en.isIntersecting) links.forEach(l => l.removeAttribute('aria-current'));
+  }, { rootMargin: `-${hdrH()}px 0px 0px 0px` }).observe($('.hero-bg'));
+  const spy = new IntersectionObserver(ens => ens.forEach(en => {
+    if (!en.isIntersecting) return;
+    links.forEach(l => l.removeAttribute('aria-current')); links.get(en.target.id).setAttribute('aria-current', 'location');
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  links.forEach((_, id) => { const s = document.getElementById(id); if (s) spy.observe(s); });
+  // Comparsa morbida delle sezioni, solo se l'utente non ha chiesto meno movimento.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('motion');
+    const rv = new IntersectionObserver(ens => ens.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); rv.unobserve(en.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    $$('.reveal').forEach(el => rv.observe(el));
+  }
+}
+const closeMenu = () => { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); };
+menu.addEventListener('click', () => { const open = !nav.classList.contains('open'); nav.classList.toggle('open', open); menu.setAttribute('aria-expanded', String(open)); });
+$$('a', nav).forEach(a => a.addEventListener('click', closeMenu));
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
+document.addEventListener('click', ev => { if (!ev.target.closest('.hdr-shell')) closeMenu(); });
+
 const bar = $('.sticky');
 const size = () => document.body.style.setProperty('--sticky', (bar.offsetHeight || 0) + 'px');
 addEventListener('resize', size); size();
