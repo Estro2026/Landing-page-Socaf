@@ -26,3 +26,4 @@
 - 15/12/2026 · Per ui-art-direction: Noleggio e Usato ora sono due card gemelle nella griglia (foto 3:2, titolo, testo, pulsante in fondo allineato); rossa per il noleggio, chiara per l'usato. Prima: campo rosso a tutta larghezza senza foto + foto con card glass sovrapposta.
 - 15/12/2026 · Per image-curator: foto noleggio = Assets/Noleggio/noleggio -1.webp (flotta Socaf su fondo chiaro, include un aspiratore), ritaglio 3:2 in landings/lavapavimenti/assets/noleggio.webp.
 - 15/12/2026 · Per ux-architect: header senza menu di navigazione (solo logo, numero verde, Richiedi informazioni); su mobile solo logo. Restano i link «In questa pagina» nel footer.
+- 15/12/2026 · Per responsive-device: fino a 820 px l header è solo il logo bianco sulla hero, senza capsula, e scorre via con la pagina (non resta fisso): le azioni restano nella barra fissa in basso. Ancore con margine 16 px.

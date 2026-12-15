@@ -31,3 +31,4 @@
 | 15/12/2026 | G3 | Numero WhatsApp: +39 378 308 1681 | APPROVATO (Sara) | frontend-reviewer |
 | 15/12/2026 | G3 | Sezione Noleggio e usato: manca un'immagine, le due parti affiancate sono poco coordinate, uniformarle | APPROVATO (Sara) | ui-art-direction, image-curator |
 | 15/12/2026 | G3 | Togliere il menu di navigazione | APPROVATO (Sara) | ux-architect |
+| 15/12/2026 | G3 | Mobile: togliere lo sfondo dell'header, lasciare solo il logo | APPROVATO (Sara) | responsive-device |

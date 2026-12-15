@@ -222,6 +222,11 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .site-header{top:8px}
  .hdr-shell{min-height:60px;padding:8px 8px 8px 18px}
  .hdr-logo img{height:34px}
+ /* Mobile: niente capsula, solo il logo bianco sulla hero; l'header scorre via con la pagina (le azioni sono nella barra fissa). */
+ .site-header{position:absolute}
+ .hdr-shell,.site-header.solid .hdr-shell{background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding-left:0;padding-right:0}
+ .solid .logo-w{display:block}.solid .logo-c{display:none}
+ html{scroll-padding-top:16px}section,.form-card{scroll-margin-top:16px}
  .hdr-cta{display:none}
  .hdr-phone{height:44px;padding:0 16px;font-size:1rem}.hdr-phone .lbl{display:none}
  .hero{display:block;min-height:0;color:var(--jet);background:linear-gradient(180deg,var(--jet) 0,var(--mist) 1px,#fff 100%)}
