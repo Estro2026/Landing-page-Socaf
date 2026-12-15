@@ -31,7 +31,7 @@ exports.hero = (c, g) => `<section id="hero" class="hero"><div class="wrap hero-
 <div class="hero-bg" aria-hidden="true">${img(c.hero.img,'','',true)}</div>
 ${ribbon('r-hero')}${ribbon('r-hero2')}
 <div class="hero-copy"><h1>${e(c.hero.h1)}</h1><p class="sub">${e(c.hero.sub)}</p>${cta('Richiedi informazioni',{source:'hero'},'btn hero-cta')}</div>
-<figure class="hero-machine">${img(c.hero.cut,c.hero.alt,'',true)}</figure>
+<figure class="hero-machine"><span class="hm">${img(c.hero.cut,c.hero.alt,'',true)}</span></figure>
 </div>
 ${exports.leadForm(c, g)}
 </div></section>`;
@@ -74,7 +74,7 @@ ${cta(m.cta,{source:'modello',model:x.id,type:x.type},'btn')}</div></li>`).join(
 
 exports.sectors = (c,g) => `<section id="settori" class="sectors light"><div class="wrap">
 <header class="head wide reveal">${eyebrow(g,'settori')}<h2 class="one-line">${e(c.sectors.title)}</h2>${c.sectors.intro?`<p>${e(c.sectors.intro)}</p>`:''}</header></div>
-<ul class="sector-grid n${c.sectors.items.length}">${c.sectors.items.map(s=>`<li class="sector s-${e(s.id)} ${s.img?'photo text-'+(s.text_pos||'bottom'):s.style}">${s.img?img(s.img,''):''}
+<ul class="sector-grid n${c.sectors.items.length}">${c.sectors.items.map(s=>`<li class="sector s-${e(s.id)} ${s.img?'photo text-'+(s.text_pos||'bottom'):s.style}"${s.pos?` style="--pos:${e(s.pos)}"`:''}>${s.img?img(s.img,''):''}
 <div class="body"><h3>${e(s.name)}</h3><p>${e(s.text)}</p>${cta(s.cta,{source:'settore',sector:s.id,request:s.request},'more')}</div></li>`).join('')}</ul></section>`;
 
 exports.offers = (c,g) => { const {rental:r,used:u}=c.offers; return `<section id="formule" class="offers light">

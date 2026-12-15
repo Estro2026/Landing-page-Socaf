@@ -62,7 +62,12 @@
     "id": "tk-506",
     "name": "TK 506",
     "type": "uomo-a-terra",
-    "specs": ["70 cm", "2.450 m²/h", "50 l", "12 V"],
+    "specs": [
+     "70 cm",
+     "2.450 m²/h",
+     "50 l",
+     "12 V"
+    ],
     "img": "tk506",
     "cut": true
    },
@@ -70,14 +75,24 @@
     "id": "tk-706",
     "name": "TK 706",
     "type": "uomo-a-terra",
-    "specs": ["90 cm", "3.150 m²/h", "65 l", "24 V"],
+    "specs": [
+     "90 cm",
+     "3.150 m²/h",
+     "65 l",
+     "24 V"
+    ],
     "img": "tk706"
    },
    {
     "id": "sp-1000",
     "name": "SP 1000",
     "type": "uomo-a-bordo",
-    "specs": ["fino a 100 cm", "5.500 m²/h", "65 l", "24 V"],
+    "specs": [
+     "fino a 100 cm",
+     "5.500 m²/h",
+     "65 l",
+     "24 V"
+    ],
     "img": "sp1000",
     "cut": true
    },
@@ -85,7 +100,12 @@
     "id": "sp-1500",
     "name": "SP 1500",
     "type": "uomo-a-bordo",
-    "specs": ["fino a 150 cm", "15.000 m²/h", "90 l", "36 V"],
+    "specs": [
+     "fino a 150 cm",
+     "15.000 m²/h",
+     "90 l",
+     "36 V"
+    ],
     "img": "sp1500",
     "cut": true
    },
@@ -94,7 +114,12 @@
     "name": "Electra 2.0",
     "type": "stradali",
     "kind": "Stradale elettrica",
-    "specs": ["fino a 253 cm", "non indicata", "2 m³", "Elettrica, oltre 8 ore di utilizzo"],
+    "specs": [
+     "fino a 253 cm",
+     "non indicata",
+     "2 m³",
+     "Elettrica, oltre 8 ore di utilizzo"
+    ],
     "img": "electra2",
     "cut": true
    }
@@ -111,7 +136,8 @@
     "cta": "Richiedi una demo",
     "request": "demo",
     "img": "settore-logistica",
-    "text_pos": "top"
+    "text_pos": "left",
+    "pos": "100% 60%"
    },
    {
     "id": "industria",
@@ -120,7 +146,8 @@
     "cta": "Richiedi un sopralluogo",
     "request": "site_visit",
     "img": "settore-industria",
-    "text_pos": "top"
+    "text_pos": "right",
+    "pos": "0 55%"
    },
    {
     "id": "piazzali-parcheggi",
@@ -129,7 +156,8 @@
     "cta": "Richiedi informazioni",
     "request": "information",
     "img": "settore-piazzali",
-    "text_pos": "right"
+    "text_pos": "right",
+    "pos": "0 75%"
    },
    {
     "id": "comuni-multiservizi",
@@ -148,8 +176,14 @@
    "title": "Noleggio",
    "lead": "Noleggi tutte le spazzatrici del catalogo, stradali comprese, senza immobilizzare capitale.",
    "plans": [
-    ["Breve termine, da 1 giorno a 6 mesi", "formazione all'uso e assistenza con materiali di consumo incluse."],
-    ["Full Rent, da 24 a 60 mesi", "in più consegna e manutenzione, in un unico canone."]
+    [
+     "Breve termine, da 1 giorno a 6 mesi",
+     "formazione all'uso e assistenza con materiali di consumo incluse."
+    ],
+    [
+     "Full Rent, da 24 a 60 mesi",
+     "in più consegna e manutenzione, in un unico canone."
+    ]
    ],
    "cta": "Richiedi preventivo"
   },
@@ -162,13 +196,34 @@
  "faq": {
   "title": "Domande frequenti",
   "items": [
-   ["Spazzatrice o lavapavimenti?", "La spazzatrice raccoglie polvere, detriti e rifiuti asciutti, anche all'esterno. La lavapavimenti lava e asciuga il pavimento. In molti magazzini servono entrambe, oppure una macchina combinata."],
-   ["Uomo a terra o uomo a bordo?", "La uomo a terra va bene per superfici piccole e medie e per gli spazi stretti. Sopra qualche migliaio di metri quadrati conviene la uomo a bordo, che copre più superficie in meno tempo."],
-   ["Si può usare all'esterno?", "Sì. Le spazzatrici uomo a terra e uomo a bordo lavorano sia dentro sia fuori. Per strade e grandi spazi pubblici ci sono le stradali."],
-   ["Batteria, elettrica o motore a scoppio?", "La batteria è silenziosa e senza emissioni, adatta agli interni. Benzina e diesel danno più autonomia all'esterno e sulle grandi superfici."],
-   ["Come si gestisce la polvere?", "Il filtro, a cartuccia o a sacco, trattiene la polvere fine e migliora l'aria dell'ambiente di lavoro."],
-   ["Conviene comprarla, noleggiarla o prenderla usata?", "Se la userai ogni giorno per anni, l'acquisto è un investimento che resta tuo. Il noleggio ti evita l'investimento iniziale: a breve termine, da 1 giorno a 6 mesi, con formazione e assistenza, oppure con il Full Rent a lungo termine, da 24 a 60 mesi, che comprende anche consegna e manutenzione. L'usato garantito ti fa risparmiare, con garanzia da 3 a 12 mesi."],
-   ["Che assistenza è compresa?", "Ti seguiamo con pronto intervento, ricambi originali e manutenzione programmata. La stessa assistenza vale anche per le macchine usate e a noleggio."]
+   [
+    "Spazzatrice o lavapavimenti?",
+    "La spazzatrice raccoglie polvere, detriti e rifiuti asciutti, anche all'esterno. La lavapavimenti lava e asciuga il pavimento. In molti magazzini servono entrambe, oppure una macchina combinata."
+   ],
+   [
+    "Uomo a terra o uomo a bordo?",
+    "La uomo a terra va bene per superfici piccole e medie e per gli spazi stretti. Sopra qualche migliaio di metri quadrati conviene la uomo a bordo, che copre più superficie in meno tempo."
+   ],
+   [
+    "Si può usare all'esterno?",
+    "Sì. Le spazzatrici uomo a terra e uomo a bordo lavorano sia dentro sia fuori. Per strade e grandi spazi pubblici ci sono le stradali."
+   ],
+   [
+    "Batteria, elettrica o motore a scoppio?",
+    "La batteria è silenziosa e senza emissioni, adatta agli interni. Benzina e diesel danno più autonomia all'esterno e sulle grandi superfici."
+   ],
+   [
+    "Come si gestisce la polvere?",
+    "Il filtro, a cartuccia o a sacco, trattiene la polvere fine e migliora l'aria dell'ambiente di lavoro."
+   ],
+   [
+    "Conviene comprarla, noleggiarla o prenderla usata?",
+    "Se la userai ogni giorno per anni, l'acquisto è un investimento che resta tuo. Il noleggio ti evita l'investimento iniziale: a breve termine, da 1 giorno a 6 mesi, con formazione e assistenza, oppure con il Full Rent a lungo termine, da 24 a 60 mesi, che comprende anche consegna e manutenzione. L'usato garantito ti fa risparmiare, con garanzia da 3 a 12 mesi."
+   ],
+   [
+    "Che assistenza è compresa?",
+    "Ti seguiamo con pronto intervento, ricambi originali e manutenzione programmata. La stessa assistenza vale anche per le macchine usate e a noleggio."
+   ]
   ]
  },
  "finalCta": {
