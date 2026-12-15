@@ -88,6 +88,9 @@ textarea{resize:vertical}
 .type-foot{display:flex;flex-direction:column;justify-content:space-between;gap:var(--gap);padding:var(--box-pad);border-radius:var(--r-l);box-shadow:0 30px 60px -36px rgba(120,0,20,.55)}
 .type-foot .note{margin:0;font:700 clamp(1.2rem,1.6vw,1.45rem)/1.35 var(--display)}
 .type-foot .btn{align-self:flex-start;white-space:normal;text-align:left}
+/* Tre tipologie: la nota diventa una fascia sotto le card */
+.type-grid.n3 .type-foot{grid-column:1/-1;flex-direction:row;align-items:center}
+.type-grid.n3 .type-foot .note{max-width:44em}.type-grid.n3 .type-foot .btn{align-self:center;flex-shrink:0}
 
 /* ---------- Modelli ---------- */
 .models{padding:var(--space) 0}
@@ -103,12 +106,17 @@ textarea{resize:vertical}
 .model dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid rgba(0,30,42,.1)}
 dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
 .model .btn{margin-top:auto;align-self:flex-start}
+/* Cinque modelli: 3+2 con la seconda riga centrata */
+.model-grid.n5{grid-template-columns:repeat(6,minmax(0,1fr))}.model-grid.n5>li{grid-column:span 2}.model-grid.n5>li:nth-child(4){grid-column:2/span 2}
 
 /* ---------- Settori: mosaico al vivo ---------- */
 .sectors{padding:var(--space) 0 0}
 .sector-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(2,minmax(380px,44vh));gap:4px}
 .sector:nth-child(1){grid-area:1/1/3/2}.sector:nth-child(2){grid-area:1/2/2/3}.sector:nth-child(3){grid-area:2/2/3/4}
 .sector:nth-child(4){grid-area:1/3/2/4}.sector:nth-child(5){grid-area:1/4/3/5}
+/* Quattro settori: verticale a sinistra, due in alto, panoramica in basso */
+.sector-grid.n4 .sector:nth-child(1){grid-area:1/1/3/2}.sector-grid.n4 .sector:nth-child(2){grid-area:1/2/2/4}
+.sector-grid.n4 .sector:nth-child(3){grid-area:2/2/3/5}.sector-grid.n4 .sector:nth-child(4){grid-area:1/4/2/5}
 .sector{position:relative;overflow:hidden;isolation:isolate;display:flex}
 .sector>img:not(.ribbon){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease)}
 .sector:hover>img:not(.ribbon){transform:scale(1.04)}
@@ -214,6 +222,9 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .trust .wrap{grid-template-columns:1fr}.logos{justify-content:flex-start}
  .model-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .type-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .model-grid.n5{grid-template-columns:repeat(2,minmax(0,1fr))}.model-grid.n5>li,.model-grid.n5>li:nth-child(4){grid-column:auto}
+ .model-grid.n5>li:last-child,.type-grid.n3 .type-card:nth-child(3){grid-column:1/-1;justify-self:center;width:calc((100% - var(--gap))/2)}
+ .type-grid.n3 .type-foot{flex-direction:column;align-items:flex-start}.type-grid.n3 .type-foot .btn{align-self:flex-start}
  .proofs{grid-template-columns:repeat(3,minmax(0,1fr))}
  .faq-grid{grid-template-columns:1fr;gap:8px}.faq .head{position:static}
 }
@@ -247,6 +258,8 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .sector-grid{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:minmax(300px,auto)}
  .sector:nth-child(1){grid-area:1/1/3/2}.sector:nth-child(5){grid-area:1/2/3/3}
  .sector:nth-child(2){grid-area:3/1/4/2}.sector:nth-child(4){grid-area:3/2/4/3}.sector:nth-child(3){grid-area:4/1/5/3;min-height:420px}
+ .sector-grid.n4 .sector:nth-child(1){grid-area:1/1/3/2}.sector-grid.n4 .sector:nth-child(2){grid-area:1/2/2/3}
+ .sector-grid.n4 .sector:nth-child(4){grid-area:2/2/3/3}.sector-grid.n4 .sector:nth-child(3){grid-area:3/1/4/3;min-height:420px}
  .offer-grid{grid-template-columns:1fr}
  .final .wrap{grid-template-columns:1fr}
  .final-media{min-height:340px}.final-media .product{height:300px}
@@ -265,6 +278,8 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .type-grid{grid-template-columns:1fr}
  .type-card .media{height:240px}
  .model-grid{grid-template-columns:1fr}
+ .model-grid.n5{grid-template-columns:1fr}.model-grid.n5>li:last-child,.type-grid.n3 .type-card:nth-child(3){grid-column:auto;width:auto;justify-self:stretch}
+ .sector-grid.n4 .sector:nth-child(n){grid-area:auto}
  .proofs{grid-template-columns:1fr 1fr}.proofs li:last-child{grid-column:1/-1}
  .logos{gap:24px}.logos img{height:36px}
  .sector-grid{grid-template-columns:1fr;grid-auto-rows:auto}

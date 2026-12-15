@@ -63,3 +63,27 @@ Fonte: Basecamp SOCAF › MATERIALE › STATICHE › Lavapavimenti. Originali in
 | `magna.webp` (900×799, 69 KB) | Uomo a bordo/fimap_magna-base-e-plus.png | Modello Magna | pending: foto del produttore Fimap, livrea blu; confermare diritti d'uso e se esiste la versione Socaf |
 
 Altre foto nella stessa cartella, non usate: VIP 76 BT, MAXIMA 55 BT PRO, LA 511-40 BT, VIP 105, fimap MMG base, GMG combinata, LA 360-8-C, i-mop XXL.
+
+## Spazzatrici (15/12/2026)
+
+Originali: Basecamp › STATICHE › 01 Macchine › Spazzatrici, scaricati interi in `Assets/STATICHE/Spazzatrici (Basecamp)/` (357 MB, foto fino a 18 MB). Restano in locale e su Basecamp, esclusi da Git (`.gitignore`). La cartella Basecamp HOMEPAGE (Noleggio, macchinari, Usato garantito, Detergenti) contiene le stesse foto già in `Assets/`: non serviva altro. Web in `landings/spazzatrici/assets/`, script in locale (Pillow, rembg isnet-general-use per gli scontorni).
+
+| File web | Origine | Uso | Stato |
+| --- | --- | --- | --- |
+| `hero.webp` (2200×1466) | Uomo a terra/TK 306/DSC_0284.JPG | Sfondo hero (sfocato via CSS) | pending |
+| `hero-cut.webp` (1200×936) | Uomo a bordo/SP 1000.png (già scontornata) | Macchina in hero | pending |
+| `tipo-terra.webp` (900×600) | Uomo a terra/TK 706/DSC_0328.JPG | Card Uomo a terra | pending |
+| `tipo-bordo.webp` (900×600) | Uomo a bordo/SP 1300/DSCF0415.jpg | Card Uomo a bordo | pending |
+| `tipo-stradali.webp` (793×721) | Stradali/ELECTRA 2.0/socaf-electra-02-3.jpeg, scontornata | Card Stradali | pending |
+| `tk506.webp` | Uomo a terra/tk-506.png | Modello TK 506 | pending |
+| `tk706.webp` | Uomo a terra/TK 706/DSC_0268.JPG, scontornata | Modello TK 706 | pending: controllo bordi |
+| `sp1000.webp` | Uomo a bordo/SP 1000.png | Modello SP 1000 | pending |
+| `sp1500.webp` | Uomo a bordo/SP 1500 E SP 1500 SA.png | Modello SP 1500 e CTA finale | pending: il file vale per SP 1500 e SP 1500 SA |
+| `electra2.webp` (729×416) | Stradali/ELECTRA 2.0/socaf-electra-02-5.jpeg, scontornata, buchi interni chiusi | Modello Electra 2.0 | pending: originale piccolo (900 px), livrea Tenax (Q23) |
+| `settore-logistica.webp` | Uomo a terra/TK 306/DSCF0165.jpg | Settore Logistica e magazzini | pending |
+| `settore-industria.webp` | Uomo a bordo/SP 1300/DSCF0453.jpg | Settore Industria | pending |
+| `settore-piazzali.webp` | Uomo a terra/TK 706/DSC_0329.JPG | Settore Piazzali e parcheggi | pending |
+| `noleggio.webp` | Uomo a bordo/SP 1300/DSCF0369.jpg | Card Noleggio | pending |
+| `usato.webp` | Uomo a terra/TK 706/DSC_0264.JPG | Card Usato garantito | pending |
+
+Non usate: MC 250 (Kärcher), MAXWIND, ELECTRA 1.0, M10, MACRO M40/M60, PB 115-200, SW 3000, altre foto SP 1300 e TK 306. Nessuna foto ambientata delle stradali Socaf in uso.

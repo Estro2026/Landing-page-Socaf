@@ -1,0 +1,181 @@
+{
+ "slug": "spazzatrici",
+ "title": "Spazzatrici industriali per interni ed esterni | Socaf",
+ "alt_noun": "Spazzatrice",
+ "hero": {
+  "h1": "Spazzatrici industriali per interni ed esterni",
+  "sub": "Uomo a terra, uomo a bordo o stradali: scegliamo insieme la spazzatrice giusta per i tuoi spazi, dentro e fuori.",
+  "img": "hero",
+  "cut": "hero-cut",
+  "alt": "Spazzatrice Socaf uomo a bordo SP 1000"
+ },
+ "form": {
+  "title": "Richiedi informazioni",
+  "text": "Raccontaci cosa devi pulire: un nostro consulente ti ricontatta entro 48 ore.",
+  "placeholder": "Es. piazzale esterno di 5.000 m² con polvere e foglie",
+  "submit": "Invia richiesta",
+  "micro": "Preferisci parlarne? Chiama l'800 480110 o scrivici su WhatsApp al +39 378 308 1681.",
+  "phone_required": false
+ },
+ "types": {
+  "title": "Quale spazzatrice ti serve?",
+  "intro": "Dipende da quanto è grande l'area, se è interna o esterna e da che sporco devi raccogliere.",
+  "note": "Alimentazione e autonomia cambiano da modello a modello: le trovi nella sezione 5. Il filtro a cartuccia o a sacco trattiene la polvere e migliora l'aria dell'ambiente.",
+  "cta": "Non sai quale scegliere? Parla con un consulente",
+  "items": [
+   {
+    "id": "uomo-a-terra",
+    "name": "Uomo a terra",
+    "text": "Compatte e maneggevoli, per la pulizia di ogni giorno di superfici piccole e medie, dentro e fuori.",
+    "tags": "Magazzini, officine, negozi, parcheggi piccoli",
+    "img": "tipo-terra"
+   },
+   {
+    "id": "uomo-a-bordo",
+    "name": "Uomo a bordo",
+    "text": "L'operatore guida seduto e copre grandi aree interne ed esterne in meno tempo.",
+    "tags": "Logistica, industria, piazzali",
+    "img": "tipo-bordo"
+   },
+   {
+    "id": "stradali",
+    "name": "Stradali",
+    "text": "Per strade, marciapiedi e grandi spazi pubblici, in ogni stagione.",
+    "tags": "Comuni e multiservizi",
+    "img": "tipo-stradali",
+    "cut": true
+   }
+  ]
+ },
+ "models": {
+  "title": "Le spazzatrici più richieste dai nostri clienti",
+  "intro": "",
+  "cta": "Richiedi informazioni",
+  "labels": [
+   "Larghezza di lavoro",
+   "Resa oraria (fino a)",
+   "Contenitore",
+   "Alimentazione"
+  ],
+  "items": [
+   {
+    "id": "tk-506",
+    "name": "TK 506",
+    "type": "uomo-a-terra",
+    "specs": ["70 cm", "2.450 m²/h", "50 l", "12 V"],
+    "img": "tk506",
+    "cut": true
+   },
+   {
+    "id": "tk-706",
+    "name": "TK 706",
+    "type": "uomo-a-terra",
+    "specs": ["90 cm", "3.150 m²/h", "65 l", "24 V"],
+    "img": "tk706"
+   },
+   {
+    "id": "sp-1000",
+    "name": "SP 1000",
+    "type": "uomo-a-bordo",
+    "specs": ["fino a 100 cm", "5.500 m²/h", "65 l", "24 V"],
+    "img": "sp1000",
+    "cut": true
+   },
+   {
+    "id": "sp-1500",
+    "name": "SP 1500",
+    "type": "uomo-a-bordo",
+    "specs": ["fino a 150 cm", "15.000 m²/h", "90 l", "36 V"],
+    "img": "sp1500",
+    "cut": true
+   },
+   {
+    "id": "electra-2-0",
+    "name": "Electra 2.0",
+    "type": "stradali",
+    "kind": "Stradale elettrica",
+    "specs": ["fino a 253 cm", "non indicata", "2 m³", "Elettrica, oltre 8 ore di utilizzo"],
+    "img": "electra2",
+    "cut": true
+   }
+  ]
+ },
+ "sectors": {
+  "title": "Una spazzatrice per ogni spazio",
+  "intro": "",
+  "items": [
+   {
+    "id": "logistica-magazzini",
+    "name": "Logistica e magazzini",
+    "text": "Corsie e baie di carico pulite senza rallentare i carrelli, con macchine uomo a bordo per grandi superfici.",
+    "cta": "Richiedi una demo",
+    "request": "demo",
+    "img": "settore-logistica",
+    "text_pos": "top"
+   },
+   {
+    "id": "industria",
+    "name": "Industria",
+    "text": "Polvere e detriti via da reparti e piazzali, con manutenzione programmata per non fermare la produzione.",
+    "cta": "Richiedi un sopralluogo",
+    "request": "site_visit",
+    "img": "settore-industria",
+    "text_pos": "top"
+   },
+   {
+    "id": "piazzali-parcheggi",
+    "name": "Piazzali e parcheggi",
+    "text": "Spazzatrici robuste per l'esterno, che raccolgono foglie, sabbia e rifiuti in un solo passaggio.",
+    "cta": "Richiedi informazioni",
+    "request": "information",
+    "img": "settore-piazzali",
+    "text_pos": "right"
+   },
+   {
+    "id": "comuni-multiservizi",
+    "name": "Comuni e multiservizi",
+    "text": "Spazzatrici stradali per strade e marciapiedi, anche elettriche, con assistenza in tutto il Nord Italia.",
+    "cta": "Richiedi una soluzione",
+    "request": "solution",
+    "img": null,
+    "style": "red"
+   }
+  ]
+ },
+ "offers": {
+  "title": "Oltre all'acquisto, altre soluzioni per le tue esigenze",
+  "rental": {
+   "title": "Noleggio",
+   "lead": "Noleggi tutte le spazzatrici del catalogo, stradali comprese, senza immobilizzare capitale.",
+   "plans": [
+    ["Breve termine, da 1 giorno a 6 mesi", "formazione all'uso e assistenza con materiali di consumo incluse."],
+    ["Full Rent, da 24 a 60 mesi", "in più consegna e manutenzione, in un unico canone."]
+   ],
+   "cta": "Richiedi preventivo"
+  },
+  "used": {
+   "title": "Usato garantito",
+   "lead": "Risparmi senza rischi: le macchine usate sono revisionate nelle nostre officine, con garanzia da 3 a 12 mesi. Valutiamo anche la tua macchina vecchia.",
+   "cta": "Richiedi disponibilità"
+  }
+ },
+ "faq": {
+  "title": "Domande frequenti",
+  "items": [
+   ["Spazzatrice o lavapavimenti?", "La spazzatrice raccoglie polvere, detriti e rifiuti asciutti, anche all'esterno. La lavapavimenti lava e asciuga il pavimento. In molti magazzini servono entrambe, oppure una macchina combinata."],
+   ["Uomo a terra o uomo a bordo?", "La uomo a terra va bene per superfici piccole e medie e per gli spazi stretti. Sopra qualche migliaio di metri quadrati conviene la uomo a bordo, che copre più superficie in meno tempo."],
+   ["Si può usare all'esterno?", "Sì. Le spazzatrici uomo a terra e uomo a bordo lavorano sia dentro sia fuori. Per strade e grandi spazi pubblici ci sono le stradali."],
+   ["Batteria, elettrica o motore a scoppio?", "La batteria è silenziosa e senza emissioni, adatta agli interni. Benzina e diesel danno più autonomia all'esterno e sulle grandi superfici."],
+   ["Come si gestisce la polvere?", "Il filtro, a cartuccia o a sacco, trattiene la polvere fine e migliora l'aria dell'ambiente di lavoro."],
+   ["Conviene comprarla, noleggiarla o prenderla usata?", "Se la userai ogni giorno per anni, l'acquisto è un investimento che resta tuo. Il noleggio ti evita l'investimento iniziale: a breve termine, da 1 giorno a 6 mesi, con formazione e assistenza, oppure con il Full Rent a lungo termine, da 24 a 60 mesi, che comprende anche consegna e manutenzione. L'usato garantito ti fa risparmiare, con garanzia da 3 a 12 mesi."],
+   ["Che assistenza è compresa?", "Ti seguiamo con pronto intervento, ricambi originali e manutenzione programmata. La stessa assistenza vale anche per le macchine usate e a noleggio."]
+  ]
+ },
+ "finalCta": {
+  "title": "Piazzali e magazzini puliti, senza fatica",
+  "text": "Dicci quanto è grande l'area e che sporco devi raccogliere. Ti proponiamo la spazzatrice giusta, da comprare, noleggiare o prendere usata garantita.",
+  "cta": "Richiedi informazioni",
+  "img": "sp1500",
+  "alt": "Spazzatrice uomo a bordo SP 1500"
+ }
+}

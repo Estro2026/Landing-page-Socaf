@@ -10,3 +10,6 @@
 node_modules/
 dist/
 .env*
+
+# Originali Spazzatrici da Basecamp (357 MB, foto fino a 18 MB): restano su Basecamp e in locale, non in Git
+/Assets/STATICHE/Spazzatrici (Basecamp)/

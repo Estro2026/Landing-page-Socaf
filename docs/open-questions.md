@@ -23,3 +23,7 @@
 | Q19 | Hero mobile: accorciata su richiesta di Sara, il form si vede nella prima schermata | feedback G3 | Sara | Tutte | Risolta |
 | Q20 | Etichette del menu e delle sezioni («Tipologie», «Modelli», «Settori», «Noleggio e usato», «FAQ»): proposta, non sono nel copy | proposta | Lucia | Tutte | Da confermare |
 | Q21 | Serpente di vetro lungo la pagina | proposta | Sara | Tutte | Chiusa: scartato il 15/12/2026, vetro solo nella hero |
+| Q22 | Spazzatrici, form: Telefono facoltativo nel DOCX, obbligatorio nella lavapavimenti | BRIEF spazzatrici §02 | Sara / Lucia | Spazzatrici | Aperta: in anteprima facoltativo solo qui (`form.phone_required: false`) |
+| Q23 | Electra 2.0: la foto Basecamp ha marchio e livrea Tenax, il DOCX dice «tutti a marchio Socaf»; resa oraria «non indicata»; noleggio delle stradali («stradali comprese») | BRIEF spazzatrici §05, §07 | Lucia / commerciale | Spazzatrici | Aperta |
+| Q24 | FAQ spazzatrici: «la batteria è silenziosa e senza emissioni» e confronto benzina/diesel da validare; unità dei modelli da confermare sulle schede socaf.it | BRIEF spazzatrici §08 | Lucia | Spazzatrici | Aperta |
+| Q25 | Spazzatrici: la richiesta «Richiedi informazioni» dei piazzali usa `request_type=information`, valore nuovo rispetto al master | BRIEF spazzatrici §07 | ADV | Spazzatrici | Da confermare |

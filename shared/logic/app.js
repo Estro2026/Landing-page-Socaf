@@ -3,7 +3,7 @@
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const form = $('#contatti form'), N = window.LANDING, family = document.body.dataset.family;
 const state = { type: null, model: null, sector: null, request: null, source: null };
-const REQUEST = { consultation:'Consulenza', site_visit:'Sopralluogo', demo:'Demo', solution:'Soluzione', quote:'Preventivo noleggio', availability:'Disponibilità usato', assistance:'Assistenza' };
+const REQUEST = { consultation:'Consulenza', site_visit:'Sopralluogo', demo:'Demo', solution:'Soluzione', information:'Informazioni', quote:'Preventivo noleggio', availability:'Disponibilità usato', assistance:'Assistenza' };
 const events = window.mockEvents = [];
 const track = (event, extra = {}) => events.push({ event, mock: true, landing_family: family, offer_type: form.offer_type.value || null,
   model_id: state.model, type_id: state.type, sector_id: state.sector, request_type: state.request, cta_source: state.source, ...extra });
@@ -35,7 +35,7 @@ $$('a[href="#contatti"][data-source]').forEach(a => a.addEventListener('click', 
 
 const MSG = { nome:'Inserisci nome e cognome.', azienda:'Inserisci l’azienda.', email:'Inserisci un’email valida.', telefono:'Inserisci un numero di telefono.', privacy:'Il consenso è necessario.' };
 function check(el) {
-  const ok = el.checkValidity() && (el.type === 'checkbox' || el.value.trim() !== '');
+  const ok = el.checkValidity() && (el.type === 'checkbox' || !el.required || el.value.trim() !== '');
   el.setAttribute('aria-invalid', !ok); $('#' + el.id + '-err').textContent = ok ? '' : MSG[el.id];
   return ok;
 }

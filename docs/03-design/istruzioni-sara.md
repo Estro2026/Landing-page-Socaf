@@ -34,3 +34,5 @@
 | 15/12/2026 | G3 | Mobile: togliere lo sfondo dell'header, lasciare solo il logo | APPROVATO (Sara) | responsive-device |
 | 15/12/2026 | G3 | Mobile: il logo deve restare fisso | APPROVATO (Sara) | responsive-device |
 | 15/12/2026 | G3 | Mobile: il logo fisso senza sfondo si confonde troppo con lo sfondo della pagina | PROPOSTA: capsula chiara compatta solo attorno al logo (da confermare) | responsive-device, ui-art-direction |
+| 15/12/2026 | G4 | Nuova landing Spazzatrici dal brief: brief in locale e su GitHub, foto dai due link Basecamp | APPROVATO (Sara) | image-curator, ux-architect |
+| 15/12/2026 | G4 | Link di anteprima della spazzatrici diverso da quello della lavapavimenti; su GitHub le due landing non devono andare in conflitto né sovrapporsi | APPROVATO (Sara) | technical-analysis |

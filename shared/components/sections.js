@@ -18,8 +18,8 @@ exports.header = g => `<header class="site-header" id="top">
 ${cta('Richiedi informazioni',{source:'header'},'btn btn-sm hdr-cta')}
 </div></header>`;
 
-const field = (id,label,type,auto,extra='') => `<div class="field"><label for="${id}">${label} <span aria-hidden="true">*</span></label>
-<input id="${id}" name="${id}" type="${type}" autocomplete="${auto}" required aria-describedby="${id}-err" ${extra}><p class="err" id="${id}-err"></p></div>`;
+const field = (id,label,type,auto,extra='',req=true) => `<div class="field"><label for="${id}">${label}${req?' <span aria-hidden="true">*</span>':''}</label>
+<input id="${id}" name="${id}" type="${type}" autocomplete="${auto}"${req?' required':''} aria-describedby="${id}-err" ${extra}><p class="err" id="${id}-err"></p></div>`;
 
 // WhatsApp: link reale solo con numero confermato in shared/content.json; altrimenti avviso di anteprima.
 const wa = (g, label, cls = '') => g.whatsapp
@@ -41,7 +41,7 @@ exports.leadForm = (c, g) => `<div id="contatti" class="form-card glass-surface"
 <form novalidate aria-labelledby="form-title">
 <div class="context" hidden><ul></ul></div>
 <div class="row">${field('nome','Nome e cognome','text','name')}${field('azienda','Azienda','text','organization')}</div>
-<div class="row">${field('email','Email','email','email')}${field('telefono','Telefono','tel','tel','inputmode="tel"')}</div>
+<div class="row">${field('email','Email','email','email')}${field('telefono','Telefono','tel','tel','inputmode="tel"',c.form.phone_required!==false)}</div>
 <fieldset class="field offer" aria-describedby="offer-err"><legend>Tipo di richiesta <span aria-hidden="true">*</span></legend><div class="choices">
 ${[['new','Macchina nuova'],['rental','Macchina a noleggio'],['used','Macchina usata']].map(([v,l])=>`<label><input type="radio" name="offer_type" value="${v}" required><span>${l}</span></label>`).join('')}
 </div><p class="err" id="offer-err"></p></fieldset>
@@ -58,23 +58,23 @@ exports.trust = g => `<section id="trust" class="trust on-red"><div class="wrap"
 
 exports.types = (c,g) => `<section id="tipologie" class="types light"><div class="wrap">
 <header class="head wide reveal">${eyebrow(g,'tipologie')}<h2 class="one-line">${e(c.types.title)}</h2><p>${e(c.types.intro)}</p></header>
-<ul class="type-grid">${c.types.items.map(t=>`<li class="type-card glass-visual reveal"><div class="media${t.cut?' cut':''}">${t.img?img(t.img,'Lavapavimenti '+t.name):missing(t.name)}</div>
+<ul class="type-grid n${c.types.items.length}">${c.types.items.map(t=>`<li class="type-card glass-visual reveal"><div class="media${t.cut?' cut':''}">${t.img?img(t.img,(c.alt_noun||'Lavapavimenti')+' '+t.name):missing(t.name)}</div>
 <div class="body"><h3>${e(t.name)}</h3><p>${e(t.text)}</p><p class="tags">${e(t.tags)}</p></div></li>`).join('')}
 <li class="type-foot on-red reveal"><p class="note">${e(c.types.note)}</p>
 ${cta(c.types.cta,{source:'tipologie',request:'consultation'},'btn btn-white')}</li></ul></div></section>`;
 
 exports.models = (c,g) => { const m=c.models; const typeName = id => c.types.items.find(t=>t.id===id).name;
 return `<section id="modelli" class="models light"><div class="wrap">
-<header class="head reveal">${eyebrow(g,'modelli')}<h2>${e(m.title)}</h2><p>${e(m.intro)}</p></header>
-<ul class="model-grid">${m.items.map(x=>`<li class="model glass-visual reveal">
+<header class="head reveal">${eyebrow(g,'modelli')}<h2>${e(m.title)}</h2>${m.intro?`<p>${e(m.intro)}</p>`:''}</header>
+<ul class="model-grid n${m.items.length}">${m.items.map(x=>`<li class="model glass-visual reveal">
 <div class="media${x.cut?' cut':''}">${x.img?img(x.img,x.name):missing(x.name)}</div>
-<div class="model-body"><p class="kind">${e(typeName(x.type))}</p><h3>${e(x.name)}</h3>
+<div class="model-body"><p class="kind">${e(x.kind||typeName(x.type))}</p><h3>${e(x.name)}</h3>
 <dl>${x.specs.map((v,i)=>`<div><dt>${e(m.labels[i])}</dt><dd>${e(v)}</dd></div>`).join('')}</dl>
 ${cta(m.cta,{source:'modello',model:x.id,type:x.type},'btn')}</div></li>`).join('')}</ul></div></section>`; };
 
 exports.sectors = (c,g) => `<section id="settori" class="sectors light"><div class="wrap">
-<header class="head wide reveal">${eyebrow(g,'settori')}<h2 class="one-line">${e(c.sectors.title)}</h2><p>${e(c.sectors.intro)}</p></header></div>
-<ul class="sector-grid">${c.sectors.items.map(s=>`<li class="sector s-${e(s.id)} ${s.img?'photo text-'+(s.text_pos||'bottom'):s.style}">${s.img?img(s.img,''):''}
+<header class="head wide reveal">${eyebrow(g,'settori')}<h2 class="one-line">${e(c.sectors.title)}</h2>${c.sectors.intro?`<p>${e(c.sectors.intro)}</p>`:''}</header></div>
+<ul class="sector-grid n${c.sectors.items.length}">${c.sectors.items.map(s=>`<li class="sector s-${e(s.id)} ${s.img?'photo text-'+(s.text_pos||'bottom'):s.style}">${s.img?img(s.img,''):''}
 <div class="body"><h3>${e(s.name)}</h3><p>${e(s.text)}</p>${cta(s.cta,{source:'settore',sector:s.id,request:s.request},'more')}</div></li>`).join('')}</ul></section>`;
 
 exports.offers = (c,g) => { const {rental:r,used:u}=c.offers; return `<section id="formule" class="offers light">
