@@ -49,3 +49,4 @@
 | 15/12/2026 | G4 | Test C lavapavimenti: la sezione Noleggio e usato va sotto il trust, sullo stesso link di test | APPROVATO (Sara) come test | ux-architect, ui-art-direction |
 | 15/12/2026 | G4 | Test C lavapavimenti: noleggio sotto la hero, trust prima delle FAQ; lavorare su sintonia ed equilibrio dei colori delle sezioni | APPROVATO (Sara) come test | ux-architect, ui-art-direction |
 | 15/12/2026 | G4 | Test C lavapavimenti: ripristinare lo sfondo dei modelli; provare Noleggio e usato al vivo | APPROVATO (Sara) come test | ui-art-direction, responsive-device |
+| 15/12/2026 | G4 | Test C lavapavimenti: allineamento e spazio delle colonne di testo nei box Noleggio e usato come i testi della sezione Settori | APPROVATO (Sara) come test | precision-layout-qa, ui-art-direction |
