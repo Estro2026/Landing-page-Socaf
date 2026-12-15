@@ -22,3 +22,7 @@ Non verificato: tastiera e screen reader completi, Safari/Firefox, performance c
 ## Review G3, secondo giro (15/12/2026)
 Verificato con screenshot (Edge headless, `docs/qa/g3/`): 1440×900, 1280×720, 390×844. Nessuno scorrimento orizzontale a 1440, 768, 360, 320. 19 pulsanti verso il form con contesto corretto; console senza errori.
 Non verificato: Safari e Firefox (maschera sulle forme di vetro), telefono reale.
+
+## Review G3, terzo giro (15/12/2026)
+Verificato: card tipologie tutte 411×445 a 1440; padding sezioni uniforme (129,6 px a 1440); nessuno scorrimento orizzontale a 1440, 768, 360, 320; 19 pulsanti verso il form corretti; console pulita. Screenshot in `docs/qa/g3b/`.
+Non verificato: fluidità dello scorrimento con il serpente (filtri SVG) su telefono reale, Safari e Firefox.

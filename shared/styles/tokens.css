@@ -5,7 +5,7 @@
  --display:"BC Novatica",system-ui,sans-serif;
  --text:"Neue Haas Unica","Helvetica Neue",Helvetica,Arial,sans-serif;
  --r-s:10px;--r:20px;--r-l:32px;--pill:999px;
- --space:clamp(72px,9vw,140px);--pad:clamp(16px,4vw,48px);--max:1280px;
+ --page:#f4f8fb;--space:clamp(72px,9vw,140px);--gap:24px;--box-pad:clamp(20px,2.2vw,32px);--head-gap:48px;--pad:clamp(16px,4vw,48px);--max:1280px;
  --hdr:96px;
  --shadow:0 30px 70px -40px rgba(0,30,42,.5);
  /* Vetro: ricetta del sito di riferimento (bordo luminoso + riflesso interno) */

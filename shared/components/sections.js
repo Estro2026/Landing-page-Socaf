@@ -48,17 +48,17 @@ ${[['new','Macchina nuova'],['rental','Macchina a noleggio'],['used','Macchina u
 exports.trust = g => `<section id="trust" class="trust on-red"><div class="wrap">
 <h2>${e(g.trust.title)}</h2>
 <ul class="logos"><li><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf" loading="lazy"></li><li><img src="shared/logo/bottoni-bianco.svg" alt="Bottoni" loading="lazy"></li><li><img src="shared/logo/tecnoclean-bianco.svg" alt="Tecno-Clean" loading="lazy"></li></ul>
-<ul class="proofs">${g.trust.items.map(t=>`<li>${e(t)}</li>`).join('')}</ul></div></section>`;
+<ul class="proofs">${g.trust.items.map(t=>`<li class="glass-tint">${e(t)}</li>`).join('')}</ul></div></section>`;
 
-exports.types = (c,g) => `<section id="tipologie" class="types light">${ribbon('r-types')}<div class="wrap">
+exports.types = (c,g) => `<section id="tipologie" class="types light"><div class="wrap">
 <header class="head reveal">${eyebrow(g,'tipologie')}<h2>${e(c.types.title)}</h2><p>${e(c.types.intro)}</p></header>
 <ul class="type-grid">${c.types.items.map(t=>`<li class="type-card glass-visual reveal"><div class="media${t.cut?' cut':''}">${t.img?img(t.img,'Lavapavimenti '+t.name):missing(t.name)}</div>
-<div class="body"><h3>${e(t.name)}</h3><p>${e(t.text)}</p><p class="tags">${e(t.tags)}</p></div></li>`).join('')}</ul>
-<div class="types-foot reveal"><p class="note">${e(c.types.note)}</p>
-${cta(c.types.cta,{source:'tipologie',request:'consultation'},'btn btn-ghost')}</div></div></section>`;
+<div class="body"><h3>${e(t.name)}</h3><p>${e(t.text)}</p><p class="tags">${e(t.tags)}</p></div></li>`).join('')}
+<li class="type-foot on-red reveal"><p class="note">${e(c.types.note)}</p>
+${cta(c.types.cta,{source:'tipologie',request:'consultation'},'btn btn-white')}</li></ul></div></section>`;
 
 exports.models = (c,g) => { const m=c.models; const typeName = id => c.types.items.find(t=>t.id===id).name;
-return `<section id="modelli" class="models light">${ribbon('r-models')}<div class="wrap">
+return `<section id="modelli" class="models light"><div class="wrap">
 <header class="head reveal">${eyebrow(g,'modelli')}<h2>${e(m.title)}</h2><p>${e(m.intro)}</p></header>
 <ul class="model-grid">${m.items.map(x=>`<li class="model glass-visual reveal">
 <div class="media${x.cut?' cut':''}">${x.img?img(x.img,x.name):missing(x.name)}</div>
@@ -66,27 +66,27 @@ return `<section id="modelli" class="models light">${ribbon('r-models')}<div cla
 <dl>${x.specs.map((v,i)=>`<div><dt>${e(m.labels[i])}</dt><dd>${e(v)}</dd></div>`).join('')}</dl>
 ${cta(m.cta,{source:'modello',model:x.id,type:x.type},'btn')}</div></li>`).join('')}</ul></div></section>`; };
 
-exports.sectors = (c,g) => `<section id="settori" class="sectors"><div class="wrap">
+exports.sectors = (c,g) => `<section id="settori" class="sectors light"><div class="wrap">
 <header class="head reveal">${eyebrow(g,'settori')}<h2>${e(c.sectors.title)}</h2><p>${e(c.sectors.intro)}</p></header></div>
-<ul class="sector-grid">${c.sectors.items.map(s=>`<li class="sector s-${e(s.id)} ${s.img?'photo text-'+(s.text_pos||'bottom'):s.style}">${s.img?img(s.img,''):''}${s.style==='glass'?ribbon('r-sector'):''}
+<ul class="sector-grid">${c.sectors.items.map(s=>`<li class="sector s-${e(s.id)} ${s.img?'photo text-'+(s.text_pos||'bottom'):s.style}">${s.img?img(s.img,''):''}
 <div class="body"><h3>${e(s.name)}</h3><p>${e(s.text)}</p>${cta(s.cta,{source:'settore',sector:s.id,request:s.request},'more')}</div></li>`).join('')}</ul></section>`;
 
-exports.offers = (c,g) => { const {rental:r,used:u}=c.offers; return `<section id="formule" class="offers">
+exports.offers = (c,g) => { const {rental:r,used:u}=c.offers; return `<section id="formule" class="offers light">
 <div class="wrap offers-head">${eyebrow(g,'formule')}<h2 class="reveal">${e(c.offers.title)}</h2></div>
 <div class="offer-grid">
 <article class="offer rental on-red"><div class="offer-inner"><h3>${e(r.title)}</h3><p>${e(r.lead)}</p>
-<dl class="plans">${r.plans.map(([t,d])=>{const i=t.indexOf(', ');return `<div><dt>${i>0?`<span class="plan-name">${e(t.slice(0,i))}<span class="sr-only">,</span></span> <span class="plan-time">${e(t.slice(i+2))}</span>`:e(t)}</dt><dd>${e(d)}</dd></div>`}).join('')}</dl>
+<dl class="plans">${r.plans.map(([t,d])=>{const i=t.indexOf(', ');return `<div class="glass-tint"><dt>${i>0?`<span class="plan-name">${e(t.slice(0,i))}<span class="sr-only">,</span></span> <span class="plan-time">${e(t.slice(i+2))}</span>`:e(t)}</dt><dd>${e(d)}</dd></div>`}).join('')}</dl>
 ${cta(r.cta,{source:'noleggio',offer:'rental',request:'quote'},'btn btn-white')}</div>
 </article>
 <article class="offer used">${img('usato','')}<div class="body glass-surface"><h3>${e(u.title)}</h3><p>${e(u.lead)}</p>
 ${cta(u.cta,{source:'usato',offer:'used',request:'availability'},'btn')}</div></article></div>
 <div class="assist"><div class="wrap"><p>${e(g.assistance.text)}</p>${cta(g.assistance.cta,{source:'assistenza',request:'assistance'},'btn btn-line')}</div></div></section>`; };
 
-exports.faq = (c,g) => `<section id="faq" class="faq light">${ribbon('r-faq')}<div class="wrap faq-grid">
+exports.faq = (c,g) => `<section id="faq" class="faq light"><div class="wrap faq-grid">
 <header class="head reveal">${eyebrow(g,'faq')}<h2>${e(c.faq.title)}</h2></header>
 <div class="faq-list glass-visual reveal">${c.faq.items.map(([q,a],i)=>`<div class="qa"><h3><button type="button" aria-expanded="true" aria-controls="a${i}">${e(q)}</button></h3><div class="answer" id="a${i}"><p>${e(a)}</p></div></div>`).join('')}</div></div></section>`;
 
-exports.finalCta = c => `<section id="cta-finale" class="final on-red">${ribbon('r-final flush')}<div class="wrap">
+exports.finalCta = c => `<section id="cta-finale" class="final on-red"><div class="wrap">
 <div class="final-copy reveal"><h2>${e(c.finalCta.title)}</h2><p>${e(c.finalCta.text)}</p>${cta(c.finalCta.cta,{source:'cta-finale'},'btn btn-white')}</div>
 <div class="final-media"><img class="product" src="assets/${c.finalCta.img}.webp" alt="${e(c.finalCta.alt)}" loading="lazy" decoding="async"></div></div></section>`;
 
