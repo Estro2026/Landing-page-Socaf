@@ -46,3 +46,4 @@
 | 15/12/2026 | G4 | Spazzatrici e idropulitrici: standardizzare margini, padding, gap e spazi prima e dopo le sezioni come nella lavapavimenti | APPROVATO (Sara) | precision-layout-qa, responsive-device |
 | 15/12/2026 | G4 | Lavapavimenti, spazzatrici, idropulitrici: trovare un modo per mettere più in evidenza noleggio e usato garantito | APPROVATO (Sara) l'obiettivo; soluzione WAITING_FOR_APPROVAL | ui-art-direction, ux-architect, content-language |
 | 15/12/2026 | G4 | Noleggio e usato più in evidenza: provare la proposta C (sezione 07 subito dopo i modelli) su una landing di test, la lavapavimenti | APPROVATO (Sara) come test, non come modifica del master | ux-architect, ui-art-direction |
+| 15/12/2026 | G4 | Test C lavapavimenti: la sezione Noleggio e usato va sotto il trust, sullo stesso link di test | APPROVATO (Sara) come test | ux-architect, ui-art-direction |

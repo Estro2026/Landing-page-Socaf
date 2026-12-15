@@ -1,7 +1,7 @@
 [
  {
   "slug": "lavapavimenti-test-noleggio",
-  "note": "Test proposta C (15/12/2026): Noleggio e usato subito dopo i modelli, prima dei settori. Stesso contenuto della lavapavimenti.",
-  "order": ["types", "models", "offers", "sectors", "faq", "finalCta"]
+  "note": "Test proposta C (15/12/2026): Noleggio e usato subito sotto il trust, prima delle tipologie. Stesso contenuto della lavapavimenti.",
+  "order": ["offers", "types", "models", "sectors", "faq", "finalCta"]
  }
 ]
