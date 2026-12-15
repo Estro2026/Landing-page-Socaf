@@ -84,9 +84,9 @@
   "intro": "",
   "layout": "split",
   "items": [
-   {"id": "officine-autofficine", "name": "Officine e autofficine", "text": "Grasso e olio via da mezzi, pezzi e pavimenti, con l'acqua calda e la pressione giusta.", "cta": "Parla con un consulente", "request": "consultation", "img": "settore-officine"},
+   {"id": "officine-autofficine", "name": "Officine e autofficine", "text": "Grasso e olio via da mezzi, pezzi e pavimenti, con l'acqua calda e la pressione giusta.", "cta": "Parla con un consulente", "request": "consultation", "img": "settore-officine", "text_pos": "left", "pos": "60% 30%"},
    {"id": "autolavaggi-flotte", "name": "Autolavaggi e flotte", "text": "Impianti fissi per lavare tutti i giorni, con assistenza rapida se qualcosa si ferma.", "cta": "Richiedi una consulenza", "request": "consultation", "img": null, "style": "red"},
-   {"id": "industria-alimentare", "name": "Industria e alimentare", "text": "Pulizia di impianti e reparti senza fermare la produzione, con manutenzione programmata.", "cta": "Richiedi un sopralluogo", "request": "site_visit", "img": "settore-industria"},
+   {"id": "industria-alimentare", "name": "Industria e alimentare", "text": "Pulizia di impianti e reparti senza fermare la produzione, con manutenzione programmata.", "cta": "Richiedi un sopralluogo", "request": "site_visit", "img": "settore-industria", "text_pos": "right", "pos": "50% 22%"},
    {"id": "edilizia", "name": "Edilizia", "text": "Macchine robuste e autonome per mezzi e attrezzature, anche in cantiere senza corrente.", "cta": "Richiedi informazioni", "request": "information", "img": null, "style": "glass"},
    {"id": "agricoltura-zootecnia", "name": "Agricoltura e zootecnia", "text": "Fango e sporco organico via da stalle, mezzi e piazzali, con macchine fatte per l'uso intensivo.", "cta": "Richiedi informazioni", "request": "information", "img": null, "style": "red"}
   ]

@@ -101,7 +101,7 @@ Originali: Basecamp › STATICHE › 01 Macchine › Idropulitrici, scaricati in
 | afk-120 | AF K 120-11/DSCF0018.jpg, scontornata (rembg) | Modello AF K 120-11 | pending |
 | af-inox-200 | idropulitrice-af-inox-200-15.png | Modello e CTA finale | pending |
 | srl150 / spl200 / hc-pro-10 | srl-150-170-200-201.png / idropulitrice-spl-200.png / hc pro 10.png (310 px, il più piccolo) | Modelli: immagini di famiglia, vedi Q27 | pending |
-| settore-officine | AF K 120-11/DSCF0337.jpg, quadrato | Settore officine | pending |
+| settore-officine | AF K 120-11/DSCF0337.jpg, 3:2 intera | Settore officine | pending |
 | settore-industria | Assets/macchinari/idropulitrici.webp (cartella HOMEPAGE) | Settore industria e alimentare | pending |
 | noleggio / usato | Assets/Noleggio/noleggio -1.webp / AF K 200-15/DSCF0043.jpg | Formule | pending |
 

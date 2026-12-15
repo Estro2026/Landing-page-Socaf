@@ -132,13 +132,14 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
 .sector-grid.n4 .text-right::after{background:linear-gradient(270deg,rgba(0,30,42,.92) 0%,rgba(0,30,42,.6) 30%,rgba(0,30,42,0) 52%)}
 .sector-grid.n4 .text-right .body{max-width:min(40%,400px)}
 /* Settori 2+3: due foto accanto al testo in alto, tre card in basso */
-.sector-grid.l-split{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:none;grid-auto-rows:minmax(380px,auto)}
+.sector-grid.l-split{grid-template-columns:repeat(6,minmax(0,1fr));grid-template-rows:auto minmax(360px,auto);grid-auto-rows:auto}
+.sector-grid.l-split .sector.photo{aspect-ratio:3/2;min-height:0}
 .sector-grid.l-split .sector:nth-child(1){grid-area:1/1/2/4}.sector-grid.l-split .sector:nth-child(3){grid-area:1/4/2/7}
 .sector-grid.l-split .sector:nth-child(2){grid-area:2/1/3/3}.sector-grid.l-split .sector:nth-child(4){grid-area:2/3/3/5}.sector-grid.l-split .sector:nth-child(5){grid-area:2/5/3/7}
-.sector-grid.l-split .sector.photo{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:end;background:var(--jet)}
-.sector-grid.l-split .sector.photo>img:not(.ribbon){position:relative;inset:auto;z-index:0;height:100%;min-height:380px;object-position:var(--pos,50% 50%)}
-.sector-grid.l-split .sector.photo::after{display:none}
-.sector-grid.l-split .sector .body{max-width:none}
+.sector-grid.l-split .text-left::after{background:linear-gradient(90deg,rgba(0,30,42,.92) 0%,rgba(0,30,42,.6) 26%,rgba(0,30,42,0) 46%)}
+.sector-grid.l-split .text-left .body{max-width:min(38%,380px)}
+.sector-grid.l-split .text-right::after{background:linear-gradient(270deg,rgba(0,30,42,.92) 0%,rgba(0,30,42,.6) 22%,rgba(0,30,42,0) 40%)}
+.sector-grid.l-split .text-right .body{max-width:min(32%,340px)}
 .sector{position:relative;overflow:hidden;isolation:isolate;display:flex}
 .sector>img:not(.ribbon){position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease)}
 .sector:hover>img:not(.ribbon){transform:scale(1.04)}
@@ -251,7 +252,7 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .model-grid.n5>li:last-child,.type-grid.n3 .type-card:nth-child(3){grid-column:1/-1;justify-self:center;width:calc((100% - var(--gap))/2)}
  .type-grid.n3 .type-foot{flex-direction:column;align-items:flex-start}.type-grid.n3 .type-foot .btn{align-self:flex-start}
  .sector-grid.n4{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:auto}
- .sector-grid.l-split{grid-template-columns:1fr 1fr}
+ .sector-grid.l-split{grid-template-columns:1fr 1fr;grid-template-rows:none}
  .sector-grid.l-split .sector:nth-child(1){grid-area:1/1/2/3}.sector-grid.l-split .sector:nth-child(2){grid-area:2/1/3/2}
  .sector-grid.l-split .sector:nth-child(4){grid-area:2/2/3/3}.sector-grid.l-split .sector:nth-child(3){grid-area:3/1/4/3}.sector-grid.l-split .sector:nth-child(5){grid-area:4/1/5/3}
  .compare-card{grid-template-columns:1fr}.compare-card .media{min-height:0;height:260px}
@@ -314,8 +315,10 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .compare-grid{grid-template-columns:1fr}
  .sector-grid.l-split{grid-template-columns:1fr}
  .sector-grid.l-split .sector:nth-child(n){grid-area:auto;min-height:0}
- .sector-grid.l-split .sector.photo{display:flex;flex-direction:column;align-items:stretch}
- .sector-grid.l-split .sector.photo>img:not(.ribbon){height:auto;min-height:0;aspect-ratio:1/1}
+ .sector-grid.l-split .sector.photo{flex-direction:column;justify-content:flex-start;align-items:stretch;background:var(--jet);min-height:0;aspect-ratio:auto}
+ .sector-grid.l-split .sector.photo>img:not(.ribbon){position:relative;inset:auto;z-index:0;height:auto;aspect-ratio:1/1;object-position:var(--pos,50% 50%)}
+ .sector-grid.l-split .sector.photo::after{display:none}
+ .sector-grid.l-split .sector.photo .body{max-width:none}
  .type-card .media{height:240px}
  .model-grid{grid-template-columns:1fr}
  .model-grid.n5{grid-template-columns:1fr}.model-grid.n5>li:last-child,.type-grid.n3 .type-card:nth-child(3){grid-column:auto;width:auto;justify-self:stretch}
