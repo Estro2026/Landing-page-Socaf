@@ -222,12 +222,13 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .site-header{top:8px}
  .hdr-shell{min-height:60px;padding:8px 8px 8px 18px}
  .hdr-logo img{height:34px}
- /* Mobile: niente capsula, solo il logo fisso. Bianco sui fondi scuri, rossi e sulle foto; a colori sui fondi chiari (classe on-light da app.js). */
+ /* Mobile: niente barra, solo il logo fisso dentro una piccola capsula di vetro chiaro, leggibile su ogni fondo. */
  .site-header{pointer-events:none}
- .hdr-shell,.site-header.solid .hdr-shell{background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding-left:0;padding-right:0;pointer-events:none}
- .hdr-logo{pointer-events:auto}
- .site-header .logo-w{display:block}.site-header .logo-c{display:none}
- .site-header.on-light .logo-w{display:none}.site-header.on-light .logo-c{display:block}
+ .hdr-shell,.site-header.solid .hdr-shell{background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;padding:0;min-height:0;pointer-events:none}
+ .hdr-logo{pointer-events:auto;min-height:0;padding:9px 16px;border-radius:var(--pill);background:rgba(255,255,255,.94);box-shadow:var(--glass-hi),0 12px 28px -14px rgba(0,30,42,.45)}
+ @supports (backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px)){.hdr-logo{background:rgba(255,255,255,.9);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}}
+ .hdr-logo img{height:30px}
+ .site-header .logo-w{display:none}.site-header .logo-c{display:block}
  .hdr-cta{display:none}
  .hdr-phone{height:44px;padding:0 16px;font-size:1rem}.hdr-phone .lbl{display:none}
  .hero{display:block;min-height:0;color:var(--jet);background:linear-gradient(180deg,var(--jet) 0,var(--mist) 1px,#fff 100%)}

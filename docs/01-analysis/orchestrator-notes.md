@@ -28,3 +28,4 @@
 - 15/12/2026 · Per ux-architect: header senza menu di navigazione (solo logo, numero verde, Richiedi informazioni); su mobile solo logo. Restano i link «In questa pagina» nel footer.
 - 15/12/2026 · Per responsive-device: fino a 820 px l header è solo il logo bianco sulla hero, senza capsula, e scorre via con la pagina (non resta fisso): le azioni restano nella barra fissa in basso. Ancore con margine 16 px.
 - 15/12/2026 · Per responsive-device: su mobile il logo resta fisso senza capsula; app.js legge il fondo sotto il logo e usa la versione bianca su foto, rosso e scuro, quella a colori su fondi chiari. Limite: senza fondo il logo passa sopra testi e foto mentre si scorre.
+- 15/12/2026 · Per ui-art-direction: su mobile il logo fisso sta in una piccola capsula di vetro chiaro (logo a colori, 30 px) invece che senza sfondo; tolta la logica che alternava logo bianco/colori. Proposta in attesa di conferma di Sara.
