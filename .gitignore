@@ -4,11 +4,7 @@
 /references/*
 !/references/README.md
 *.zip
-# Font: fuori finché non c'è una licenza che ne consenta la copia nel repository
-*.otf
-*.ttf
-*.woff
-*.woff2
+# Font BC Novatica inclusi su conferma di Sara (15/12/2026): il repository è privato.
 # Ambiente
 .workflow-cache/
 node_modules/
