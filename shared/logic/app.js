@@ -100,68 +100,31 @@ $$('a', nav).forEach(a => a.addEventListener('click', closeMenu));
 document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
 document.addEventListener('click', ev => { if (!ev.target.closest('.hdr-shell')) closeMenu(); });
 
-// Serpente di vetro: un nastro unico che scende lungo la pagina. Si vede nelle sezioni chiari
+// Serpente di vetro: lo stesso nastro della hero (ritaglio della brochure V2) ripetuto a catena lungo la pagina.
+// I pezzi si sovrappongono con le estremità sfumate, così il nastro sembra unico. Si vede nelle sezioni chiare
 // (trasparenti) e passa dietro quelle colorate, che sono opache. Decorativo, fuori dall'albero accessibile.
 (() => {
-  const main = $('main'); if (!main) return;
-  const NS = 'http://www.w3.org/2000/svg';
-  const svg = document.createElementNS(NS, 'svg');
-  svg.setAttribute('class', 'snake'); svg.setAttribute('aria-hidden', 'true'); svg.setAttribute('focusable', 'false');
-  main.prepend(svg);
+  const main = $('main'), src = $('.r-hero')?.getAttribute('src'); if (!main || !src) return;
+  const box = document.createElement('div');
+  box.className = 'snake'; box.setAttribute('aria-hidden', 'true');
+  main.prepend(box);
   let last = '';
   const draw = () => {
     const W = main.clientWidth, H = main.scrollHeight, key = W + 'x' + H;
     if (key === last || !W) return; last = key;
     const top = main.getBoundingClientRect().top + scrollY;
-    const first = $('main > section.light'); if (!first) return;
-    const mob = W < 820;
-    const y0 = first.getBoundingClientRect().top + scrollY - top + (mob ? 140 : 300);
-    // Come la copertina della brochure V2: una lastra sottile di vetro che scende in archi ampi e,
-    // dove attraversa la pagina in diagonale, si gira di taglio (riflesso rosso). Un secondo filo di vetro
-    // la incrocia a specchio e chiude le forme a mandorla.
-    const lam = mob ? 1500 : 2500, A = W * (mob ? .34 : .36), cx = W * .5;
-    const strand = (sign, ph, amp) => { const S = [];
-      for (let y = -300; y <= H + 300; y += 6) {
-        const t = (y - y0) / lam * 2 * Math.PI + Math.PI / 2 + ph;
-        S.push({ x: cx + sign * amp * (Math.sin(t) + .1 * Math.sin(2 * t)), y, t });
-      }
-      S.forEach((n, i) => { const q = S[Math.min(i + 1, S.length - 1)], o = S[Math.max(i - 1, 0)];
-        const dx = q.x - o.x, dy = q.y - o.y, l = Math.hypot(dx, dy) || 1; n.nx = -dy / l; n.ny = dx / l; });
-      return S; };
-    const main1 = strand(1, 0, A), wire1 = strand(-1, .35, A * .9);
-    // Larghezza della lastra: piena dove curva, di taglio dove attraversa (torsione).
-    const base = mob ? 120 : 270;
-    main1.forEach(n => { const sn = Math.sin(n.t); n.f = Math.sign(sn || 1) * Math.max(Math.pow(Math.abs(sn), 1.4), .015); n.w = base * n.f / 2; });
-    wire1.forEach(n => { n.w = (mob ? 5 : 9) * (1 + .6 * Math.sin(n.t * 2)) / 2; });
-    const at = (n, u) => (n.x + n.nx * n.w * u).toFixed(1) + ' ' + (n.y + n.ny * n.w * u).toFixed(1);
-    const line = (L, u) => 'M' + L.map(n => at(n, u)).join(' L');
-    const band = (L, u1, u2) => 'M' + L.map(n => at(n, u1)).join(' L') + ' L' + L.slice().reverse().map(n => at(n, u2)).join(' L') + ' Z';
-    // Tratti di taglio: a una torsione sì e una no il riflesso è rosso, nelle altre bianco.
-    let red = '', white = '', run = [], idx = 0;
-    const flush = () => { if (run.length > 3) { const d = line(run, 0); (idx++ % 2 ? white += d : red += d); } run = []; };
-    main1.forEach(n => Math.abs(n.f) < .22 ? run.push(n) : flush()); flush();
-    const k = mob ? .55 : 1;
-    // Vetro: bordi più densi che sfumano verso il centro trasparente, una luce bianca ampia e una azzurra.
-    const tone = [[-1, -.9, .26], [-.9, -.76, .15], [-.76, -.55, .07], [.55, .76, .07], [.76, .9, .15], [.9, 1, .24]];
-    const sheet = L => `<g filter="url(#sn-b1)">${tone.map(([a, b, o]) => `<path d="${band(L, a, b)}" fill="rgba(62,104,150,${o})"/>`).join('')}
-<path d="${band(L, .45, .78)}" fill="rgba(79,189,247,.12)"/></g>
-<path d="${band(L, -.62, -.18)}" fill="#fff" fill-opacity=".55" filter="url(#sn-b6)"/>
-<path d="${line(L, -.36)}" fill="none" stroke="#fff" stroke-width="${2 * k}" filter="url(#sn-b1)"/>
-<path d="${line(L, -1)}" fill="none" stroke="rgba(0,30,42,.4)" stroke-width="${1 * k}"/>
-<path d="${line(L, -.95)}" fill="none" stroke="#fff" stroke-width="${2.4 * k}"/>
-<path d="${line(L, 1)}" fill="none" stroke="rgba(0,30,42,.32)" stroke-width="${1 * k}"/>
-<path d="${line(L, .92)}" fill="none" stroke="#fff" stroke-opacity=".95" stroke-width="${1.8 * k}"/>`;
-    svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-    svg.innerHTML = `<defs><filter id="sn-b1" x="-5%" y="-1%" width="110%" height="102%"><feGaussianBlur stdDeviation="${1.4 * k}"/></filter>
-<filter id="sn-b3" x="-5%" y="-1%" width="110%" height="102%"><feGaussianBlur stdDeviation="${3 * k}"/></filter>
-<filter id="sn-b6" x="-5%" y="-1%" width="110%" height="102%"><feGaussianBlur stdDeviation="${6 * k}"/></filter></defs>
-<path d="${line(wire1, 0)}" fill="none" stroke="rgba(0,30,42,.16)" stroke-width="${7 * k}" filter="url(#sn-b6)" transform="translate(0 ${8 * k})"/>
-${sheet(wire1)}
-${sheet(main1)}
-<path d="${red}" fill="none" stroke="#e4002b" stroke-opacity=".6" stroke-linecap="round" stroke-width="${12 * k}" filter="url(#sn-b6)"/>
-<path d="${red}" fill="none" stroke="#f33f54" stroke-linecap="round" stroke-width="${3 * k}" filter="url(#sn-b3)"/>
-<path d="${white}" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="${8 * k}" filter="url(#sn-b3)"/>
-<path d="${red}${white}" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="${1.6 * k}"/>`;
+    const zones = $$('main > section.light').map(s => { const r = s.getBoundingClientRect(); return [r.top + scrollY - top, r.bottom + scrollY - top]; });
+    if (!zones.length) return;
+    const mob = W < 820, D = mob ? 700 : 1000, xr = W * (mob ? .92 : .88), xl = W * (mob ? .2 : .4);
+    const y0 = zones[0][0] - D * .6, y1 = zones[zones.length - 1][1] + D * .3;
+    let html = '';
+    for (let i = 0, y = y0; y < y1; i++, y += D) {
+      const x0 = i % 2 ? xl : xr, x1 = i % 2 ? xr : xl, dx = x1 - x0, len = Math.hypot(dx, D) / .78;
+      const ang = -Math.atan2(dx, D) * 180 / Math.PI, h = Math.round(len), w = Math.round(h * 337 / 992);
+      const cx = (x0 + x1) / 2, cy = y + D / 2;
+      html += `<img class="ribbon" src="${src}" alt="" width="${w}" height="${h}" decoding="async" style="left:${Math.round(cx - w / 2)}px;top:${Math.round(cy - h / 2)}px;height:${h}px;transform:rotate(${ang.toFixed(1)}deg)${i % 2 ? ' scaleX(-1)' : ''}">`;
+    }
+    box.innerHTML = html;
   };
   let tm; const later = () => { clearTimeout(tm); tm = setTimeout(draw, 120); };
   new ResizeObserver(later).observe(main); addEventListener('load', draw); draw();
