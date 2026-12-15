@@ -8,6 +8,7 @@
 | 14/12/2026 | La repository resta pubblica e si fa il push, pur con CLAUDE.md e audit visibili (deroga a CLAUDE.md §3) | APPROVATO (Sara) |
 | 15/12/2026 | La repository diventa privata (cambiata da Sara su GitHub) e contiene anche i materiali del cliente: Assets, brief e copy Word, PDF VI. Restano fuori font e copia del sito | APPROVATO (Sara) |
 | 15/12/2026 | Font BC Novatica (shared/assets/fonts) inclusi nel repository privato. Se in futuro la preview viene pubblicata, verificare la licenza web prima | APPROVATO (Sara) |
+| 15/12/2026 | Anteprima su GitHub Pages dal branch gh-pages, che contiene solo la pagina costruita (tools/make-pages.py): niente documenti, materiali né font (fallback di sistema), noindex e robots. Pages non deve servire il branch principale, che contiene i materiali del cliente | APPROVATO (Sara) |
 | 14/12/2026 | Numero di contatto: quello dei brief (800 480110) | APPROVATO (Sara) |
 | 14/12/2026 | Piano G1, stack statico con generatore Node, scontorni dalle foto reali | APPROVATO (Sara) |
 | 14/12/2026 | Review G3: header fisso con voci di sezione, header e footer come nel sito, hero a tutta viewport, sezioni al vivo, vetro della brochure al posto della bolla | APPROVATO (Sara) |

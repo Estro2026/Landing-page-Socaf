@@ -27,3 +27,4 @@
 | 15/12/2026 | G3 | Al tocco/hover il testo dei pulsanti deve restare leggibile (es. «Chiama» nella barra fissa mobile): controllare tutti i contrasti degli stati | APPROVATO (Sara) | accessibility |
 | 15/12/2026 | G3 | «Tutta la cartella deve essere su GitHub» (anche materiali e immagini) | APPROVATO (Sara): repository reso privato da Sara, poi caricati Assets, copy e brief Word, PDF VI. Fuori: copia del sito (altro repo, 3,3 GB) e font (licenza) | technical-analysis |
 | 15/12/2026 | G3 | Aggiungere i font nel repository | APPROVATO (Sara) | technical-analysis |
+| 15/12/2026 | G3 | Link GitHub Pages per vedere il mockup | APPROVATO (Sara): branch gh-pages con il solo mockup | technical-analysis |
