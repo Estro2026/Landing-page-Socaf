@@ -12,3 +12,4 @@
 | 15/12/2026 | G3 | Card tipologie di uguale dimensione; trust senza linee e pallini; più trasparenze come l'header; spazi, padding, gap e margini standard; noleggio con colonna più larga e box trasparenti per le formule; vetro di fondo come un unico serpente che attraversa le sezioni chiare; nessuna grafica nella CTA finale | APPROVATO (Sara) | ui-art-direction, precision-layout-qa, responsive-device |
 | 15/12/2026 | G3 | Nel testo sotto il form, numero verde cliccabile e «WhatsApp» che apre WhatsApp | APPROVATO (Sara) | frontend-reviewer |
 | 15/12/2026 | G3 | Serpente di vetro tra le sezioni chiare: concetto corretto, ma la forma deve essere come quella della brochure | APPROVATO (concetto), forma PROPOSTA | ui-art-direction |
+| 15/12/2026 | G3 | «Non ci siamo con la forma»: il serpente deve seguire la lastra di vetro della copertina della brochure | APPROVATO (riferimento), resa PROPOSTA | ui-art-direction |
