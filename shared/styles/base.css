@@ -42,10 +42,6 @@ section{position:relative;scroll-margin-top:var(--hdr)}
 main{position:relative;isolation:isolate;background:var(--page)}
 main>section{z-index:1}
 .light{background:transparent;overflow:hidden}
-/* Fetta del serpente in ogni sezione: sopra lo sfondo (z negativo nel contesto della sezione), sotto i contenuti. */
-.snake{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-.snake .ribbon{opacity:.85}
-@media (max-width:819px){.snake .ribbon{opacity:.5}}
 /* Vetro su fondo scuro o rosso: stessa ricetta della capsula dell'header sopra la hero */
 .glass-tint{background:rgba(255,255,255,.12);border-radius:var(--r);box-shadow:inset 0 0 0 1px rgba(255,255,255,.32),inset 0 1.5px 0 rgba(255,255,255,.55),0 24px 48px -30px rgba(40,0,8,.55)}
 

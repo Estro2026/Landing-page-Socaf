@@ -22,4 +22,4 @@
 | Q18 | Vetro liquido: in pagina c'è un nastro ritagliato dalla brochure (2809 px di larghezza, bassa risoluzione). Servono i render originali delle forme di vetro | brochure | Grafica | Tutte | Aperta |
 | Q19 | Hero mobile: accorciata su richiesta di Sara, il form si vede nella prima schermata | feedback G3 | Sara | Tutte | Risolta |
 | Q20 | Etichette del menu e delle sezioni («Tipologie», «Modelli», «Settori», «Noleggio e usato», «FAQ»): proposta, non sono nel copy | proposta | Lucia | Tutte | Da confermare |
-| Q21 | Serpente di vetro disegnato in SVG come proposta: sostituire con render ufficiale se il grafico ne fornisce uno continuo | proposta | Grafica | Tutte | Aperta |
+| Q21 | Serpente di vetro lungo la pagina | proposta | Sara | Tutte | Chiusa: scartato il 15/12/2026, vetro solo nella hero |

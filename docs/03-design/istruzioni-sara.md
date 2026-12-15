@@ -15,3 +15,4 @@
 | 15/12/2026 | G3 | «Non ci siamo con la forma»: il serpente deve seguire la lastra di vetro della copertina della brochure | APPROVATO (riferimento), resa PROPOSTA | ui-art-direction |
 | 15/12/2026 | G3 | Il serpente deve riprendere la forma usata nella hero | APPROVATO (Sara) | ui-art-direction |
 | 15/12/2026 | G3 | Deve rimanere solo la forma a serpente e deve attraversare le sezioni, così non si vedono i tagli | APPROVATO (Sara) | ui-art-direction, frontend-reviewer |
+| 15/12/2026 | G3 | Togliere la grafica dallo sfondo della pagina: resta solo nella hero, come prima del serpente | APPROVATO (Sara) | ui-art-direction |

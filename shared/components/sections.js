@@ -4,6 +4,7 @@ const img = (name, alt, cls='', eager=false) => `<img class="${cls}" src="assets
 const missing = label => `<div class="ph" role="img" aria-label="Foto ${e(label)} non disponibile">Foto ${e(label)} da fornire</div>`;
 const cta = (label, ctx, cls='btn') => `<a class="${cls}" href="#contatti" ${Object.entries(ctx).map(([k,v])=>`data-${k}="${e(v)}"`).join(' ')}>${e(label)}</a>`;
 // Vetro liquido: forma estratta dalla brochure V2, solo decorativa.
+const ribbon = cls => `<img class="ribbon ${cls}" src="shared/img/glass-ribbon.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">`;
 const eyebrow = (g, id) => { const n = g.nav.find(([k]) => k === id); return n ? `<p class="eyebrow">${e(n[1])}</p>` : ''; };
 const phoneIcon = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>';
 
@@ -27,6 +28,7 @@ const micro = (txt, g) => e(txt).replace(e(g.phone.label), `<a href="${g.phone.h
 exports.hero = (c, g) => `<section id="hero" class="hero"><div class="wrap hero-grid">
 <div class="hero-stage">
 <div class="hero-bg" aria-hidden="true">${img(c.hero.img,'','',true)}</div>
+${ribbon('r-hero')}${ribbon('r-hero2')}
 <div class="hero-copy"><h1>${e(c.hero.h1)}</h1><p class="sub">${e(c.hero.sub)}</p>${cta('Richiedi informazioni',{source:'hero'},'btn hero-cta')}</div>
 <figure class="hero-machine">${img(c.hero.cut,c.hero.alt,'',true)}</figure>
 </div>
