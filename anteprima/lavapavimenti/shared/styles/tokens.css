@@ -1,0 +1,16 @@
+:root{
+ --call:#15803d; --call-hover:#0f6a31; /* pulsante numero verde come nel mockup del sito: APPROVATO (Sara), fuori palette VI */
+ --red:#e4002b;--blue:#0085cf;--deep-red:#a31000;--soft-red:#f33f54;--electric:#0255b3;--crystal:#4fbdf7;
+ --jet:#001e2a;--steel:#636362;--liquid:#dbdbdb;--white:#fff;--paper:#f4f6f8;--mist:#eaf3f9;
+ --display:"BC Novatica",system-ui,sans-serif;
+ --text:"Neue Haas Unica","Helvetica Neue",Helvetica,Arial,sans-serif;
+ --r-s:10px;--r:20px;--r-l:32px;--pill:999px;
+ --page:#f4f8fb;--space:clamp(72px,9vw,140px);--gap:24px;--box-pad:clamp(20px,2.2vw,32px);--head-gap:48px;--pad:clamp(16px,4vw,48px);--max:1280px;
+ --hdr:96px;
+ --shadow:0 30px 70px -40px rgba(0,30,42,.5);
+ /* Vetro: ricetta del sito di riferimento (bordo luminoso + riflesso interno) */
+ --glass-hi:inset 0 0 0 1.5px rgba(255,255,255,.78),inset 0 2px 0 #fff,inset 0 -1px 0 rgba(255,255,255,.4),inset 0 26px 34px -26px rgba(255,255,255,.75);
+ --glass-blur:blur(28px) saturate(1.9) brightness(1.06);
+ --slice:.9; /* tan 42° */
+ --ease:cubic-bezier(.2,.7,.2,1);
+}
