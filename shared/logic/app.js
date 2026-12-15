@@ -88,6 +88,30 @@ if ('IntersectionObserver' in window) {
   }
 }
 
+// Mobile: il logo fisso senza capsula usa la versione a colori sui fondi chiari e quella bianca su scuro, rosso e foto.
+const mq = matchMedia('(max-width: 820px)'), logo = $('.hdr-logo');
+const lum = c => { const m = (c.match(/[\d.]+/g) || []).map(Number); if (m.length < 3 || (m.length > 3 && m[3] < .5)) return null;
+  const f = v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(m[0]) + .7152 * f(m[1]) + .0722 * f(m[2]); };
+const underLogo = () => {
+  if (!mq.matches) { header.classList.remove('on-light'); return; }
+  const r = logo.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+  // Si scorre la pila di elementi sotto il logo, dal più alto: il primo fondo pieno decide.
+  const stack = document.elementsFromPoint(x, y).filter(n => !header.contains(n) && !n.closest('.preview-flag, .sticky'));
+  let light = true;
+  for (const n of stack) {
+    if (n.tagName === 'IMG') { if (n.closest('.cut')) { light = true; break; } light = false; break; }
+    if (n.matches('.on-red, .dark, .sector.red, .sector.photo')) { light = false; break; }
+    if (n.matches('.sector.glass')) { light = true; break; }
+    const cs = getComputedStyle(n);
+    if (/url\(/.test(cs.backgroundImage)) { light = false; break; }
+    const l = lum(cs.backgroundColor); if (l !== null) { light = l > .4; break; }
+  }
+  header.classList.toggle('on-light', light);
+};
+let ticking = false;
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { underLogo(); ticking = false; }); } }, { passive: true });
+addEventListener('resize', underLogo); document.fonts.ready.then(underLogo); underLogo();
+
 // Titoli su una riga: dal tablet in su, se il titolo non entra, il corpo si riduce quanto basta.
 const fit = () => $$('.one-line').forEach(h => { h.style.fontSize = '';
   if (innerWidth >= 768 && h.scrollWidth > h.clientWidth) h.style.fontSize = (parseFloat(getComputedStyle(h).fontSize) * h.clientWidth / h.scrollWidth * .99) + 'px'; });

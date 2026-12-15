@@ -27,3 +27,4 @@
 - 15/12/2026 · Per image-curator: foto noleggio = Assets/Noleggio/noleggio -1.webp (flotta Socaf su fondo chiaro, include un aspiratore), ritaglio 3:2 in landings/lavapavimenti/assets/noleggio.webp.
 - 15/12/2026 · Per ux-architect: header senza menu di navigazione (solo logo, numero verde, Richiedi informazioni); su mobile solo logo. Restano i link «In questa pagina» nel footer.
 - 15/12/2026 · Per responsive-device: fino a 820 px l header è solo il logo bianco sulla hero, senza capsula, e scorre via con la pagina (non resta fisso): le azioni restano nella barra fissa in basso. Ancore con margine 16 px.
+- 15/12/2026 · Per responsive-device: su mobile il logo resta fisso senza capsula; app.js legge il fondo sotto il logo e usa la versione bianca su foto, rosso e scuro, quella a colori su fondi chiari. Limite: senza fondo il logo passa sopra testi e foto mentre si scorre.
