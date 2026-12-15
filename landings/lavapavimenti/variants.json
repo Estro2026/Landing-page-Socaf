@@ -1,7 +1,7 @@
 [
  {
   "slug": "lavapavimenti-test-noleggio",
-  "note": "Test proposta C (15/12/2026): Noleggio e usato subito sotto la hero, trust prima delle FAQ. Stesso contenuto della lavapavimenti. Toni di prova: trust blu notte, modelli su campo Blue Frost.",
+  "note": "Test proposta C (15/12/2026): Noleggio e usato subito sotto la hero, trust prima delle FAQ. Stesso contenuto della lavapavimenti. Toni di prova: trust blu notte, Noleggio e usato al vivo.",
   "order": [
    "offers",
    "types",
@@ -13,7 +13,7 @@
   ],
   "tones": {
    "trust": "dark",
-   "models": "frost"
+   "offers": "bleed"
   }
  }
 ]
