@@ -1,7 +1,19 @@
 [
  {
   "slug": "lavapavimenti-test-noleggio",
-  "note": "Test proposta C (15/12/2026): Noleggio e usato subito sotto il trust, prima delle tipologie. Stesso contenuto della lavapavimenti.",
-  "order": ["offers", "types", "models", "sectors", "faq", "finalCta"]
+  "note": "Test proposta C (15/12/2026): Noleggio e usato subito sotto la hero, trust prima delle FAQ. Stesso contenuto della lavapavimenti. Toni di prova: trust blu notte, modelli su campo Blue Frost.",
+  "order": [
+   "offers",
+   "types",
+   "models",
+   "sectors",
+   "trust",
+   "faq",
+   "finalCta"
+  ],
+  "tones": {
+   "trust": "dark",
+   "models": "frost"
+  }
  }
 ]
