@@ -14,3 +14,4 @@
 | 14/12/2026 | Review G3: header fisso con voci di sezione, header e footer come nel sito, hero a tutta viewport, sezioni al vivo, vetro della brochure al posto della bolla | APPROVATO (Sara) |
 | 15/12/2026 | Pulsante numero verde verde (#15803d) come nel mockup del sito, fuori palette VI | APPROVATO (Sara) |
 | 15/12/2026 | Footer senza logo e senza CTA | APPROVATO (Sara) |
+| 15/12/2026 | GitHub Pages pubblica dal branch principale chore/bootstrap (root): ogni landing ha la sua cartella anteprima/<slug>/, i branch delle landing restano separati | APPROVATO (Sara) |
