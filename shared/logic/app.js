@@ -109,54 +109,54 @@ document.addEventListener('click', ev => { if (!ev.target.closest('.hdr-shell'))
   svg.setAttribute('class', 'snake'); svg.setAttribute('aria-hidden', 'true'); svg.setAttribute('focusable', 'false');
   main.prepend(svg);
   let last = '';
-  const cr = (a, b, c, d, t) => { const t2 = t * t, t3 = t2 * t;
-    return 0.5 * (2 * b + (-a + c) * t + (2 * a - 5 * b + 4 * c - d) * t2 + (-a + 3 * b - 3 * c + d) * t3); };
   const draw = () => {
     const W = main.clientWidth, H = main.scrollHeight, key = W + 'x' + H;
     if (key === last || !W) return; last = key;
     const top = main.getBoundingClientRect().top + scrollY;
-    const zones = $$('main > section.light').map(s => { const r = s.getBoundingClientRect(); return [r.top + scrollY - top, r.height]; });
-    if (!zones.length) return;
-    const mob = W < 820, xr = W * (mob ? .86 : .84), xl = W * (mob ? .12 : .14);
-    // Punti di passaggio: in ogni sezione chiara il nastro entra in alto a destra (accanto al titolo) e scende verso sinistra.
-    const pts = [[xl, zones[0][0] - 400]];
-    zones.forEach(([y, h], i) => {
-      pts.push([i % 2 ? xl + W * .06 : xr, y + Math.min(h * .3, 320)]);
-      pts.push([i % 2 ? xr : xl, y + h * .82]);
-    });
-    const z = zones[zones.length - 1]; pts.push([W * .5, z[0] + z[1] + 400]);
-    const P = [pts[0], ...pts, pts[pts.length - 1]], S = [];
-    for (let i = 1; i < P.length - 2; i++) for (let k = 0; k < 48; k++) { const t = k / 48;
-      S.push([cr(P[i - 1][0], P[i][0], P[i + 1][0], P[i + 2][0], t), cr(P[i - 1][1], P[i][1], P[i + 1][1], P[i + 2][1], t)]); }
-    // Larghezza variabile: dove si stringe il nastro "ruota", come le forme della brochure.
-    const base = mob ? 64 : 150, N = [];
-    let s = 0;
-    S.forEach((p, i) => {
+    const first = $('main > section.light'); if (!first) return;
+    const y0 = first.getBoundingClientRect().top + scrollY - top + (W < 820 ? 140 : 300);
+    const mob = W < 820;
+    // Linea guida come nella copertina della brochure: archi lunghi e ampi, un po' asimmetrici.
+    // A y0 il nastro è al suo punto più a destra, accanto al titolo della prima sezione chiara.
+    const lam = mob ? 1500 : 2400, A = W * (mob ? .3 : .33), cx = W * .5;
+    const S = [];
+    for (let y = -200; y <= H + 200; y += 5) {
+      const t = (y - y0) / lam * 2 * Math.PI + Math.PI / 2;
+      S.push([cx + A * Math.sin(t) + W * .05 * Math.sin(2 * t + .6), y, t]);
+    }
+    // Nastro di vetro a sezione costante, come la forma "a gancio" delle pagine interne della brochure:
+    // corpo trasparente, bordi azzurri, riflessi bianchi laterali e rifrazioni rosse morbide.
+    const R = (mob ? 70 : 150) / 2, N = [];
+    S.forEach(([x, y, t], i) => {
       const q = S[Math.min(i + 1, S.length - 1)], o = S[Math.max(i - 1, 0)];
-      if (i) s += Math.hypot(p[0] - o[0], p[1] - o[1]);
-      let dx = q[0] - o[0], dy = q[1] - o[1]; const l = Math.hypot(dx, dy) || 1;
-      const tw = Math.cos(s / (mob ? 560 : 980) * Math.PI);
-      N.push({ p, nx: -dy / l, ny: dx / l, w: base * (.12 + .88 * Math.abs(tw)) / 2, fold: Math.abs(tw) < .45 });
+      const dx = q[0] - o[0], dy = q[1] - o[1], l = Math.hypot(dx, dy) || 1;
+      N.push({ x, y, nx: -dy / l, ny: dx / l, t });
     });
-    const at = (n, u) => (n.p[0] + n.nx * n.w * u).toFixed(1) + ' ' + (n.p[1] + n.ny * n.w * u).toFixed(1);
-    const line = u => 'M' + N.map(n => at(n, u)).join(' L');
-    const band = (u1, u2, list = N) => 'M' + list.map(n => at(n, u1)).join(' L') + ' L' + list.slice().reverse().map(n => at(n, u2)).join(' L') + ' Z';
-    let folds = '', run = [];
-    N.forEach(n => { if (n.fold) run.push(n); else { if (run.length > 2) folds += band(.35, 1, run); run = []; } });
-    if (run.length > 2) folds += band(.35, 1, run);
+    const off = (d) => 'M' + N.map(n => (n.x + n.nx * d).toFixed(1) + ' ' + (n.y + n.ny * d).toFixed(1)).join(' L');
+    const wire = 'M' + N.map(n => { const d = R + (mob ? 30 : 64) + (mob ? 14 : 30) * Math.sin(n.t * 1.5 + 1);
+      return (n.x + n.nx * d).toFixed(1) + ' ' + (n.y + n.ny * d).toFixed(1); }).join(' L');
+    const k = mob ? .5 : 1, c = off(0), sw = (v, extra = '') => `fill="none" stroke-linecap="round" stroke-width="${v}" ${extra}`;
     svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
-    svg.innerHTML = `<defs><filter id="sn-sh" x="-10%" y="-2%" width="120%" height="104%"><feGaussianBlur stdDeviation="${mob ? 8 : 16}"/></filter>
-<filter id="sn-soft"><feGaussianBlur stdDeviation="${mob ? .5 : .8}"/></filter><filter id="sn-glow"><feGaussianBlur stdDeviation="${mob ? 2 : 4}"/></filter></defs>
-<path d="${band(-1, 1)}" fill="rgba(0,30,42,.11)" filter="url(#sn-sh)" transform="translate(0 ${mob ? 14 : 30})"/>
-<g filter="url(#sn-soft)">
-<path d="${band(-1, -.55)}" fill="rgba(2,85,179,.13)"/>
-<path d="${band(-.55, .2)}" fill="rgba(255,255,255,.82)"/>
-<path d="${band(.2, .78)}" fill="rgba(79,189,247,.2)"/>
-<path d="${band(.78, 1)}" fill="rgba(0,30,42,.1)"/>
-<path d="${line(-1)}" fill="none" stroke="#fff" stroke-width="${mob ? 1.6 : 2.6}"/>
-<path d="${line(1)}" fill="none" stroke="#4fbdf7" stroke-opacity=".65" stroke-width="${mob ? 1 : 1.6}"/></g>
-<path d="${line(-.3)}" fill="none" stroke="#fff" stroke-width="${mob ? 3 : 6}" stroke-linecap="round" filter="url(#sn-glow)"/>
-<path d="${folds}" fill="#f33f54" fill-opacity=".5" filter="url(#sn-glow)"/>`;
+    svg.innerHTML = `<defs>
+<filter id="sn-b1" x="-5%" y="-1%" width="110%" height="102%"><feGaussianBlur stdDeviation="${1.2 * k}"/></filter>
+<filter id="sn-b4" x="-5%" y="-1%" width="110%" height="102%"><feGaussianBlur stdDeviation="${4 * k}"/></filter>
+<filter id="sn-b12" x="-5%" y="-1%" width="110%" height="102%"><feGaussianBlur stdDeviation="${12 * k}"/></filter>
+<filter id="sn-b20" x="-10%" y="-2%" width="120%" height="104%"><feGaussianBlur stdDeviation="${20 * k}"/></filter></defs>
+<path d="${c}" ${sw(2 * R, `stroke="rgba(0,30,42,.08)" filter="url(#sn-b20)" transform="translate(0 ${30 * k})"`)}/>
+<g filter="url(#sn-b1)">
+<path d="${c}" ${sw(2 * R, 'stroke="rgba(110,165,215,.5)"')}/>
+<path d="${c}" ${sw(2 * R - 8 * k, 'stroke="rgba(246,250,253,.86)"')}/>
+<path d="${c}" ${sw(2 * R - 22 * k, 'stroke="rgba(236,244,250,.5)"')}/></g>
+<path d="${off(-R * .42)}" ${sw(R * .7, 'stroke="rgba(150,192,230,.42)" filter="url(#sn-b12)"')}/>
+<path d="${off(R * .5)}" ${sw(R * .55, 'stroke="rgba(70,130,210,.2)" filter="url(#sn-b12)"')}/>
+<path d="${off(R * .28)}" ${sw(R * .42, `stroke="#e4002b" stroke-opacity=".34" stroke-dasharray="${mob ? '120 900' : '260 1600'}" filter="url(#sn-b12)"`)}/>
+<path d="${off(-R * .74)}" ${sw(9 * k, 'stroke="#fff" filter="url(#sn-b4)"')}/>
+<path d="${off(-R * .74)}" ${sw(2.5 * k, 'stroke="#fff"')}/>
+<path d="${off(R * .8)}" ${sw(4 * k, 'stroke="rgba(255,255,255,.85)" filter="url(#sn-b1)"')}/>
+<path d="${off(-R)}" ${sw(1 * k, 'stroke="rgba(0,30,42,.16)"')}/>
+<path d="${off(R)}" ${sw(1.2 * k, 'stroke="rgba(2,60,130,.28)"')}/>
+<path d="${wire}" ${sw(2.4 * k, 'stroke="#fff"')}/>
+<path d="${wire}" ${sw(.9 * k, 'stroke="rgba(0,30,42,.2)" transform="translate(1.5 1.5)"')}/>`;
   };
   let tm; const later = () => { clearTimeout(tm); tm = setTimeout(draw, 120); };
   new ResizeObserver(later).observe(main); addEventListener('load', draw); draw();

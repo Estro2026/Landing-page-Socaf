@@ -37,7 +37,7 @@ Token in `shared/styles/tokens.css`; componenti in `shared/components/sections.j
 ## v0.4 (review G3, 15/12/2026)
 
 - Spazi: `--space` sopra e sotto ogni sezione (settori e formule senza spazio sotto perché finiscono al vivo), `--head-gap` 48 px sotto i titoli, `--gap` 24 px in tutte le griglie, `--box-pad` dentro i box.
-- Serpente di vetro (PROPOSTA): nastro SVG unico disegnato da `app.js` dietro `main`; le sezioni chiare sono trasparenti e lo lasciano vedere, quelle colorate lo coprono. Larghezza variabile per simulare le torsioni, riflesso rosso nelle pieghe. Sostituisce i nastri ritagliati nelle sezioni chiare; nella hero restano quelli della brochure.
+- Serpente di vetro (PROPOSTA): nastro SVG unico disegnato da `app.js` dietro `main`; le sezioni chiare sono trasparenti e lo lasciano vedere, quelle colorate lo coprono. Tubo di vetro a sezione costante come nella brochure V2 (archi lunghi e ampi, bordi azzurri, riflessi bianchi laterali, rifrazione rossa morbida, filo sottile che lo accompagna come in copertina). Sostituisce i nastri ritagliati nelle sezioni chiare; nella hero restano quelli della brochure.
 - `.glass-tint`: vetro chiaro su fondo rosso o scuro, come la capsula dell'header sopra la hero. Usato per gli indicatori trust e le formule di noleggio.
 - Tipologie: griglia 3 colonne con card identiche; la sesta cella è un box rosso con nota e CTA.
 - Noleggio: metà rossa più larga (1,3 : 1), formule in due box di vetro.
