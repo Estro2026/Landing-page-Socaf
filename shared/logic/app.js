@@ -100,31 +100,35 @@ $$('a', nav).forEach(a => a.addEventListener('click', closeMenu));
 document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
 document.addEventListener('click', ev => { if (!ev.target.closest('.hdr-shell')) closeMenu(); });
 
-// Serpente di vetro: lo stesso nastro della hero (ritaglio della brochure V2) ripetuto a catena lungo la pagina.
-// I pezzi si sovrappongono con le estremità sfumate, così il nastro sembra unico. Si vede nelle sezioni chiare
-// (trasparenti) e passa dietro quelle colorate, che sono opache. Decorativo, fuori dall'albero accessibile.
+// Serpente di vetro: un solo nastro (ritaglio della brochure V2) che scende dalla hero alla CTA finale.
+// È diviso in una fetta per sezione, tutte con le stesse coordinate di pagina: ogni fetta sta sopra lo
+// sfondo della sua sezione e sotto i contenuti, così il nastro attraversa anche le sezioni colorate senza tagli.
+// Decorativo, fuori dall'albero accessibile.
 (() => {
-  const main = $('main'), src = $('.r-hero')?.getAttribute('src'); if (!main || !src) return;
-  const box = document.createElement('div');
-  box.className = 'snake'; box.setAttribute('aria-hidden', 'true');
-  main.prepend(box);
+  const main = $('main'), src = main?.dataset.ribbon; if (!src) return;
+  const secs = $$('main > section');
+  const boxes = secs.map(s => { const d = document.createElement('div'); d.className = 'snake'; d.setAttribute('aria-hidden', 'true'); s.append(d); return d; });
   let last = '';
   const draw = () => {
     const W = main.clientWidth, H = main.scrollHeight, key = W + 'x' + H;
     if (key === last || !W) return; last = key;
     const top = main.getBoundingClientRect().top + scrollY;
-    const zones = $$('main > section.light').map(s => { const r = s.getBoundingClientRect(); return [r.top + scrollY - top, r.bottom + scrollY - top]; });
-    if (!zones.length) return;
+    const rects = secs.map(s => { const r = s.getBoundingClientRect(); return [r.top + scrollY - top, r.bottom + scrollY - top]; });
     const mob = W < 820, D = mob ? 700 : 1000, xr = W * (mob ? .92 : .88), xl = W * (mob ? .2 : .4);
-    const y0 = zones[0][0] - D * .6, y1 = zones[zones.length - 1][1] + D * .3;
-    let html = '';
-    for (let i = 0, y = y0; y < y1; i++, y += D) {
-      const x0 = i % 2 ? xl : xr, x1 = i % 2 ? xr : xl, dx = x1 - x0, len = Math.hypot(dx, D) / .78;
-      const ang = -Math.atan2(dx, D) * 180 / Math.PI, h = Math.round(len), w = Math.round(h * 337 / 992);
-      const cx = (x0 + x1) / 2, cy = y + D / 2;
-      html += `<img class="ribbon" src="${src}" alt="" width="${w}" height="${h}" decoding="async" style="left:${Math.round(cx - w / 2)}px;top:${Math.round(cy - h / 2)}px;height:${h}px;transform:rotate(${ang.toFixed(1)}deg)${i % 2 ? ' scaleX(-1)' : ''}">`;
+    // Termina nelle FAQ con l'estremità sfumata: la CTA finale resta senza grafica (richiesta di Sara).
+    const fin = secs.findIndex(s => s.id === 'cta-finale'), end = (fin > 0 ? rects[fin][0] : rects[rects.length - 1][1]) - (mob ? 120 : 200);
+    const n = Math.max(1, Math.floor(end / D)), step = end / n;
+    const pieces = [];
+    for (let i = 0; i < n; i++) {
+      const y = i * step, x0 = i % 2 ? xl : xr, x1 = i % 2 ? xr : xl, dx = x1 - x0, len = Math.hypot(dx, step) / .78;
+      const ang = -Math.atan2(dx, step) * 180 / Math.PI, h = Math.round(len), w = Math.round(h * 337 / 992);
+      pieces.push({ l: (x0 + x1) / 2 - w / 2, t: y + step / 2 - h / 2, w, h, ang, flip: i % 2, r: h / 2 + 10 });
     }
-    box.innerHTML = html;
+    boxes.forEach((b, k) => {
+      const [s0, s1] = rects[k];
+      b.innerHTML = k === fin ? '' : pieces.filter(p => p.t + p.h / 2 + p.r > s0 && p.t + p.h / 2 - p.r < s1).map(p =>
+        `<img class="ribbon" src="${src}" alt="" width="${p.w}" height="${p.h}" decoding="async" style="left:${Math.round(p.l)}px;top:${Math.round(p.t - s0)}px;height:${p.h}px;transform:rotate(${p.ang.toFixed(1)}deg)${p.flip ? ' scaleX(-1)' : ''}">`).join('');
+    });
   };
   let tm; const later = () => { clearTimeout(tm); tm = setTimeout(draw, 120); };
   new ResizeObserver(later).observe(main); addEventListener('load', draw); draw();

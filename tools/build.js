@@ -19,7 +19,7 @@ ${['tokens','base','sections'].map(n=>`<link rel="stylesheet" href="shared/style
 <body data-family="${c.slug}">
 <a class="skip" href="#contatti">Vai al modulo</a>
 ${s.header(global_)}
-<main>${s.hero(c,global_)}${s.trust(global_)}${s.types(c,global_)}${s.models(c,global_)}${s.sectors(c,global_)}${s.offers(c,global_)}${s.faq(c,global_)}${s.finalCta(c)}</main>
+<main data-ribbon="shared/img/glass-ribbon.webp">${s.hero(c,global_)}${s.trust(global_)}${s.types(c,global_)}${s.models(c,global_)}${s.sectors(c,global_)}${s.offers(c,global_)}${s.faq(c,global_)}${s.finalCta(c)}</main>
 ${s.footer(global_)}${s.stickyBar(global_)}
 <p class="preview-flag">Anteprima privata · nessun invio reale</p>
 <script>window.LANDING=${JSON.stringify(names).replace(/</g,'\\u003c')}</script>

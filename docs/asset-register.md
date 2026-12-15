@@ -48,5 +48,5 @@ Nessun file è `approved`: fonte e diritti vanno confermati. Originali in `Asset
 ## Review G3 (14/12/2026)
 
 - `landings/lavapavimenti/assets/hero-cut.webp`: LA 700-110R scontornata da `STATICHE/Lavapavimenti/Combinate/LA 700-110R/SOCAF-27.jpg` (rembg, solo sfondo). `pending`.
-- `shared/assets/img/glass-ribbon.webp`: nastro di vetro ritagliato dalla brochure (pagine esterne, copertina), trasparenza ricavata in locale. Usato nella hero e nel serpente lungo le sezioni chiare (ingrandito fino a circa 1,6×: serve l'originale in alta risoluzione). Provvisorio, vedi Q18.
+- `shared/assets/img/glass-ribbon.webp`: nastro di vetro ritagliato dalla brochure (pagine esterne, copertina), trasparenza ricavata in locale. Usato solo nel serpente, che parte dalla hero e attraversa le sezioni fino alle FAQ (ingrandito fino a circa 1,6×: serve l'originale in alta risoluzione). Provvisorio, vedi Q18.
 - `bolla.webp` non è più usata.

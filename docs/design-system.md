@@ -37,7 +37,7 @@ Token in `shared/styles/tokens.css`; componenti in `shared/components/sections.j
 ## v0.4 (review G3, 15/12/2026)
 
 - Spazi: `--space` sopra e sotto ogni sezione (settori e formule senza spazio sotto perché finiscono al vivo), `--head-gap` 48 px sotto i titoli, `--gap` 24 px in tutte le griglie, `--box-pad` dentro i box.
-- Serpente di vetro: lo stesso nastro della hero (`glass-ribbon.webp`) ripetuto a catena dietro `main` da `app.js`, pezzi alternati a specchio con estremità sfumate che si sovrappongono. Si vede nelle sezioni chiare, passa dietro quelle colorate. Opacità .85 desktop, .5 mobile.
+- Serpente di vetro: un solo nastro (`glass-ribbon.webp`) dalla hero alle FAQ, pezzi alternati a specchio con estremità sfumate. `app.js` lo divide in una fetta per sezione (`.snake`, z-index -1 nella sezione): sopra gli sfondi, anche rossi e scuri, sotto i contenuti, così attraversa i bordi senza tagli. Finisce sfumato prima della CTA finale. Nella hero non ci sono altri nastri. Opacità .85 desktop, .5 mobile.
 - `.glass-tint`: vetro chiaro su fondo rosso o scuro, come la capsula dell'header sopra la hero. Usato per gli indicatori trust e le formule di noleggio.
 - Tipologie: griglia 3 colonne con card identiche; la sesta cella è un box rosso con nota e CTA.
 - Noleggio: metà rossa più larga (1,3 : 1), formule in due box di vetro.
