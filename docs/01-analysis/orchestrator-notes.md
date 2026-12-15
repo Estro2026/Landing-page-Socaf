@@ -19,3 +19,4 @@
 - 15/12/2026 · Per content-language / accessibility: privacy link https://socaf.it/privacy-policy/ (nuova scheda, annunciata agli screen reader); footer con testo legale di Sara, Privacy e Cookie Policy e social presi da socaf.it il 15/12/2026.
 - 15/12/2026 · Per image-curator: foto prodotti su Basecamp, serve l'accesso di Sara nel browser; mancano i-mop, i-mop XL, LA 500-30, Magna.
 - 15/12/2026 · Per image-curator: scaricate da Basecamp le foto di i-mop XL, card i-mop, LA 500-30 e Magna (dettagli in asset-register). Da confermare: LA 500-30 (file condiviso con LA 430-30) e Magna (foto Fimap blu, diritti).
+- 15/12/2026 · Per responsive-device: fino a 820 px (dove compare la barra fissa) l header non mostra il numero verde, che resta nel pulsante «Chiama» della barra. Lo spazio per la barra è ora padding del footer, non del body: a fine pagina dietro i pulsanti c è il blu notte del footer.

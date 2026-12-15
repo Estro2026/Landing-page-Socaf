@@ -259,7 +259,10 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .sticky{position:fixed;z-index:45;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:6px;padding:6px;border-radius:var(--pill);background:rgba(255,255,255,.95);box-shadow:var(--glass-hi),0 18px 40px -16px rgba(0,30,42,.55)}
  @supports (backdrop-filter:blur(1px)){.sticky{background:rgba(255,255,255,.78);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}}
  .sticky .btn{min-height:48px;padding:8px 6px;font-size:.875rem;min-width:0}
- body{padding-bottom:calc(var(--sticky,64px) + 16px)}
+ /* Lo spazio per la barra fissa sta dentro il footer, così a fine pagina dietro i tre pulsanti c'è il suo colore. */
+ .site-footer{padding-bottom:calc(32px + var(--sticky,64px) + 16px)}
+ /* Su mobile il numero verde è già nella barra fissa («Chiama»): niente doppione nell'header. */
+ .hdr-phone{display:none}.hdr-menu{margin-left:auto}
  body.typing .sticky{display:none}
  .preview-flag{bottom:calc(var(--sticky,64px) + 22px)}
 }

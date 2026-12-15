@@ -21,3 +21,5 @@
 | 15/12/2026 | G3 | Titoli «Quale lavapavimenti ti serve?» e «Una lavapavimenti per ogni modo di lavorare» su una riga | APPROVATO (Sara) | copy-layout-typography |
 | 15/12/2026 | G3 | Footer: dati societari forniti da Sara, social e policy da socaf.it | APPROVATO (Sara) | content-language |
 | 15/12/2026 | G3 | Foto prodotti da Basecamp (vault 10069409253) | APPROVATO (Sara), da recuperare | image-curator |
+| 15/12/2026 | G3 | Mobile: togliere il numero verde dall'header | APPROVATO (Sara) | responsive-device |
+| 15/12/2026 | G3 | Mobile: a fine pagina lo sfondo dietro le 3 CTA fisse deve essere del colore del footer | APPROVATO (Sara) | responsive-device |
