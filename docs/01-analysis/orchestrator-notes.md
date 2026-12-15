@@ -9,3 +9,4 @@
 - 15/12/2026 · Per responsive-device: le forme di vetro nelle sezioni chiare e nella CTA finale sono nascoste sotto 820 px.
 - 15/12/2026 · Per ui-art-direction: vetro di fondo unico (serpente) disegnato in SVG dietro le sezioni chiare, visibile anche attraverso card e box di vetro; PROPOSTA da validare, in attesa dei render originali.
 - 15/12/2026 · Per precision-layout-qa: spazio verticale unico `--space` per tutte le sezioni, gap `--gap` per tutte le griglie, margine sotto i titoli di sezione 48 px.
+- 15/12/2026 · Per frontend-reviewer: WhatsApp gestito da un unico helper (`wa` in sections.js) per form e barra mobile; link reale solo quando `whatsapp` in shared/content.json ha un numero confermato.

@@ -66,6 +66,8 @@ textarea{resize:vertical}
 .context button{min-height:44px;border:1px solid var(--electric);background:#eef5ff;color:var(--jet);border-radius:var(--pill);padding:4px 12px;font:inherit;font-size:.8125rem;cursor:pointer}
 .status{margin:8px 0 0;font-weight:700}.status:empty{display:none}.status.bad{color:var(--deep-red)}
 .micro{margin:10px 0 0;font-size:.8125rem;color:var(--jet)}
+.micro a,.micro .link-btn{display:inline;padding:0;border:0;background:none;font:inherit;font-weight:700;color:var(--electric);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.micro a:hover,.micro .link-btn:hover{color:var(--red)}
 
 /* ---------- Trust ---------- */
 .trust{padding:var(--space) 0;overflow:hidden}

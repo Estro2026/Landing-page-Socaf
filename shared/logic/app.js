@@ -70,7 +70,7 @@ $$('.qa button').forEach(b => {
   set(false); b.addEventListener('click', () => set(answer.hidden));
 });
 
-$('[data-whatsapp]').addEventListener('click', () => { track('lead_whatsapp_click'); alert('Anteprima: numero WhatsApp da confermare.'); });
+$$('[data-whatsapp]').forEach(w => w.addEventListener('click', () => { track('lead_whatsapp_click'); if (w.tagName === 'BUTTON') alert('Anteprima: numero WhatsApp da confermare.'); }));
 $$('a[href^="tel:"]').forEach(a => a.addEventListener('click', () => track('lead_phone_click')));
 
 // Header: capsula scura sulla hero, chiara sul resto della pagina; menu e voce attiva.

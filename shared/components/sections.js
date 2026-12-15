@@ -20,17 +20,22 @@ ${cta('Richiedi informazioni',{source:'header'},'btn btn-sm hdr-cta')}
 const field = (id,label,type,auto,extra='') => `<div class="field"><label for="${id}">${label} <span aria-hidden="true">*</span></label>
 <input id="${id}" name="${id}" type="${type}" autocomplete="${auto}" required aria-describedby="${id}-err" ${extra}><p class="err" id="${id}-err"></p></div>`;
 
-exports.hero = c => `<section id="hero" class="hero"><div class="wrap hero-grid">
+// WhatsApp: link reale solo con numero confermato in shared/content.json; altrimenti avviso di anteprima.
+const wa = (g, label, cls = '') => g.whatsapp
+  ? `<a class="${cls}" href="https://wa.me/${g.whatsapp}" target="_blank" rel="noopener" data-whatsapp>${label}</a>`
+  : `<button class="${cls}" type="button" data-whatsapp>${label}</button>`;
+const micro = (txt, g) => e(txt).replace(e(g.phone.label), `<a href="${g.phone.href}">${e(g.phone.label)}</a>`).replace('WhatsApp', wa(g, 'WhatsApp', 'link-btn'));
+exports.hero = (c, g) => `<section id="hero" class="hero"><div class="wrap hero-grid">
 <div class="hero-stage">
 <div class="hero-bg" aria-hidden="true">${img(c.hero.img,'','',true)}</div>
 ${ribbon('r-hero')}${ribbon('r-hero2')}
 <div class="hero-copy"><h1>${e(c.hero.h1)}</h1><p class="sub">${e(c.hero.sub)}</p>${cta('Richiedi informazioni',{source:'hero'},'btn hero-cta')}</div>
 <figure class="hero-machine">${img(c.hero.cut,c.hero.alt,'',true)}</figure>
 </div>
-${exports.leadForm(c)}
+${exports.leadForm(c, g)}
 </div></section>`;
 
-exports.leadForm = c => `<div id="contatti" class="form-card glass-surface">
+exports.leadForm = (c, g) => `<div id="contatti" class="form-card glass-surface">
 <h2 id="form-title" tabindex="-1">${e(c.form.title)}</h2><p class="lead">${e(c.form.text)}</p>
 <form novalidate aria-labelledby="form-title">
 <div class="context" hidden><ul></ul></div>
@@ -43,7 +48,7 @@ ${[['new','Macchina nuova'],['rental','Macchina a noleggio'],['used','Macchina u
 <div class="field check"><label><input type="checkbox" id="privacy" name="privacy" required aria-describedby="privacy-err"> <span>Consenso privacy *</span></label><p class="err" id="privacy-err"></p></div>
 <button class="btn btn-block" type="submit">${e(c.form.submit)}</button>
 <p class="status" role="status" aria-live="polite"></p>
-</form><p class="micro">${e(c.form.micro)}</p></div>`;
+</form><p class="micro">${micro(c.form.micro, g)}</p></div>`;
 
 exports.trust = g => `<section id="trust" class="trust on-red"><div class="wrap">
 <h2>${e(g.trust.title)}</h2>
@@ -101,4 +106,4 @@ exports.footer = g => `<footer class="site-footer"><div class="wrap">
 exports.stickyBar = g => `<nav class="sticky" aria-label="Contatti rapidi">
 ${cta('Richiedi informazioni',{source:'sticky'},'btn')}
 <a class="btn btn-glass" href="${g.phone.href}">Chiama</a>
-<button class="btn btn-glass" type="button" data-whatsapp>WhatsApp</button></nav>`;
+${wa(g, 'WhatsApp', 'btn btn-glass')}</nav>`;
