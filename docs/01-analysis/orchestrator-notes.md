@@ -18,3 +18,4 @@
 - 15/12/2026 · Per copy-layout-typography: `.one-line` = titolo su una riga da 768 px in su, il corpo si riduce via `app.js` solo se non entra; sotto 768 va a capo (impossibile su una riga a dimensione leggibile). Helper `brand()` tiene «e Tecno-Clean» unito.
 - 15/12/2026 · Per content-language / accessibility: privacy link https://socaf.it/privacy-policy/ (nuova scheda, annunciata agli screen reader); footer con testo legale di Sara, Privacy e Cookie Policy e social presi da socaf.it il 15/12/2026.
 - 15/12/2026 · Per image-curator: foto prodotti su Basecamp, serve l'accesso di Sara nel browser; mancano i-mop, i-mop XL, LA 500-30, Magna.
+- 15/12/2026 · Per image-curator: scaricate da Basecamp le foto di i-mop XL, card i-mop, LA 500-30 e Magna (dettagli in asset-register). Da confermare: LA 500-30 (file condiviso con LA 430-30) e Magna (foto Fimap blu, diritti).

@@ -50,3 +50,16 @@ Nessun file è `approved`: fonte e diritti vanno confermati. Originali in `Asset
 - `landings/lavapavimenti/assets/hero-cut.webp`: LA 700-110R scontornata da `STATICHE/Lavapavimenti/Combinate/LA 700-110R/SOCAF-27.jpg` (rembg, solo sfondo). `pending`.
 - `shared/assets/img/glass-ribbon.webp`: nastro di vetro ritagliato dalla brochure (pagine esterne, copertina), trasparenza ricavata in locale. Usato solo nella hero. Provvisorio, vedi Q18.
 - `bolla.webp` non è più usata.
+
+## Foto prodotto da Basecamp (scaricate il 15/12/2026, su richiesta di Sara)
+
+Fonte: Basecamp SOCAF › MATERIALE › STATICHE › Lavapavimenti. Originali in `Assets/STATICHE/Lavapavimenti (Basecamp)/` (fuori da Git); web in `landings/lavapavimenti/assets/`, ritagliati sul soggetto, lato lungo 900 px, WebP q85, trasparenza conservata.
+
+| File web | Originale Basecamp | Uso | Stato |
+|---|---|---|---|
+| `imop-xl.webp` (384×848, 23 KB) | i-mop/i-mop-xl.png | Modello i-mop XL | approved (Sara) |
+| `tipo-imop.webp` (319×900, 25 KB) | i-mop/i-mop 36.png | Card tipologia i-mop | approved (Sara) |
+| `la500.webp` (900×860, 67 KB) | Uomo a terra/LA 430-30 – LA 500-30 .png | Modello LA 500-30 | pending: il file vale per due modelli, confermare che sia la LA 500-30 |
+| `magna.webp` (900×799, 69 KB) | Uomo a bordo/fimap_magna-base-e-plus.png | Modello Magna | pending: foto del produttore Fimap, livrea blu; confermare diritti d'uso e se esiste la versione Socaf |
+
+Altre foto nella stessa cartella, non usate: VIP 76 BT, MAXIMA 55 BT PRO, LA 511-40 BT, VIP 105, fimap MMG base, GMG combinata, LA 360-8-C, i-mop XXL.

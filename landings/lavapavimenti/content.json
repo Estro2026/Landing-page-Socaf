@@ -9,17 +9,17 @@
    {"id":"uomo-a-terra","name":"Uomo a terra","text":"Per superfici medie e ampie, con comandi intuitivi e guida ergonomica per l'operatore.","tags":"PMI, scuole, retail, imprese di pulizia","img":"la511","cut":true},
    {"id":"uomo-a-bordo","name":"Uomo a bordo","text":"L'operatore guida seduto e copre grandi superfici in meno tempo, anche con accessori per l'esterno.","tags":"Industria, logistica, GDO","img":"tipo-bordo"},
    {"id":"combinate","name":"Combinate","text":"Spazzano e lavano nello stesso passaggio: un solo giro per detriti e sporco.","tags":"Piazzali, magazzini, aree produttive","img":"tipo-combinate"},
-   {"id":"i-mop","name":"i-mop","text":"Leggera e agile, arriva sotto i tavoli e negli angoli stretti, con consumi ridotti di acqua e detergente.","tags":"HORECA, uffici, spazi con molti arredi","img":null}
+   {"id":"i-mop","name":"i-mop","text":"Leggera e agile, arriva sotto i tavoli e negli angoli stretti, con consumi ridotti di acqua e detergente.","tags":"HORECA, uffici, spazi con molti arredi","img":"tipo-imop","cut":true}
   ]},
  "models":{"title":"Le lavapavimenti più richieste dai nostri clienti","intro":"I modelli che installiamo di più nelle aziende come la tua.","cta":"Richiedi informazioni",
   "labels":["Larghezza di lavoro","Resa oraria (fino a)","Alimentazione","Serbatoi soluzione / recupero"],
   "items":[
    {"id":"socaf-mini","name":"Socaf MINI","type":"piccole","specs":["34 cm","680 m²/h","Batteria al litio 25,6 V","1,2 l / 1 l"],"img":"mini","cut":true},
-   {"id":"i-mop-xl","name":"i-mop XL","type":"i-mop","specs":["46 cm","1.800 m²/h","2 batterie 24 V, 60–70 min ciascuna","4 l / fino a 8 l"],"img":null},
-   {"id":"la-500-30","name":"LA 500-30","type":"uomo-a-terra","specs":["51 cm","1.850 m²/h","24 V","30 l / 33 l"],"img":null},
+   {"id":"i-mop-xl","name":"i-mop XL","type":"i-mop","specs":["46 cm","1.800 m²/h","2 batterie 24 V, 60–70 min ciascuna","4 l / fino a 8 l"],"img":"imop-xl","cut":true},
+   {"id":"la-500-30","name":"LA 500-30","type":"uomo-a-terra","specs":["51 cm","1.850 m²/h","24 V","30 l / 33 l"],"img":"la500","cut":true},
    {"id":"la-511-40-bt","name":"LA 511-40 BT","type":"uomo-a-terra","specs":["51 cm","2.040 m²/h","Batteria 24 V, fino a 2 h","40 l / 40 l"],"img":"la511","cut":true},
    {"id":"la-560-67-b","name":"LA 560-67 B","type":"uomo-a-bordo","specs":["56 cm","3.000 m²/h","24 V","67 l / 66 l"],"img":"la560","cut":true},
-   {"id":"magna","name":"Magna","type":"uomo-a-bordo","specs":["100 cm","6.300 m²/h (reale)","Batteria 36 V, fino a 7 h","190 l / 195 l"],"img":null}
+   {"id":"magna","name":"Magna","type":"uomo-a-bordo","specs":["100 cm","6.300 m²/h (reale)","Batteria 36 V, fino a 7 h","190 l / 195 l"],"img":"magna","cut":true}
   ]},
  "sectors":{"title":"Una lavapavimenti per ogni modo di lavorare","intro":"Ogni settore ha i suoi tempi e i suoi spazi. Ecco come ti aiutiamo nel tuo.",
   "items":[
