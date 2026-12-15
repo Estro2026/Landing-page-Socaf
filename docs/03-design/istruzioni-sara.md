@@ -25,3 +25,4 @@
 | 15/12/2026 | G3 | Mobile: a fine pagina lo sfondo dietro le 3 CTA fisse deve essere del colore del footer | APPROVATO (Sara) | responsive-device |
 | 15/12/2026 | G3 | «Chiama» avvia la chiamata; «WhatsApp» apre la chat con il numero che Sara manderà | APPROVATO (Sara) | frontend-reviewer |
 | 15/12/2026 | G3 | Al tocco/hover il testo dei pulsanti deve restare leggibile (es. «Chiama» nella barra fissa mobile): controllare tutti i contrasti degli stati | APPROVATO (Sara) | accessibility |
+| 15/12/2026 | G3 | «Tutta la cartella deve essere su GitHub» (anche materiali e immagini) | APPROVATO (Sara): repository reso privato da Sara, poi caricati Assets, copy e brief Word, PDF VI. Fuori: copia del sito (altro repo, 3,3 GB) e font (licenza) | technical-analysis |

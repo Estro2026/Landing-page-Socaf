@@ -1,12 +1,10 @@
-# Materiali originali e riservati: restano solo in locale
+# Repository privato (deciso da Sara il 15/12/2026): materiali del cliente inclusi.
+# Restano fuori solo la copia del repository del sito (è un altro repo, 3,3 GB, video oltre i limiti di GitHub)
+# e i file che si rigenerano.
 /references/*
 !/references/README.md
-/Assets/
-/Lavapavimenti/
-*.docx
-*.pdf
 *.zip
-# Font: nessun file finché non c'è una licenza web
+# Font: fuori finché non c'è una licenza che ne consenta la copia nel repository
 *.otf
 *.ttf
 *.woff
