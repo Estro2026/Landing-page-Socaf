@@ -26,3 +26,10 @@ Token in `shared/styles/tokens.css`; componenti in `shared/components/sections.j
 - Hero: 100svh, foto sfocata di fondo, macchina scontornata in primo piano, form a destra; su mobile hero corta, con il form che entra nella prima schermata.
 - Sezioni al vivo: settori a mosaico da bordo a bordo, formule in due metà, fascia assistenza piena. Testo delle foto in alto, in basso o a destra (`text_pos`) per non coprire la macchina.
 - Footer scuro come nel sito: contatti, voci di pagina, marchi del gruppo.
+
+## v0.3 (review G3, 15/12/2026)
+
+- Vetro liquido: estremità sfumate con maschera (`.ribbon`), una sola forma per sezione chiara, nello spazio vuoto accanto al titolo; nella FAQ esce da dietro la lista; nella CTA finale parte dal bordo superiore (`.ribbon.flush`) tra testo e macchina. Sotto 820 px restano solo quelle della hero.
+- Noleggio: niente foto; le due formule affiancate con nome in maiuscoletto, durata in grande e descrizione.
+- Header: numero verde come pulsante verde «Numero verde | 800 480110» (token `--call`); sotto 1180 px solo il numero, sotto 420 px solo l'icona.
+- Footer: solo colonne (contatti, voci di pagina, gruppo) e riga legale.

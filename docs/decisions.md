@@ -9,3 +9,5 @@
 | 14/12/2026 | Numero di contatto: quello dei brief (800 480110) | APPROVATO (Sara) |
 | 14/12/2026 | Piano G1, stack statico con generatore Node, scontorni dalle foto reali | APPROVATO (Sara) |
 | 14/12/2026 | Review G3: header fisso con voci di sezione, header e footer come nel sito, hero a tutta viewport, sezioni al vivo, vetro della brochure al posto della bolla | APPROVATO (Sara) |
+| 15/12/2026 | Pulsante numero verde verde (#15803d) come nel mockup del sito, fuori palette VI | APPROVATO (Sara) |
+| 15/12/2026 | Footer senza logo e senza CTA | APPROVATO (Sara) |

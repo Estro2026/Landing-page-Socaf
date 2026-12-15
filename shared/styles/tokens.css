@@ -1,4 +1,5 @@
 :root{
+ --call:#15803d; --call-hover:#0f6a31; /* pulsante numero verde come nel mockup del sito: APPROVATO (Sara), fuori palette VI */
  --red:#e4002b;--blue:#0085cf;--deep-red:#a31000;--soft-red:#f33f54;--electric:#0255b3;--crystal:#4fbdf7;
  --jet:#001e2a;--steel:#636362;--liquid:#dbdbdb;--white:#fff;--paper:#f4f6f8;--mist:#eaf3f9;
  --display:"BC Novatica",system-ui,sans-serif;

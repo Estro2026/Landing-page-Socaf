@@ -12,7 +12,7 @@ exports.header = g => `<header class="site-header" id="top">
 <div class="hdr-shell">
 <a class="hdr-logo" href="#hero" aria-label="Socaf, soluzioni per il cleaning: torna all'inizio"><img class="logo-w" src="shared/logo/socaf21-payoff-rgb-white.svg" alt="" width="118" height="42"><img class="logo-c" src="shared/logo/socaf21-payoff-rgb.svg" alt="" width="118" height="42"></a>
 <nav class="hdr-nav" id="hdr-nav" aria-label="Sezioni della pagina"><ul>${g.nav.map(([id,l])=>`<li><a href="#${id}">${e(l)}</a></li>`).join('')}</ul></nav>
-<a class="hdr-phone" href="${g.phone.href}" aria-label="Chiama il numero verde ${g.phone.label}">${phoneIcon}<span>${g.phone.label}</span></a>
+<a class="hdr-phone" href="${g.phone.href}" aria-label="Chiama il numero verde ${g.phone.label}">${phoneIcon}<span class="lbl" aria-hidden="true">Numero verde</span><span class="num">${g.phone.label}</span></a>
 ${cta('Richiedi informazioni',{source:'header'},'btn btn-sm hdr-cta')}
 <button class="hdr-menu" type="button" aria-expanded="false" aria-controls="hdr-nav">Menu</button>
 </div></header>`;
@@ -50,7 +50,7 @@ exports.trust = g => `<section id="trust" class="trust on-red"><div class="wrap"
 <ul class="logos"><li><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf" loading="lazy"></li><li><img src="shared/logo/bottoni-bianco.svg" alt="Bottoni" loading="lazy"></li><li><img src="shared/logo/tecnoclean-bianco.svg" alt="Tecno-Clean" loading="lazy"></li></ul>
 <ul class="proofs">${g.trust.items.map(t=>`<li>${e(t)}</li>`).join('')}</ul></div></section>`;
 
-exports.types = (c,g) => `<section id="tipologie" class="types light">${ribbon('r-types-a')}${ribbon('r-types-b')}<div class="wrap">
+exports.types = (c,g) => `<section id="tipologie" class="types light">${ribbon('r-types')}<div class="wrap">
 <header class="head reveal">${eyebrow(g,'tipologie')}<h2>${e(c.types.title)}</h2><p>${e(c.types.intro)}</p></header>
 <ul class="type-grid">${c.types.items.map(t=>`<li class="type-card glass-visual reveal"><div class="media${t.cut?' cut':''}">${t.img?img(t.img,'Lavapavimenti '+t.name):missing(t.name)}</div>
 <div class="body"><h3>${e(t.name)}</h3><p>${e(t.text)}</p><p class="tags">${e(t.tags)}</p></div></li>`).join('')}</ul>
@@ -75,9 +75,9 @@ exports.offers = (c,g) => { const {rental:r,used:u}=c.offers; return `<section i
 <div class="wrap offers-head">${eyebrow(g,'formule')}<h2 class="reveal">${e(c.offers.title)}</h2></div>
 <div class="offer-grid">
 <article class="offer rental on-red"><div class="offer-inner"><h3>${e(r.title)}</h3><p>${e(r.lead)}</p>
-<dl>${r.plans.map(([t,d])=>`<div><dt>${e(t)}</dt><dd>${e(d)}</dd></div>`).join('')}</dl>
+<dl class="plans">${r.plans.map(([t,d])=>{const i=t.indexOf(', ');return `<div><dt>${i>0?`<span class="plan-name">${e(t.slice(0,i))}<span class="sr-only">,</span></span> <span class="plan-time">${e(t.slice(i+2))}</span>`:e(t)}</dt><dd>${e(d)}</dd></div>`}).join('')}</dl>
 ${cta(r.cta,{source:'noleggio',offer:'rental',request:'quote'},'btn btn-white')}</div>
-<img class="product" src="assets/la511.webp" alt="" loading="lazy" decoding="async"></article>
+</article>
 <article class="offer used">${img('usato','')}<div class="body glass-surface"><h3>${e(u.title)}</h3><p>${e(u.lead)}</p>
 ${cta(u.cta,{source:'usato',offer:'used',request:'availability'},'btn')}</div></article></div>
 <div class="assist"><div class="wrap"><p>${e(g.assistance.text)}</p>${cta(g.assistance.cta,{source:'assistenza',request:'assistance'},'btn btn-line')}</div></div></section>`; };
@@ -86,13 +86,11 @@ exports.faq = (c,g) => `<section id="faq" class="faq light">${ribbon('r-faq')}<d
 <header class="head reveal">${eyebrow(g,'faq')}<h2>${e(c.faq.title)}</h2></header>
 <div class="faq-list glass-visual reveal">${c.faq.items.map(([q,a],i)=>`<div class="qa"><h3><button type="button" aria-expanded="true" aria-controls="a${i}">${e(q)}</button></h3><div class="answer" id="a${i}"><p>${e(a)}</p></div></div>`).join('')}</div></div></section>`;
 
-exports.finalCta = c => `<section id="cta-finale" class="final on-red"><div class="wrap">
+exports.finalCta = c => `<section id="cta-finale" class="final on-red">${ribbon('r-final flush')}<div class="wrap">
 <div class="final-copy reveal"><h2>${e(c.finalCta.title)}</h2><p>${e(c.finalCta.text)}</p>${cta(c.finalCta.cta,{source:'cta-finale'},'btn btn-white')}</div>
-<div class="final-media">${ribbon('r-final')}<img class="product" src="assets/${c.finalCta.img}.webp" alt="${e(c.finalCta.alt)}" loading="lazy" decoding="async"></div></div></section>`;
+<div class="final-media"><img class="product" src="assets/${c.finalCta.img}.webp" alt="${e(c.finalCta.alt)}" loading="lazy" decoding="async"></div></div></section>`;
 
 exports.footer = g => `<footer class="site-footer"><div class="wrap">
-<div class="ft-top"><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf, soluzioni per il cleaning" width="150" height="54" loading="lazy">
-${cta('Richiedi informazioni',{source:'footer'},'btn')}</div>
 <div class="ft-cols">
 <div><h4>Contatti</h4><ul><li>Numero verde <a class="strong" href="${g.phone.href}">${g.phone.label}</a></li><li><a href="mailto:${g.footer.email}">${g.footer.email}</a></li><li>${e(g.footer.address)}</li></ul></div>
 <div><h4>In questa pagina</h4><ul>${g.nav.map(([id,l])=>`<li><a href="#${id}">${e(l)}</a></li>`).join('')}</ul></div>

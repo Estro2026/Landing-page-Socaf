@@ -18,3 +18,7 @@ Mancano le foto di i-mop (tipologia), i-mop XL, LA 500-30, Magna. Due settori se
 ## Review G3 (14/12/2026)
 Verificato: hero 100vh a 1440×900 e 1280×720 con form intero visibile; mobile 390 e tablet 768 con hero a tutta altezza; nessuno scorrimento orizzontale a 1440, 768, 390, 320; menu mobile apre e chiude; 20 pulsanti verso il form con contesto corretto; invio dimostrativo con un solo `Ads_form_submit`; console senza errori.
 Non verificato: tastiera e screen reader completi, Safari/Firefox, performance con blur su telefono reale, 360 px.
+
+## Review G3, secondo giro (15/12/2026)
+Verificato con screenshot (Edge headless, `docs/qa/g3/`): 1440×900, 1280×720, 390×844. Nessuno scorrimento orizzontale a 1440, 768, 360, 320. 19 pulsanti verso il form con contesto corretto; console senza errori.
+Non verificato: Safari e Firefox (maschera sulle forme di vetro), telefono reale.
