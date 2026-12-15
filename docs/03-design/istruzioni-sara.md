@@ -43,3 +43,4 @@
 | 15/12/2026 | G4 | Idropulitrici, «Un'idropulitrice per ogni lavoro»: alcuni blocchi di testo devono stare sopra le immagini, come nella lavapavimenti | APPROVATO (Sara) | ui-art-direction, image-curator, responsive-device |
 | 15/12/2026 | G4 | Spazzatrici e idropulitrici, hero mobile: la macchina deve essere centrata come nella lavapavimenti | APPROVATO (Sara) | responsive-device, ui-art-direction |
 | 15/12/2026 | G4 | Idropulitrici, mobile, «Un'idropulitrice per ogni lavoro»: i testi che su desktop stanno sulle immagini devono stare sulle immagini anche su mobile | APPROVATO (Sara) | responsive-device, ui-art-direction |
+| 15/12/2026 | G4 | Spazzatrici e idropulitrici: standardizzare margini, padding, gap e spazi prima e dopo le sezioni come nella lavapavimenti | APPROVATO (Sara) | precision-layout-qa, responsive-device |
