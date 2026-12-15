@@ -5,6 +5,9 @@ const missing = label => `<div class="ph" role="img" aria-label="Foto ${e(label)
 const cta = (label, ctx, cls='btn') => `<a class="${cls}" href="#contatti" ${Object.entries(ctx).map(([k,v])=>`data-${k}="${e(v)}"`).join(' ')}>${e(label)}</a>`;
 // Vetro liquido: forma estratta dalla brochure V2, solo decorativa.
 const ribbon = cls => `<img class="ribbon ${cls}" src="shared/img/glass-ribbon.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">`;
+// I nomi dei marchi non vanno a capo; la «e» che li precede resta con il marchio.
+const brand = s => s.replace(/(e )?Tecno-Clean/g, m => `<span class="nowrap">${m.replace(' ', '&nbsp;')}</span>`);
+const socialIcon = { facebook: '<path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/>', instagram: '<rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/>', linkedin: '<path fill="currentColor" d="M4.5 9h3v11h-3zM6 3.8a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6M10 9h2.9v1.5c.4-.8 1.4-1.7 3-1.7 3.1 0 3.6 2 3.6 4.7V20h-3v-5.8c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3V20h-3z"/>', youtube: '<path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8M10 15V9l5.2 3z"/>', x: '<path fill="currentColor" d="M17.6 3.5h3l-6.6 7.5 7.7 9.5h-6l-4.7-6-5.4 6h-3l7-8L2.3 3.5h6.2l4.3 5.6zm-1 15.3h1.7L7.5 5.2H5.7z"/>' };
 const eyebrow = (g, id) => { const n = g.nav.find(([k]) => k === id); return n ? `<p class="eyebrow">${e(n[1])}</p>` : ''; };
 const phoneIcon = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>';
 
@@ -45,18 +48,18 @@ exports.leadForm = (c, g) => `<div id="contatti" class="form-card glass-surface"
 ${[['new','Macchina nuova'],['rental','Macchina a noleggio'],['used','Macchina usata']].map(([v,l])=>`<label><input type="radio" name="offer_type" value="${v}" required><span>${l}</span></label>`).join('')}
 </div><p class="err" id="offer-err"></p></fieldset>
 <div class="field"><label for="messaggio">Messaggio</label><textarea id="messaggio" name="messaggio" rows="2" placeholder="${e(c.form.placeholder)}"></textarea></div>
-<div class="field check"><label><input type="checkbox" id="privacy" name="privacy" required aria-describedby="privacy-err"> <span>Consenso privacy *</span></label><p class="err" id="privacy-err"></p></div>
+<div class="field check"><label><input type="checkbox" id="privacy" name="privacy" required aria-describedby="privacy-err"> <span>Consenso <a href="${g.privacy_url}" target="_blank" rel="noopener">privacy<span class="sr-only"> (si apre in una nuova scheda)</span></a> *</span></label><p class="err" id="privacy-err"></p></div>
 <button class="btn btn-block" type="submit">${e(c.form.submit)}</button>
 <p class="status" role="status" aria-live="polite"></p>
 </form><p class="micro">${micro(c.form.micro, g)}</p></div>`;
 
 exports.trust = g => `<section id="trust" class="trust on-red"><div class="wrap">
-<h2>${e(g.trust.title)}</h2>
+<h2>${brand(e(g.trust.title))}</h2>
 <ul class="logos"><li><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf" loading="lazy"></li><li><img src="shared/logo/bottoni-bianco.svg" alt="Bottoni" loading="lazy"></li><li><img src="shared/logo/tecnoclean-bianco.svg" alt="Tecno-Clean" loading="lazy"></li></ul>
 <ul class="proofs">${g.trust.items.map(t=>`<li class="glass-tint">${e(t)}</li>`).join('')}</ul></div></section>`;
 
 exports.types = (c,g) => `<section id="tipologie" class="types light"><div class="wrap">
-<header class="head reveal">${eyebrow(g,'tipologie')}<h2>${e(c.types.title)}</h2><p>${e(c.types.intro)}</p></header>
+<header class="head wide reveal">${eyebrow(g,'tipologie')}<h2 class="one-line">${e(c.types.title)}</h2><p>${e(c.types.intro)}</p></header>
 <ul class="type-grid">${c.types.items.map(t=>`<li class="type-card glass-visual reveal"><div class="media${t.cut?' cut':''}">${t.img?img(t.img,'Lavapavimenti '+t.name):missing(t.name)}</div>
 <div class="body"><h3>${e(t.name)}</h3><p>${e(t.text)}</p><p class="tags">${e(t.tags)}</p></div></li>`).join('')}
 <li class="type-foot on-red reveal"><p class="note">${e(c.types.note)}</p>
@@ -72,7 +75,7 @@ return `<section id="modelli" class="models light"><div class="wrap">
 ${cta(m.cta,{source:'modello',model:x.id,type:x.type},'btn')}</div></li>`).join('')}</ul></div></section>`; };
 
 exports.sectors = (c,g) => `<section id="settori" class="sectors light"><div class="wrap">
-<header class="head reveal">${eyebrow(g,'settori')}<h2>${e(c.sectors.title)}</h2><p>${e(c.sectors.intro)}</p></header></div>
+<header class="head wide reveal">${eyebrow(g,'settori')}<h2 class="one-line">${e(c.sectors.title)}</h2><p>${e(c.sectors.intro)}</p></header></div>
 <ul class="sector-grid">${c.sectors.items.map(s=>`<li class="sector s-${e(s.id)} ${s.img?'photo text-'+(s.text_pos||'bottom'):s.style}">${s.img?img(s.img,''):''}
 <div class="body"><h3>${e(s.name)}</h3><p>${e(s.text)}</p>${cta(s.cta,{source:'settore',sector:s.id,request:s.request},'more')}</div></li>`).join('')}</ul></section>`;
 
@@ -101,7 +104,9 @@ exports.footer = g => `<footer class="site-footer"><div class="wrap">
 <div><h4>In questa pagina</h4><ul>${g.nav.map(([id,l])=>`<li><a href="#${id}">${e(l)}</a></li>`).join('')}</ul></div>
 <div><h4>Il gruppo</h4><ul class="ft-logos"><li><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf" loading="lazy"></li><li><img src="shared/logo/bottoni-bianco.svg" alt="Bottoni" loading="lazy"></li><li><img src="shared/logo/tecnoclean-bianco.svg" alt="Tecno-Clean" loading="lazy"></li></ul></div>
 </div>
-<p class="ft-legal">Socaf · ${e(g.footer.address)}</p></div></footer>`;
+<div class="ft-bottom"><div class="ft-legal">${g.footer.legal.map(t=>`<p>${e(t)}</p>`).join('')}
+<p class="ft-policy">${g.footer.policies.map(([l,u])=>`<a href="${u}" target="_blank" rel="noopener">${e(l)}<span class="sr-only"> (si apre in una nuova scheda)</span></a>`).join('')}</p></div>
+<ul class="ft-social" aria-label="Socaf sui social">${g.social.map(([k,l,u])=>`<li><a href="${u}" target="_blank" rel="noopener" aria-label="${e(l)} (si apre in una nuova scheda)"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20">${socialIcon[k]}</svg></a></li>`).join('')}</ul></div></div></footer>`;
 
 exports.stickyBar = g => `<nav class="sticky" aria-label="Contatti rapidi">
 ${cta('Richiedi informazioni',{source:'sticky'},'btn')}

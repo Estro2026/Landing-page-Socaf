@@ -100,6 +100,11 @@ $$('a', nav).forEach(a => a.addEventListener('click', closeMenu));
 document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
 document.addEventListener('click', ev => { if (!ev.target.closest('.hdr-shell')) closeMenu(); });
 
+// Titoli su una riga: dal tablet in su, se il titolo non entra, il corpo si riduce quanto basta.
+const fit = () => $$('.one-line').forEach(h => { h.style.fontSize = '';
+  if (innerWidth >= 768 && h.scrollWidth > h.clientWidth) h.style.fontSize = (parseFloat(getComputedStyle(h).fontSize) * h.clientWidth / h.scrollWidth * .99) + 'px'; });
+document.fonts.ready.then(fit); addEventListener('resize', fit); fit();
+
 const bar = $('.sticky');
 const size =() => document.body.style.setProperty('--sticky', (bar.offsetHeight || 0) + 'px');
 addEventListener('resize', size); size();

@@ -10,7 +10,7 @@
 | Q06 | Modelli, specifiche, certificazioni (ISO per Bottoni e Tecno-Clean risulta da confermare nel sito) | copy §3, §5 | Cliente | Sez. 03, 05 | Aperta |
 | Q07 | Asset mancanti (vedi asset-register.md) | — | Sara/grafica | Master | Aperta |
 | Q08 | Contatto entro 12–24 h, ricontatto entro 48 h (copy), «pronto intervento entro 48 ore» (sito) | brief, copy, sito | Cliente | Form | Aperta |
-| Q09 | Privacy, CRM, thank-you, tracking; conferma 800 480110 anche per WhatsApp | copy §2 | Sviluppo/ADV | Form, sticky bar | Aperta |
+| Q09 | CRM, thank-you, tracking; numero WhatsApp (in arrivo da Sara). Privacy: link a socaf.it/privacy-policy/ deciso il 15/12 | copy §2 | Sviluppo/ADV | Form, sticky bar | Aperta |
 | Q10 | KPI per campagna e split PMax | brief | ADV | Nessuno sul design | Aperta |
 | Q11 | Repository `Estro2026/Landing-page-Socaf` pubblica per decisione di Sara (14/12/2026), in deroga a CLAUDE.md §3 | bootstrap | Sara | Documenti interni visibili | Chiusa |
 | Q12 | Font: file locali BC Novatica «TEST», non usabili. BC Novatica e Neue Haas Unica risultano su Adobe Fonts (web): serve un Web Project con account Creative Cloud. La repo del sito pubblica contiene i file di prova | handoff, sito, fonts.adobe.com | Sara | VI finale | **Aperta, bloccante per la pubblicazione** |

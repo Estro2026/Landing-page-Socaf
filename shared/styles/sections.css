@@ -62,6 +62,7 @@ textarea{resize:vertical}
 .choices input:focus-visible+span{outline:3px solid var(--electric);outline-offset:2px}
 .field.check label{display:flex;gap:10px;align-items:center;min-height:32px;font-weight:400}
 .check input{width:20px;height:20px;accent-color:var(--red)}
+.check a{color:var(--electric);font-weight:700;text-decoration:underline;text-underline-offset:3px}.check a:hover{color:var(--red)}
 .context ul{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
 .context button{min-height:44px;border:1px solid var(--electric);background:#eef5ff;color:var(--jet);border-radius:var(--pill);padding:4px 12px;font:inherit;font-size:.8125rem;cursor:pointer}
 .status{margin:8px 0 0;font-weight:700}.status:empty{display:none}.status.bad{color:var(--deep-red)}
@@ -192,7 +193,13 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
 .site-footer a:hover{text-decoration:underline;text-underline-offset:4px}
 .site-footer a.strong{font:700 1rem var(--display)}
 .ft-logos{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}.ft-logos img{height:30px;width:auto}
-.ft-legal{margin:0;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);font-size:.8125rem;color:rgba(255,255,255,.66)}
+.ft-bottom{display:flex;justify-content:space-between;align-items:flex-start;gap:24px 48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+.ft-legal{max-width:880px;font-size:.8125rem;line-height:1.55;color:rgba(255,255,255,.66)}.ft-legal p{margin:0 0 6px}
+.ft-policy{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:10px!important}.site-footer .ft-policy a{color:rgba(255,255,255,.86);font-size:.8125rem;text-decoration:underline;text-underline-offset:3px}
+.ft-social{display:flex;gap:8px;flex:none}.ft-social li{margin:0}
+.site-footer .ft-social a{justify-content:center;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.22);transition:background .2s var(--ease),border-color .2s var(--ease)}
+.site-footer .ft-social a:hover{background:var(--red);border-color:var(--red);text-decoration:none}
+@media (max-width:820px){.ft-bottom{flex-direction:column-reverse}}
 
 .sticky{display:none}
 

@@ -15,6 +15,10 @@ a{color:var(--electric)}
 .wrap{max-width:calc(var(--max) + 2*var(--pad));margin:0 auto;padding:0 var(--pad)}
 section{position:relative;scroll-margin-top:var(--hdr)}
 .head{position:relative;max-width:720px;margin-bottom:var(--head-gap)}
+/* Titoli richiesti su una riga (Sara 15/12): dal tablet in su la dimensione si adatta alla larghezza; sul telefono vanno a capo. */
+.head.wide{max-width:none}.head.wide p{max-width:720px}
+@media (min-width:768px){.one-line{white-space:nowrap}}
+.nowrap{white-space:nowrap}
 .head p{font-size:1.125rem}
 /* Etichetta di sezione: barra a 42° come nella brochure */
 .eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 18px;font:700 .9375rem/1 var(--display);color:var(--electric)}

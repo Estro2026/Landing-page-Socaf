@@ -1,8 +1,89 @@
 {
- "phone":{"label":"800 480110","href":"tel:800480110"},
- "whatsapp":null,
- "nav":[["tipologie","Tipologie"],["modelli","Modelli"],["settori","Settori"],["formule","Noleggio e usato"],["faq","FAQ"]],
- "trust":{"title":"Socaf, Bottoni e Tecno-Clean: un unico gruppo per la pulizia professionale","items":["Dal 1982 al fianco delle aziende","Presenti in tutto il Nord Italia","Oltre 40.000 clienti","Assistenza e pronto intervento","Certificazioni ISO 9001, ISO 14001 e ISO 45001"]},
- "assistance":{"text":"Qualunque formula scegli, ti segue l'assistenza Socaf: pronto intervento, ricambi originali e manutenzione programmata.","cta":"Parla con un consulente"},
- "footer":{"address":"Via Trieste 14, 24046 Osio Sotto (BG)","email":"info@socaf.it"}
+ "phone": {
+  "label": "800 480110",
+  "href": "tel:800480110"
+ },
+ "whatsapp": null,
+ "nav": [
+  [
+   "tipologie",
+   "Tipologie"
+  ],
+  [
+   "modelli",
+   "Modelli"
+  ],
+  [
+   "settori",
+   "Settori"
+  ],
+  [
+   "formule",
+   "Noleggio e usato"
+  ],
+  [
+   "faq",
+   "FAQ"
+  ]
+ ],
+ "trust": {
+  "title": "Socaf, Bottoni e Tecno-Clean: un unico gruppo per la pulizia professionale",
+  "items": [
+   "Dal 1982 al fianco delle aziende",
+   "Presenti in tutto il Nord Italia",
+   "Oltre 40.000 clienti",
+   "Assistenza e pronto intervento",
+   "Certificazioni ISO 9001, ISO 14001 e ISO 45001"
+  ]
+ },
+ "assistance": {
+  "text": "Qualunque formula scegli, ti segue l'assistenza Socaf: pronto intervento, ricambi originali e manutenzione programmata.",
+  "cta": "Parla con un consulente"
+ },
+ "footer": {
+  "address": "Via Trieste 14, 24046 Osio Sotto (BG)",
+  "email": "info@socaf.it",
+  "legal": [
+   "Socaf S.p.A. - Via Trieste, 14 - 24046 Osio Sotto - BG - Cap. Soc. € 1.000.000,00 i.v. – REA BG 197182 – Reg. Imp. BG – Cod. Fisc. e Part. IVA IT 01331640167",
+   "Soggetta alla Direzione e Coordinamento (Art. 2497 bis C.c.) di AMA HOLDING SRL CF 04792850168 - Sede Legale: Via Trieste, 14 – 24046 OSIO SOTTO (BG)"
+  ],
+  "policies": [
+   [
+    "Privacy Policy",
+    "https://socaf.it/privacy-policy/"
+   ],
+   [
+    "Cookie Policy",
+    "https://socaf.it/cookie-policy/"
+   ]
+  ]
+ },
+ "privacy_url": "https://socaf.it/privacy-policy/",
+ "social": [
+  [
+   "facebook",
+   "Facebook",
+   "https://www.facebook.com/socafspa/"
+  ],
+  [
+   "instagram",
+   "Instagram",
+   "https://www.instagram.com/socaf_spa/"
+  ],
+  [
+   "linkedin",
+   "LinkedIn",
+   "https://it.linkedin.com/company/socaf-s-p-a-"
+  ],
+  [
+   "youtube",
+   "YouTube",
+   "https://www.youtube.com/user/SOCAFspa"
+  ],
+  [
+   "x",
+   "X (Twitter)",
+   "https://twitter.com/SocafSpa"
+  ]
+ ]
 }

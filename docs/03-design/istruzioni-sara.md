@@ -16,3 +16,8 @@
 | 15/12/2026 | G3 | Il serpente deve riprendere la forma usata nella hero | APPROVATO (Sara) | ui-art-direction |
 | 15/12/2026 | G3 | Deve rimanere solo la forma a serpente e deve attraversare le sezioni, così non si vedono i tagli | APPROVATO (Sara) | ui-art-direction, frontend-reviewer |
 | 15/12/2026 | G3 | Togliere la grafica dallo sfondo della pagina: resta solo nella hero, come prima del serpente | APPROVATO (Sara) | ui-art-direction |
+| 15/12/2026 | G3 | Form: dicitura «Consenso privacy *» con link alla privacy policy di socaf.it | APPROVATO (Sara) | content-language, accessibility |
+| 15/12/2026 | G3 | «e Tecno-Clean» non va a capo (marchio) | APPROVATO (Sara) | copy-layout-typography |
+| 15/12/2026 | G3 | Titoli «Quale lavapavimenti ti serve?» e «Una lavapavimenti per ogni modo di lavorare» su una riga | APPROVATO (Sara) | copy-layout-typography |
+| 15/12/2026 | G3 | Footer: dati societari forniti da Sara, social e policy da socaf.it | APPROVATO (Sara) | content-language |
+| 15/12/2026 | G3 | Foto prodotti da Basecamp (vault 10069409253) | APPROVATO (Sara), da recuperare | image-curator |
