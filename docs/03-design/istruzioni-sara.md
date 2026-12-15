@@ -23,3 +23,5 @@
 | 15/12/2026 | G3 | Foto prodotti da Basecamp (vault 10069409253) | APPROVATO (Sara), da recuperare | image-curator |
 | 15/12/2026 | G3 | Mobile: togliere il numero verde dall'header | APPROVATO (Sara) | responsive-device |
 | 15/12/2026 | G3 | Mobile: a fine pagina lo sfondo dietro le 3 CTA fisse deve essere del colore del footer | APPROVATO (Sara) | responsive-device |
+| 15/12/2026 | G3 | «Chiama» avvia la chiamata; «WhatsApp» apre la chat con il numero che Sara manderà | APPROVATO (Sara) | frontend-reviewer |
+| 15/12/2026 | G3 | Al tocco/hover il testo dei pulsanti deve restare leggibile (es. «Chiama» nella barra fissa mobile): controllare tutti i contrasti degli stati | APPROVATO (Sara) | accessibility |

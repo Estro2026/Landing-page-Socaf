@@ -20,3 +20,4 @@
 - 15/12/2026 · Per image-curator: foto prodotti su Basecamp, serve l'accesso di Sara nel browser; mancano i-mop, i-mop XL, LA 500-30, Magna.
 - 15/12/2026 · Per image-curator: scaricate da Basecamp le foto di i-mop XL, card i-mop, LA 500-30 e Magna (dettagli in asset-register). Da confermare: LA 500-30 (file condiviso con LA 430-30) e Magna (foto Fimap blu, diritti).
 - 15/12/2026 · Per responsive-device: fino a 820 px (dove compare la barra fissa) l header non mostra il numero verde, che resta nel pulsante «Chiama» della barra. Lo spazio per la barra è ora padding del footer, non del body: a fine pagina dietro i pulsanti c è il blu notte del footer.
+- 15/12/2026 · Per accessibility: .btn-glass in hover/active prendeva il rosso scuro di .btn con testo scuro (illeggibile). Ora ogni variante dichiara sfondo e testo in :hover e :active; tap highlight disattivato. Audit con stati forzati (tools/qa-button-states.mjs) a 390 e 1440: tutti i pulsanti ≥ 4.5:1.

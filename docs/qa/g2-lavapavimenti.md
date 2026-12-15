@@ -26,3 +26,6 @@ Non verificato: Safari e Firefox (maschera sulle forme di vetro), telefono reale
 ## Review G3, terzo giro (15/12/2026)
 Verificato: card tipologie tutte 411×445 a 1440; padding sezioni uniforme (129,6 px a 1440); nessuno scorrimento orizzontale a 1440, 768, 360, 320; 19 pulsanti verso il form corretti; console pulita. Screenshot in `docs/qa/g3b/`.
 Non verificato: fluidità dello scorrimento con il serpente (filtri SVG) su telefono reale, Safari e Firefox.
+
+## Contrasto stati pulsanti (15/12/2026)
+`node tools/qa-button-states.mjs 390 844` e `1440 900`: 52 combinazioni pulsante/stato (default, hover, active, focus) per larghezza, nessuna sotto 4.5:1. Non coperti dallo script: link testuali su foto (calcolo dello sfondo non affidabile), verificati a vista.
