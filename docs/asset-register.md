@@ -10,7 +10,7 @@ Nessun file è `approved`: fonte e diritti vanno confermati. Originali in `Asset
 | macchinari/spazzatrice copia.webp | — | 1254×1254 | pending; soggetto errato (Q16) |
 | macchinari/robot.webp | Robot (fuori dalle sei landing) | 1254×1254 | pending |
 | macchinari/altri macchinari.webp | Dettaglio ruota | 1254×1254 | pending |
-| Noleggio/noleggio -1, - 2.webp | Sez. 07 noleggio, fondo chiaro / scuro | 1500×1200 | pending; include un aspiratore |
+| Noleggio/noleggio -1, - 2.webp | Sez. 07 noleggio: usata la -1 (fondo chiaro), ritaglio 3:2 → noleggio.webp 1200×800 | 1500×1200 | pending; include un aspiratore |
 | Usato garantito/… (2) | Sez. 07 usato | 1500×1200 | pending |
 | Detergenti…/… (3) | Lavastoviglie, consumabili | 1943×1200, 1500×1200 | pending; marchio BClean |
 | shared/assets/logo/*.svg | Logo ufficiale (colore, bianco, nero) | vettoriale | da handoff cliente |

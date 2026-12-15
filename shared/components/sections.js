@@ -14,10 +14,8 @@ const phoneIcon = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height
 exports.header = g => `<header class="site-header" id="top">
 <div class="hdr-shell">
 <a class="hdr-logo" href="#hero" aria-label="Socaf, soluzioni per il cleaning: torna all'inizio"><img class="logo-w" src="shared/logo/socaf21-payoff-rgb-white.svg" alt="" width="118" height="42"><img class="logo-c" src="shared/logo/socaf21-payoff-rgb.svg" alt="" width="118" height="42"></a>
-<nav class="hdr-nav" id="hdr-nav" aria-label="Sezioni della pagina"><ul>${g.nav.map(([id,l])=>`<li><a href="#${id}">${e(l)}</a></li>`).join('')}</ul></nav>
 <a class="hdr-phone" href="${g.phone.href}" aria-label="Chiama il numero verde ${g.phone.label}">${phoneIcon}<span class="lbl" aria-hidden="true">Numero verde</span><span class="num">${g.phone.label}</span></a>
 ${cta('Richiedi informazioni',{source:'header'},'btn btn-sm hdr-cta')}
-<button class="hdr-menu" type="button" aria-expanded="false" aria-controls="hdr-nav">Menu</button>
 </div></header>`;
 
 const field = (id,label,type,auto,extra='') => `<div class="field"><label for="${id}">${label} <span aria-hidden="true">*</span></label>
@@ -81,12 +79,11 @@ exports.sectors = (c,g) => `<section id="settori" class="sectors light"><div cla
 
 exports.offers = (c,g) => { const {rental:r,used:u}=c.offers; return `<section id="formule" class="offers light">
 <div class="wrap offers-head">${eyebrow(g,'formule')}<h2 class="reveal">${e(c.offers.title)}</h2></div>
-<div class="offer-grid">
-<article class="offer rental on-red"><div class="offer-inner"><h3>${e(r.title)}</h3><p>${e(r.lead)}</p>
+<div class="wrap offer-grid">
+<article class="offer rental on-red reveal"><div class="offer-media">${img('noleggio','')}</div><div class="offer-body"><h3>${e(r.title)}</h3><p class="offer-lead">${e(r.lead)}</p>
 <dl class="plans">${r.plans.map(([t,d])=>{const i=t.indexOf(', ');return `<div class="glass-tint"><dt>${i>0?`<span class="plan-name">${e(t.slice(0,i))}<span class="sr-only">,</span></span> <span class="plan-time">${e(t.slice(i+2))}</span>`:e(t)}</dt><dd>${e(d)}</dd></div>`}).join('')}</dl>
-${cta(r.cta,{source:'noleggio',offer:'rental',request:'quote'},'btn btn-white')}</div>
-</article>
-<article class="offer used">${img('usato','')}<div class="body glass-surface"><h3>${e(u.title)}</h3><p>${e(u.lead)}</p>
+${cta(r.cta,{source:'noleggio',offer:'rental',request:'quote'},'btn btn-white')}</div></article>
+<article class="offer used glass-visual reveal"><div class="offer-media">${img('usato','')}</div><div class="offer-body"><h3>${e(u.title)}</h3><p class="offer-lead">${e(u.lead)}</p>
 ${cta(u.cta,{source:'usato',offer:'used',request:'availability'},'btn')}</div></article></div>
 <div class="assist"><div class="wrap"><p>${e(g.assistance.text)}</p>${cta(g.assistance.cta,{source:'assistenza',request:'assistance'},'btn btn-line')}</div></div></section>`; };
 

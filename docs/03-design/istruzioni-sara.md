@@ -28,3 +28,6 @@
 | 15/12/2026 | G3 | «Tutta la cartella deve essere su GitHub» (anche materiali e immagini) | APPROVATO (Sara): repository reso privato da Sara, poi caricati Assets, copy e brief Word, PDF VI. Fuori: copia del sito (altro repo, 3,3 GB) e font (licenza) | technical-analysis |
 | 15/12/2026 | G3 | Aggiungere i font nel repository | APPROVATO (Sara) | technical-analysis |
 | 15/12/2026 | G3 | Link GitHub Pages per vedere il mockup | APPROVATO (Sara): branch gh-pages con il solo mockup | technical-analysis |
+| 15/12/2026 | G3 | Numero WhatsApp: +39 378 308 1681 | APPROVATO (Sara) | frontend-reviewer |
+| 15/12/2026 | G3 | Sezione Noleggio e usato: manca un'immagine, le due parti affiancate sono poco coordinate, uniformarle | APPROVATO (Sara) | ui-art-direction, image-curator |
+| 15/12/2026 | G3 | Togliere il menu di navigazione | APPROVATO (Sara) | ux-architect |
