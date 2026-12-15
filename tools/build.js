@@ -11,7 +11,7 @@ for (const slug of slugs) {
   fs.cpSync(p('landings',slug,'assets'), path.join(d,'assets'), {recursive:true});
   for (const [from,to] of [['shared/assets/logo','logo'],['shared/assets/img','img'],['shared/assets/fonts','fonts'],['shared/styles','styles'],['shared/logic','logic']])
     if (fs.existsSync(p(from))) fs.cpSync(p(from), path.join(d,'shared',to), {recursive:true});
-  const names = {types:Object.fromEntries(c.types.items.map(t=>[t.id,t.name])), models:Object.fromEntries(c.models.items.map(t=>[t.id,t.name])), sectors:Object.fromEntries(c.sectors.items.map(t=>[t.id,t.name]))};
+  const names = {types:Object.fromEntries([...(c.types.compare||[]),...c.types.items].map(t=>[t.id,t.name])), models:Object.fromEntries(c.models.items.map(t=>[t.id,t.name])), sectors:Object.fromEntries(c.sectors.items.map(t=>[t.id,t.name]))};
   const html = `<!doctype html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow"><title>${c.title}</title>

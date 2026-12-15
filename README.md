@@ -11,7 +11,9 @@ Avvio: `node tools/build.js`, poi `python -m http.server 4173 -d dist`.
 | Landing | Stato |
 |---|---|
 | lavapavimenti (master) | in review |
-| idropulitrici, spazzatrici, aspiratori, lavastoviglie, lavatrici | in attesa di brief |
+| spazzatrici | anteprima: `anteprima/spazzatrici/` |
+| idropulitrici | anteprima: `anteprima/idropulitrici/` |
+| aspiratori, lavastoviglie, lavatrici | in attesa di brief |
 
 ## Documenti
 

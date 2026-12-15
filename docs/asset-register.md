@@ -87,3 +87,22 @@ Originali: Basecamp › STATICHE › 01 Macchine › Spazzatrici, scaricati inte
 | `usato.webp` | Uomo a terra/TK 706/DSC_0264.JPG | Card Usato garantito | pending |
 
 Non usate: MC 250 (Kärcher), MAXWIND, ELECTRA 1.0, M10, MACRO M40/M60, PB 115-200, SW 3000, altre foto SP 1300 e TK 306. Nessuna foto ambientata delle stradali Socaf in uso.
+
+## Idropulitrici (15/12/2026)
+
+Originali: Basecamp › STATICHE › 01 Macchine › Idropulitrici, scaricati interi in `Assets/STATICHE/Idropulitrici (Basecamp)/` (213 MB: scontorni PNG per tipologia, foto AF K 120-11 e AF K 200-15). Esclusi da Git (`.gitignore`). Web in `landings/idropulitrici/assets/`.
+
+| File web | Fonte | Uso | Stato |
+|---|---|---|---|
+| hero | AF K 200-15/DSCF0267.jpg (sfondo) | Hero | pending |
+| hero-cut | Ad acqua calda/idropulitrice-srl-super-200, 201, 250.png | Macchina della hero | pending |
+| tipo-fredda / tipo-calda | af-pro-150-9.png / TL 150 TS PLUS/tl-150-ts-plus-2-edited.png | Macro-card | pending |
+| tipo-alte / tipo-autonome / tipo-fissi | af-ind-200-30-250-21-350-18.png / idropulitrice-hc-pro-13.png / psl-200.png | Card tipologie | pending |
+| afk-120 | AF K 120-11/DSCF0018.jpg, scontornata (rembg) | Modello AF K 120-11 | pending |
+| af-inox-200 | idropulitrice-af-inox-200-15.png | Modello e CTA finale | pending |
+| srl150 / spl200 / hc-pro-10 | srl-150-170-200-201.png / idropulitrice-spl-200.png / hc pro 10.png (310 px, il più piccolo) | Modelli: immagini di famiglia, vedi Q27 | pending |
+| settore-officine | AF K 120-11/DSCF0337.jpg, quadrato | Settore officine | pending |
+| settore-industria | Assets/macchinari/idropulitrici.webp (cartella HOMEPAGE) | Settore industria e alimentare | pending |
+| noleggio / usato | Assets/Noleggio/noleggio -1.webp / AF K 200-15/DSCF0043.jpg | Formule | pending |
+
+Per Autolavaggi, Edilizia e Agricoltura non ci sono foto ambientate di settore: card rosse e glass senza foto, nessuna immagine generata.

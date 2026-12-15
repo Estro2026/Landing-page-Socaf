@@ -39,3 +39,4 @@
 | 15/12/2026 | G4 | La hero deve occupare il 100% della viewport | APPROVATO (Sara) | responsive-device, ui-art-direction |
 | 15/12/2026 | G4 | Spazzatrici, «Una spazzatrice per ogni spazio»: i soggetti delle foto devono essere visibili | APPROVATO (Sara) | image-curator, ui-art-direction, responsive-device |
 | 15/12/2026 | G4 | Hero spazzatrici: macchina troppo piccola; deve entrare tutta nella hero, con dimensioni simili alla lavapavimenti | APPROVATO (Sara) | responsive-device, ui-art-direction |
+| 15/12/2026 | G4 | Nuova landing Idropulitrici: brief nella cartella giusta in locale e su GitHub, foto dai due link Basecamp, link di anteprima diverso da lavapavimenti e spazzatrici, nessun conflitto o sovrapposizione su GitHub | APPROVATO (Sara) | technical-analysis, image-curator |

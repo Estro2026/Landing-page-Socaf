@@ -1,0 +1,130 @@
+{
+ "slug": "idropulitrici",
+ "title": "Idropulitrici professionali e industriali | Socaf",
+ "alt_noun": "Idropulitrice",
+ "hero": {
+  "h1": "Idropulitrici professionali e industriali",
+  "sub": "Ad acqua fredda o calda, elettriche o con motore autonomo: ti consigliamo la macchina giusta per lo sporco che devi togliere.",
+  "img": "hero",
+  "cut": "hero-cut",
+  "alt": "Idropulitrice Socaf ad acqua calda"
+ },
+ "form": {
+  "title": "Richiedi informazioni",
+  "text": "Raccontaci cosa devi pulire: un nostro consulente ti ricontatta entro 48 ore.",
+  "placeholder": "Es. officina meccanica, lavaggio mezzi e pezzi sporchi di grasso",
+  "submit": "Invia richiesta",
+  "micro": "Preferisci parlarne? Chiama l'800 480110 o scrivici su WhatsApp al +39 378 308 1681.",
+  "phone_required": false
+ },
+ "types": {
+  "title": "Acqua fredda o acqua calda?",
+  "intro": "La scelta parte dallo sporco che devi togliere.",
+  "compare": [
+   {
+    "id": "acqua-fredda",
+    "name": "Acqua fredda",
+    "points": ["Per fango, terra, polvere e sporco non grasso", "Più semplici e leggere da gestire"],
+    "tags": "Edilizia, agricoltura, piazzali",
+    "img": "tipo-fredda"
+   },
+   {
+    "id": "acqua-calda",
+    "name": "Acqua calda",
+    "points": ["Per grasso, olio e incrostazioni, e quando serve igienizzare", "Riscaldano l'acqua e accorciano i tempi di lavaggio"],
+    "tags": "Officine, autolavaggi, industria alimentare",
+    "img": "tipo-calda"
+   }
+  ],
+  "others": "Le altre tipologie",
+  "note": "Le versioni elettriche sono monofase per i lavori più leggeri e trifase per l'uso industriale intensivo.",
+  "cta": "Non sai quale scegliere? Parla con un consulente",
+  "items": [
+   {
+    "id": "alte-prestazioni",
+    "name": "Alte prestazioni",
+    "text": "Pressioni e portate elevate per lo sporco più incrostato e l'uso intensivo.",
+    "tags": "Industria, manutenzione impianti",
+    "img": "tipo-alte",
+    "cut": true
+   },
+   {
+    "id": "autonome",
+    "name": "Autonome",
+    "text": "Con motore a benzina o diesel, lavorano dove non c'è corrente.",
+    "tags": "Cantieri, agricoltura, aree esterne",
+    "img": "tipo-autonome",
+    "cut": true
+   },
+   {
+    "id": "impianti-fissi",
+    "name": "Impianti fissi",
+    "text": "A parete o su cavalletto, anche in un locale separato dal punto di lavaggio. Per l'uso continuo.",
+    "tags": "Autolavaggi, reparti produttivi, flotte",
+    "img": "tipo-fissi",
+    "cut": true
+   }
+  ]
+ },
+ "models": {
+  "title": "Le idropulitrici più richieste dai nostri clienti",
+  "intro": "",
+  "cta": "Richiedi informazioni",
+  "labels": ["Pressione max", "Portata max", "Alimentazione"],
+  "items": [
+   {"id": "af-k-120-11", "name": "AF K 120-11", "type": "acqua-fredda", "kind": "Acqua fredda", "specs": ["120 bar", "660 l/h", "Elettrica 230 V"], "img": "afk-120", "cut": true},
+   {"id": "af-inox-200-15", "name": "AF INOX 200-15", "type": "acqua-fredda", "kind": "Acqua fredda", "specs": ["200 bar", "900 l/h", "Elettrica 400 V"], "img": "af-inox-200", "cut": true},
+   {"id": "srl-150-tsi", "name": "SRL 150 TSI", "type": "acqua-calda", "kind": "Acqua calda, fino a 140 °C", "specs": ["150 bar", "600 l/h", "Elettrica 230 V"], "img": "srl150", "cut": true},
+   {"id": "spl-200-tsi", "name": "SPL 200 TSI", "type": "acqua-calda", "kind": "Acqua calda, fino a 140 °C", "specs": ["200 bar", "900 l/h", "Elettrica 400 V"], "img": "spl200", "cut": true},
+   {"id": "hc-pro-10-d", "name": "HC PRO 10 D", "type": "autonome", "kind": "Autonoma", "specs": ["180 bar", "1.020 l/h", "Motore diesel"], "img": "hc-pro-10", "cut": true}
+  ]
+ },
+ "sectors": {
+  "title": "Un'idropulitrice per ogni lavoro",
+  "intro": "",
+  "layout": "split",
+  "items": [
+   {"id": "officine-autofficine", "name": "Officine e autofficine", "text": "Grasso e olio via da mezzi, pezzi e pavimenti, con l'acqua calda e la pressione giusta.", "cta": "Parla con un consulente", "request": "consultation", "img": "settore-officine"},
+   {"id": "autolavaggi-flotte", "name": "Autolavaggi e flotte", "text": "Impianti fissi per lavare tutti i giorni, con assistenza rapida se qualcosa si ferma.", "cta": "Richiedi una consulenza", "request": "consultation", "img": null, "style": "red"},
+   {"id": "industria-alimentare", "name": "Industria e alimentare", "text": "Pulizia di impianti e reparti senza fermare la produzione, con manutenzione programmata.", "cta": "Richiedi un sopralluogo", "request": "site_visit", "img": "settore-industria"},
+   {"id": "edilizia", "name": "Edilizia", "text": "Macchine robuste e autonome per mezzi e attrezzature, anche in cantiere senza corrente.", "cta": "Richiedi informazioni", "request": "information", "img": null, "style": "glass"},
+   {"id": "agricoltura-zootecnia", "name": "Agricoltura e zootecnia", "text": "Fango e sporco organico via da stalle, mezzi e piazzali, con macchine fatte per l'uso intensivo.", "cta": "Richiedi informazioni", "request": "information", "img": null, "style": "red"}
+  ]
+ },
+ "offers": {
+  "title": "Oltre all'acquisto, altre soluzioni per le tue esigenze",
+  "rental": {
+   "title": "Noleggio",
+   "lead": "Noleggi tutte le idropulitrici del catalogo, impianti fissi compresi, senza immobilizzare capitale.",
+   "plans": [
+    ["Breve termine, da 1 giorno a 6 mesi", "formazione all'uso e assistenza con materiali di consumo incluse."],
+    ["Full Rent, da 24 a 60 mesi", "in più consegna e manutenzione, in un unico canone."]
+   ],
+   "cta": "Richiedi preventivo"
+  },
+  "used": {
+   "title": "Usato garantito",
+   "lead": "Risparmi senza rischi: le macchine usate sono revisionate nelle nostre officine, con garanzia da 3 a 12 mesi. Valutiamo anche la tua macchina vecchia.",
+   "cta": "Richiedi disponibilità"
+  }
+ },
+ "faq": {
+  "title": "Domande frequenti",
+  "items": [
+   ["Meglio un'idropulitrice ad acqua fredda o ad acqua calda?", "L'acqua fredda basta per fango, terra e sporco non grasso. Per grasso, olio e quando serve igienizzare conviene l'acqua calda, che accorcia anche i tempi di lavaggio."],
+   ["Elettrica o con motore a scoppio?", "L'elettrica monofase va bene per i lavori leggeri. La trifase regge l'uso industriale intensivo. I modelli a benzina o diesel servono dove non c'è corrente, come in cantiere o nei campi."],
+   ["Che pressione mi serve?", "Dipende dallo sporco e dalla superficie. Più pressione toglie le incrostazioni più dure, ma sulle superfici delicate serve una pressione regolabile. Un consulente ti aiuta a scegliere pressione e portata."],
+   ["Quanto dura un'idropulitrice professionale?", "Dipende da uso, ambiente, qualità dell'acqua e manutenzione. Con una manutenzione regolare le macchine di fascia alta durano molti anni."],
+   ["Si può installare un impianto fisso?", "Sì. Gli impianti fissi si montano a parete o su cavalletto, anche in un locale separato dal punto di lavaggio o all'esterno."],
+   ["Conviene comprarla, noleggiarla o prenderla usata?", "Se la userai ogni giorno per anni, l'acquisto è un investimento che resta tuo. Il noleggio ti evita l'investimento iniziale: a breve termine, da 1 giorno a 6 mesi, con formazione e assistenza, oppure con il Full Rent a lungo termine, da 24 a 60 mesi, che comprende anche consegna e manutenzione. L'usato garantito ti fa risparmiare, con garanzia da 3 a 12 mesi."],
+   ["Che assistenza è compresa?", "Ti seguiamo con pronto intervento, ricambi originali e manutenzione programmata. La stessa assistenza vale anche per le macchine usate e a noleggio."]
+  ]
+ },
+ "finalCta": {
+  "title": "Lo sporco più difficile, via in meno tempo",
+  "text": "Dicci cosa devi pulire e quanto spesso. Ti proponiamo l'idropulitrice giusta, da comprare, noleggiare o prendere usata garantita.",
+  "cta": "Richiedi informazioni",
+  "img": "af-inox-200",
+  "alt": "Idropulitrice ad acqua fredda AF INOX 200-15"
+ }
+}

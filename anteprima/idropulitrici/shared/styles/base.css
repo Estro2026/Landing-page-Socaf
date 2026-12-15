@@ -1,0 +1,81 @@
+@font-face{font-family:"BC Novatica";src:url(../fonts/BCNovatica-Regular.otf) format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"BC Novatica";src:url(../fonts/BCNovatica-Bold.otf) format("opentype");font-weight:700;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--hdr)}
+body{margin:0;font:400 1rem/1.55 var(--text);color:var(--jet);background:var(--white);overflow-x:clip}
+img{display:block;max-width:100%}
+ul{list-style:none;margin:0;padding:0}
+figure{margin:0}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.06;margin:0 0 .5em;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,5.4vw,5.2rem);line-height:.98;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,3.8vw,3.4rem)}
+h3{font-size:1.3rem}
+p{margin:0 0 1em;text-wrap:pretty}
+a{color:var(--electric)}
+.wrap{max-width:calc(var(--max) + 2*var(--pad));margin:0 auto;padding:0 var(--pad)}
+section{position:relative;scroll-margin-top:var(--hdr)}
+.head{position:relative;max-width:720px;margin-bottom:var(--head-gap)}
+/* Titoli richiesti su una riga (Sara 15/12): dal tablet in su la dimensione si adatta alla larghezza; sul telefono vanno a capo. */
+.head.wide{max-width:none}.head.wide p{max-width:720px}
+@media (min-width:768px){.one-line{white-space:nowrap}}
+.nowrap{white-space:nowrap}
+.head p{font-size:1.125rem}
+/* Etichetta di sezione: barra a 42° come nella brochure */
+.eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 18px;font:700 .9375rem/1 var(--display);color:var(--electric)}
+.eyebrow::before{content:"";width:14px;height:16px;background:var(--red);clip-path:polygon(70% 0,100% 0,30% 100%,0 100%)}
+.on-red .eyebrow,.dark .eyebrow{color:#fff}.on-red .eyebrow::before{background:#fff}
+:focus-visible{outline:3px solid var(--electric);outline-offset:3px}
+.on-red :focus-visible,.dark :focus-visible{outline-color:var(--white)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:14px 28px;border:0;border-radius:var(--pill);background:var(--red);color:var(--white);font:700 1rem/1.2 var(--display);text-align:center;text-decoration:none;cursor:pointer;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -2px 0 rgba(0,0,0,.12),0 14px 30px -14px rgba(228,0,43,.75);transition:background .2s,transform .2s var(--ease),box-shadow .2s}
+/* Ogni variante dichiara sfondo e testo anche in hover e al tocco (:active): mai testo scuro su rosso. */
+.btn{-webkit-tap-highlight-color:transparent}
+.btn:hover,.btn:active{background:var(--deep-red);color:#fff;transform:translateY(-1px)}
+.btn:active{transform:none}
+.btn-sm{min-height:44px;padding:10px 20px;font-size:.9375rem}
+.btn-ghost{background:rgba(255,255,255,.55);color:var(--jet);box-shadow:var(--glass-hi),0 10px 30px -18px rgba(0,30,42,.5)}
+.btn-ghost:hover,.btn-ghost:active{background:var(--jet);color:#fff}
+.btn-white{background:#fff;color:var(--red);box-shadow:inset 0 -2px 0 rgba(0,0,0,.08),0 18px 36px -18px rgba(0,0,0,.45)}
+.btn-white:hover,.btn-white:active{background:var(--jet);color:#fff}
+.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn-line:hover,.btn-line:active{background:#fff;color:var(--jet)}
+.btn-glass{background:rgba(255,255,255,.7);color:var(--jet);box-shadow:var(--glass-hi),0 8px 20px -12px rgba(0,30,42,.4)}
+.btn-glass:hover,.btn-glass:active{background:var(--jet);color:#fff}
+.btn-block{width:100%}
+.btn[disabled]{opacity:.65;cursor:progress;transform:none}
+
+.on-red{background:radial-gradient(120% 140% at 0% 0%,var(--red) 50%,var(--deep-red) 135%);color:var(--white)}
+/* Sezioni chiare trasparenti: lasciano vedere il serpente di vetro disegnato dietro (app.js) */
+main{position:relative;isolation:isolate;background:var(--page)}
+main>section{z-index:1}
+.light{background:transparent;overflow:hidden}
+/* Vetro su fondo scuro o rosso: stessa ricetta della capsula dell'header sopra la hero */
+.glass-tint{background:rgba(255,255,255,.12);border-radius:var(--r);box-shadow:inset 0 0 0 1px rgba(255,255,255,.32),inset 0 1.5px 0 rgba(255,255,255,.55),0 24px 48px -30px rgba(40,0,8,.55)}
+
+/* Liquid Glass — livelli. Fallback opaco senza backdrop-filter. */
+.glass-surface{background:rgba(255,255,255,.96);border-radius:var(--r-l);box-shadow:var(--glass-hi),0 40px 90px -40px rgba(0,20,30,.6)}
+.glass-visual{background:rgba(255,255,255,.9);border-radius:var(--r-l);box-shadow:var(--glass-hi),0 30px 60px -36px rgba(0,30,42,.38)}
+@supports (backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px)){
+ .glass-surface{background:linear-gradient(135deg,rgba(255,255,255,.92) 0%,rgba(255,255,255,.78) 40%,rgba(255,255,255,.7) 65%,rgba(255,255,255,.86) 100%);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}
+ .glass-visual{background:linear-gradient(135deg,rgba(255,255,255,.78) 0%,rgba(255,255,255,.46) 40%,rgba(255,255,255,.3) 65%,rgba(255,255,255,.6) 100%);-webkit-backdrop-filter:var(--glass-blur);backdrop-filter:var(--glass-blur)}
+ .glass-tint{background:linear-gradient(135deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.09) 40%,rgba(255,255,255,.05) 62%,rgba(255,255,255,.16) 100%);-webkit-backdrop-filter:blur(24px) saturate(1.6);backdrop-filter:blur(24px) saturate(1.6)}
+}
+/* Vetro liquido: le estremità del ritaglio sfumano, così la forma non appare mai tagliata.
+   .flush: l'estremità superiore resta piena e va allineata al bordo della sezione. */
+.ribbon{position:absolute;z-index:-1;pointer-events:none;user-select:none;max-width:none;width:auto;
+ -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 80%,transparent 100%),linear-gradient(to right,transparent 0,#000 14%);
+ mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 80%,transparent 100%),linear-gradient(to right,transparent 0,#000 14%);
+ -webkit-mask-composite:source-in;mask-composite:intersect}
+.ribbon.flush{-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 72%,transparent 100%),linear-gradient(to right,transparent 0,#000 14%);
+ mask-image:linear-gradient(to bottom,#000 0,#000 72%,transparent 100%),linear-gradient(to right,transparent 0,#000 14%)}
+
+.ph{display:grid;place-items:center;width:100%;height:100%;padding:16px;text-align:center;font-size:.875rem;color:var(--steel);border:1px dashed #9a9a99;border-radius:var(--r)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:60;background:#fff;padding:10px}
+.preview-flag{position:fixed;z-index:40;left:12px;bottom:12px;margin:0;padding:5px 12px;border-radius:var(--pill);background:rgba(0,30,42,.82);color:#fff;font-size:.75rem;pointer-events:none}
+
+/* Comparsa al primo scroll: solo con JS attivo e senza riduzione del movimento */
+.motion .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.motion .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}

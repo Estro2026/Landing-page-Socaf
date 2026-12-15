@@ -56,14 +56,18 @@ exports.trust = g => `<section id="trust" class="trust on-red"><div class="wrap"
 <ul class="logos"><li><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf" loading="lazy"></li><li><img src="shared/logo/bottoni-bianco.svg" alt="Bottoni" loading="lazy"></li><li><img src="shared/logo/tecnoclean-bianco.svg" alt="Tecno-Clean" loading="lazy"></li></ul>
 <ul class="proofs">${g.trust.items.map(t=>`<li class="glass-tint">${e(t)}</li>`).join('')}</ul></div></section>`;
 
+// Confronto tra due tipologie principali: macro-card affiancate con foto, punti e tag.
+const compare = c => `<div class="compare-grid">${c.types.compare.map(t=>`<article class="compare-card glass-visual reveal"><div class="media cut">${img(t.img,(c.alt_noun||'')+' '+t.name)}</div>
+<div class="body"><h3>${e(t.name)}</h3><ul class="points">${t.points.map(p=>`<li>${e(p)}</li>`).join('')}</ul><p class="tags">${e(t.tags)}</p></div></article>`).join('')}</div>
+${c.types.others?`<h3 class="types-sub reveal">${e(c.types.others)}</h3>`:''}`;
 exports.types = (c,g) => `<section id="tipologie" class="types light"><div class="wrap">
 <header class="head wide reveal">${eyebrow(g,'tipologie')}<h2 class="one-line">${e(c.types.title)}</h2><p>${e(c.types.intro)}</p></header>
-<ul class="type-grid n${c.types.items.length}">${c.types.items.map(t=>`<li class="type-card glass-visual reveal"><div class="media${t.cut?' cut':''}">${t.img?img(t.img,(c.alt_noun||'Lavapavimenti')+' '+t.name):missing(t.name)}</div>
+${c.types.compare?compare(c):''}<ul class="type-grid n${c.types.items.length}">${c.types.items.map(t=>`<li class="type-card glass-visual reveal"><div class="media${t.cut?' cut':''}">${t.img?img(t.img,(c.alt_noun||'Lavapavimenti')+' '+t.name):missing(t.name)}</div>
 <div class="body"><h3>${e(t.name)}</h3><p>${e(t.text)}</p><p class="tags">${e(t.tags)}</p></div></li>`).join('')}
 <li class="type-foot on-red reveal"><p class="note">${e(c.types.note)}</p>
 ${cta(c.types.cta,{source:'tipologie',request:'consultation'},'btn btn-white')}</li></ul></div></section>`;
 
-exports.models = (c,g) => { const m=c.models; const typeName = id => c.types.items.find(t=>t.id===id).name;
+exports.models = (c,g) => { const m=c.models; const typeName = id => [...(c.types.compare||[]),...c.types.items].find(t=>t.id===id).name;
 return `<section id="modelli" class="models light"><div class="wrap">
 <header class="head reveal">${eyebrow(g,'modelli')}<h2>${e(m.title)}</h2>${m.intro?`<p>${e(m.intro)}</p>`:''}</header>
 <ul class="model-grid n${m.items.length}">${m.items.map(x=>`<li class="model glass-visual reveal">
@@ -74,7 +78,7 @@ ${cta(m.cta,{source:'modello',model:x.id,type:x.type},'btn')}</div></li>`).join(
 
 exports.sectors = (c,g) => `<section id="settori" class="sectors light"><div class="wrap">
 <header class="head wide reveal">${eyebrow(g,'settori')}<h2 class="one-line">${e(c.sectors.title)}</h2>${c.sectors.intro?`<p>${e(c.sectors.intro)}</p>`:''}</header></div>
-<ul class="sector-grid n${c.sectors.items.length}">${c.sectors.items.map(s=>`<li class="sector s-${e(s.id)} ${s.img?'photo text-'+(s.text_pos||'bottom'):s.style}"${s.pos?` style="--pos:${e(s.pos)}"`:''}>${s.img?img(s.img,''):''}
+<ul class="sector-grid n${c.sectors.items.length}${c.sectors.layout?' l-'+e(c.sectors.layout):''}">${c.sectors.items.map(s=>`<li class="sector s-${e(s.id)} ${s.img?'photo text-'+(s.text_pos||'bottom'):s.style}"${s.pos?` style="--pos:${e(s.pos)}"`:''}>${s.img?img(s.img,''):''}
 <div class="body"><h3>${e(s.name)}</h3><p>${e(s.text)}</p>${cta(s.cta,{source:'settore',sector:s.id,request:s.request},'more')}</div></li>`).join('')}</ul></section>`;
 
 exports.offers = (c,g) => { const {rental:r,used:u}=c.offers; return `<section id="formule" class="offers light">
