@@ -1,0 +1,7 @@
+# I registri condivisi tra le landing si aggiornano solo aggiungendo righe:
+# nei merge tra branch di landing diverse Git tiene le righe di entrambi, senza conflitti.
+docs/03-design/istruzioni-sara.md merge=union
+docs/01-analysis/orchestrator-notes.md merge=union
+docs/asset-register.md merge=union
+docs/open-questions.md merge=union
+docs/decisions.md merge=union
