@@ -11,7 +11,7 @@ const ribbon = cls => `<img class="ribbon ${cls}" src="shared/img/glass-ribbon.w
 // arco (Riflessi 01): il lato esce dalla pagina, il bordo alto va dietro «top», quello basso dietro «bottom».
 exports.liquid = o => o.img === 'arco'
   ? `<img class="liquid lq-arc" src="shared/img/liquid/arco.webp" alt="" aria-hidden="true" width="736" height="1254" data-side="${o.side}" data-top="${e(o.top)}" data-bottom="${e(o.bottom)}" loading="lazy" decoding="async">${o.fallback ? exports.liquid({...o.fallback, fallback: 1}) : ''}`
-  : `<img class="liquid lq-snake${o.fallback ? ' lq-fallback' : ''}" src="shared/img/liquid/onda.webp" alt="" aria-hidden="true" width="1122" height="890" data-side="${o.side}" data-behind="${e(o.behind)}" data-ratio="${o.ratio || .8}" data-flip="1" loading="lazy" decoding="async">`;
+  : `<img class="liquid lq-snake${o.fallback ? ' lq-fallback' : ''}" src="shared/img/liquid/onda.webp" alt="" aria-hidden="true" width="1122" height="890" data-side="${o.side}" data-behind="${e(o.behind)}" data-ratio="${o.ratio || .8}"${o.at ? ` data-at="${o.at}"` : ''}${o.flip === false ? '' : ' data-flip="1"'} loading="lazy" decoding="async">`;
 // I nomi dei marchi non vanno a capo; la «e» che li precede resta con il marchio.
 const brand = s => s.replace(/(e )?Tecno-Clean/g, m => `<span class="nowrap">${m.replace(' ', '&nbsp;')}</span>`);
 const socialIcon = { facebook: '<path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/>', instagram: '<rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/>', linkedin: '<path fill="currentColor" d="M4.5 9h3v11h-3zM6 3.8a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6M10 9h2.9v1.5c.4-.8 1.4-1.7 3-1.7 3.1 0 3.6 2 3.6 4.7V20h-3v-5.8c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3V20h-3z"/>', youtube: '<path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8M10 15V9l5.2 3z"/>', x: '<path fill="currentColor" d="M17.6 3.5h3l-6.6 7.5 7.7 9.5h-6l-4.7-6-5.4 6h-3l7-8L2.3 3.5h6.2l4.3 5.6zm-1 15.3h1.7L7.5 5.2H5.7z"/>' };
@@ -33,12 +33,12 @@ const wa = (g, label, cls = '') => g.whatsapp
   ? `<a class="${cls}" href="https://wa.me/${g.whatsapp}" target="_blank" rel="noopener" data-whatsapp>${label}</a>`
   : `<button class="${cls}" type="button" data-whatsapp>${label}</button>`;
 const micro = (txt, g) => e(txt).replace(e(g.phone.label), `<a href="${g.phone.href}">${e(g.phone.label)}</a>`).replace('WhatsApp', wa(g, 'WhatsApp', 'link-btn'));
-exports.hero = (c, g) => `<section id="hero" class="hero"><div class="wrap hero-grid">
+exports.hero = (c, g) => `<section id="hero" class="hero${c.hero.cut?'':' is-photo'}"><div class="wrap hero-grid">
 <div class="hero-stage">
 <div class="hero-bg" aria-hidden="true">${img(c.hero.img,'','',true)}</div>
 ${ribbon('r-hero')}${ribbon('r-hero2')}
 <div class="hero-copy"><h1>${e(c.hero.h1)}</h1><p class="sub">${e(c.hero.sub)}</p>${cta('Richiedi informazioni',{source:'hero'},'btn hero-cta')}</div>
-<figure class="hero-machine"><span class="hm">${img(c.hero.cut,c.hero.alt,'',true)}</span></figure>
+<figure class="hero-machine"><span class="hm">${img(c.hero.cut||c.hero.img,c.hero.alt,'',true)}</span></figure>
 </div>
 ${exports.leadForm(c, g)}
 </div></section>`;
@@ -91,10 +91,10 @@ exports.sectors = (c,g) => `<section id="settori" class="sectors light"><div cla
 exports.offers = (c,g) => { const {rental:r,used:u}=c.offers; return `<section id="formule" class="offers light">
 <div class="wrap offers-head">${eyebrow(g,'formule')}<h2 class="reveal">${e(c.offers.title)}</h2></div>
 <div class="wrap offer-grid">
-<article class="offer rental on-red reveal"><div class="offer-media">${img('noleggio','')}</div><div class="offer-body"><h3>${e(r.title)}</h3><p class="offer-lead">${e(r.lead)}</p>
+<article class="offer rental on-red reveal"><div class="offer-media">${img((c.offers.img||{}).rental||'noleggio','')}</div><div class="offer-body"><h3>${e(r.title)}</h3><p class="offer-lead">${e(r.lead)}</p>
 <dl class="plans">${r.plans.map(([t,d])=>{const i=t.indexOf(', ');return `<div class="glass-tint"><dt>${i>0?`<span class="plan-name">${e(t.slice(0,i))}<span class="sr-only">,</span></span> <span class="plan-time">${e(t.slice(i+2))}</span>`:e(t)}</dt><dd>${e(d)}</dd></div>`}).join('')}</dl>
 ${cta(r.cta,{source:'noleggio',offer:'rental',request:'quote'},'btn btn-white')}</div></article>
-<article class="offer used glass-visual reveal"><div class="offer-media">${img('usato','')}</div><div class="offer-body"><h3>${e(u.title)}</h3><p class="offer-lead">${e(u.lead)}</p>
+<article class="offer used glass-visual reveal"><div class="offer-media">${img((c.offers.img||{}).used||'usato','')}</div><div class="offer-body"><h3>${e(u.title)}</h3><p class="offer-lead">${e(u.lead)}</p>
 ${cta(u.cta,{source:'usato',offer:'used',request:'availability'},'btn')}</div></article></div>
 <div class="assist"><div class="wrap"><p>${e(g.assistance.text)}</p>${cta(g.assistance.cta,{source:'assistenza',request:'assistance'},'btn btn-line')}</div></div></section>`; };
 
@@ -102,7 +102,7 @@ exports.faq = (c,g) => `<section id="faq" class="faq light"><div class="wrap faq
 <header class="head reveal">${eyebrow(g,'faq')}<h2>${e(c.faq.title)}</h2></header>
 <div class="faq-list glass-visual reveal">${c.faq.items.map(([q,a],i)=>`<div class="qa"><h3><button type="button" aria-expanded="true" aria-controls="a${i}">${e(q)}</button></h3><div class="answer" id="a${i}"><p>${e(a)}</p></div></div>`).join('')}</div></div></section>`;
 
-exports.finalCta = c => `<section id="cta-finale" class="final on-red"><div class="wrap">
+exports.finalCta = c => `<section id="cta-finale" class="final on-red${c.finalCta.photo?' is-photo':''}"><div class="wrap">
 <div class="final-copy reveal"><h2>${e(c.finalCta.title)}</h2><p>${e(c.finalCta.text)}</p>${cta(c.finalCta.cta,{source:'cta-finale'},'btn btn-white')}</div>
 <div class="final-media"><img class="product" src="assets/${c.finalCta.img}.webp" alt="${e(c.finalCta.alt)}" loading="lazy" decoding="async"></div></div></section>`;
 

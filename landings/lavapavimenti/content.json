@@ -1,35 +1,35 @@
 {
  "slug":"lavapavimenti",
  "title":"Lavapavimenti professionali e industriali | Socaf",
- "hero":{"h1":"Lavapavimenti professionali e industriali","sub":"La lavasciuga giusta per la tua superficie: nuova, a noleggio o usata garantita, con l'assistenza Socaf in tutto il Nord Italia.","img":"hero","cut":"hero-cut","alt":"Lavapavimenti Socaf uomo a bordo"},
+ "hero":{"h1":"Lavapavimenti professionali e industriali","sub":"La lavasciuga giusta per la tua superficie: nuova, a noleggio o usata garantita, con l'assistenza Socaf in tutto il Nord Italia.","img":"hero-foto","alt":"Lavapavimenti Socaf uomo a bordo"},
  "form":{"title":"Richiedi informazioni","text":"Raccontaci cosa devi pulire: un nostro consulente ti ricontatta entro 48 ore.","placeholder":"Es. magazzino di 2.000 m² in cemento, pulizia giornaliera","submit":"Invia richiesta","micro":"Preferisci parlarne? Chiama l'800 480110, anche su WhatsApp."},
  "types":{"title":"Quale lavapavimenti ti serve?","intro":"Dipende da quanto è grande la superficie, da quanti ostacoli ci sono e da quanto spesso pulisci. Parti dalla tipologia: al modello giusto pensiamo insieme.","note":"Alimentazione e autonomia cambiano da modello a modello: le trovi nella sezione 5. Quasi tutti i modelli sono a batteria; tra le piccole c'è anche una versione a cavo.","cta":"Non sai quale scegliere? Parla con un consulente",
   "items":[
-   {"id":"piccole","name":"Piccole","text":"Compatte e maneggevoli, lavano e asciugano in un solo passaggio anche gli spazi ridotti.","tags":"Negozi, uffici, bar, ristoranti, hotel, cucine e bagni","img":"tipo-piccole"},
-   {"id":"uomo-a-terra","name":"Uomo a terra","text":"Per superfici medie e ampie, con comandi intuitivi e guida ergonomica per l'operatore.","tags":"PMI, scuole, retail, imprese di pulizia","img":"la511","cut":true},
-   {"id":"uomo-a-bordo","name":"Uomo a bordo","text":"L'operatore guida seduto e copre grandi superfici in meno tempo, anche con accessori per l'esterno.","tags":"Industria, logistica, GDO","img":"tipo-bordo"},
-   {"id":"combinate","name":"Combinate","text":"Spazzano e lavano nello stesso passaggio: un solo giro per detriti e sporco.","tags":"Piazzali, magazzini, aree produttive","img":"tipo-combinate"},
-   {"id":"i-mop","name":"i-mop","text":"Leggera e agile, arriva sotto i tavoli e negli angoli stretti, con consumi ridotti di acqua e detergente.","tags":"HORECA, uffici, spazi con molti arredi","img":"tipo-imop","cut":true}
+   {"id":"piccole","name":"Piccole","text":"Compatte e maneggevoli, lavano e asciugano in un solo passaggio anche gli spazi ridotti.","tags":"Negozi, uffici, bar, ristoranti, hotel, cucine e bagni","img":"tipologia-piccole"},
+   {"id":"uomo-a-terra","name":"Uomo a terra","text":"Per superfici medie e ampie, con comandi intuitivi e guida ergonomica per l'operatore.","tags":"PMI, scuole, retail, imprese di pulizia","img":"tipologia-uomo-a-terra"},
+   {"id":"uomo-a-bordo","name":"Uomo a bordo","text":"L'operatore guida seduto e copre grandi superfici in meno tempo, anche con accessori per l'esterno.","tags":"Industria, logistica, GDO","img":"tipologia-uomo-a-bordo"},
+   {"id":"combinate","name":"Combinate","text":"Spazzano e lavano nello stesso passaggio: un solo giro per detriti e sporco.","tags":"Piazzali, magazzini, aree produttive","img":"tipologia-combinate"},
+   {"id":"i-mop","name":"i-mop","text":"Leggera e agile, arriva sotto i tavoli e negli angoli stretti, con consumi ridotti di acqua e detergente.","tags":"HORECA, uffici, spazi con molti arredi","img":"tipologia-i-mop"}
   ]},
  "models":{"title":"Le lavapavimenti più richieste dai nostri clienti","intro":"I modelli che installiamo di più nelle aziende come la tua.","cta":"Richiedi informazioni",
   "labels":["Larghezza di lavoro","Resa oraria (fino a)","Alimentazione","Serbatoi soluzione / recupero"],
   "items":[
-   {"id":"socaf-mini","name":"Socaf MINI","type":"piccole","specs":["34 cm","680 m²/h","Batteria al litio 25,6 V","1,2 l / 1 l"],"img":"mini","cut":true},
-   {"id":"i-mop-xl","name":"i-mop XL","type":"i-mop","specs":["46 cm","1.800 m²/h","2 batterie 24 V, 60–70 min ciascuna","4 l / fino a 8 l"],"img":"imop-xl","cut":true},
-   {"id":"la-500-30","name":"LA 500-30","type":"uomo-a-terra","specs":["51 cm","1.850 m²/h","24 V","30 l / 33 l"],"img":"la500","cut":true},
-   {"id":"la-511-40-bt","name":"LA 511-40 BT","type":"uomo-a-terra","specs":["51 cm","2.040 m²/h","Batteria 24 V, fino a 2 h","40 l / 40 l"],"img":"la511","cut":true},
-   {"id":"la-560-67-b","name":"LA 560-67 B","type":"uomo-a-bordo","specs":["56 cm","3.000 m²/h","24 V","67 l / 66 l"],"img":"la560","cut":true},
-   {"id":"magna","name":"Magna","type":"uomo-a-bordo","specs":["100 cm","6.300 m²/h (reale)","Batteria 36 V, fino a 7 h","190 l / 195 l"],"img":"magna","cut":true}
+   {"id":"socaf-mini","name":"Socaf MINI","type":"piccole","specs":["34 cm","680 m²/h","Batteria al litio 25,6 V","1,2 l / 1 l"],"img":"modello-mini"},
+   {"id":"i-mop-xl","name":"i-mop XL","type":"i-mop","specs":["46 cm","1.800 m²/h","2 batterie 24 V, 60–70 min ciascuna","4 l / fino a 8 l"],"img":"modello-i-mop-xl"},
+   {"id":"la-500-30","name":"LA 500-30","type":"uomo-a-terra","specs":["51 cm","1.850 m²/h","24 V","30 l / 33 l"],"img":"modello-la500-30"},
+   {"id":"la-511-40-bt","name":"LA 511-40 BT","type":"uomo-a-terra","specs":["51 cm","2.040 m²/h","Batteria 24 V, fino a 2 h","40 l / 40 l"],"img":"modello-la511-40-bt"},
+   {"id":"la-560-67-b","name":"LA 560-67 B","type":"uomo-a-bordo","specs":["56 cm","3.000 m²/h","24 V","67 l / 66 l"],"img":"modello-la560-67-b"},
+   {"id":"magna","name":"Magna","type":"uomo-a-bordo","specs":["100 cm","6.300 m²/h (reale)","Batteria 36 V, fino a 7 h","190 l / 195 l"],"img":"modello-magna"}
   ]},
  "sectors":{"title":"Una lavapavimenti per ogni modo di lavorare","intro":"Ogni settore ha i suoi tempi e i suoi spazi. Ecco come ti aiutiamo nel tuo.",
   "items":[
-   {"id":"industria","name":"Industria","text":"Sopralluogo, demo e manutenzione programmata: puliamo i reparti senza fermare la produzione.","cta":"Richiedi un sopralluogo","request":"site_visit","img":"settore-industria","text_pos":"top"},
+   {"id":"industria","name":"Industria","text":"Sopralluogo, demo e manutenzione programmata: puliamo i reparti senza fermare la produzione.","cta":"Richiedi un sopralluogo","request":"site_visit","img":"settore-industria-foto","text_pos":"top"},
    {"id":"facility","name":"Imprese di pulizia e facility","text":"Macchine, noleggio, consumabili e assistenza prioritaria da un unico partner. Più efficienza, meno costi.","cta":"Richiedi una consulenza","request":"consultation","img":null,"style":"red"},
-   {"id":"horeca","name":"HORECA","text":"Lavapavimenti compatte e i-mop facili da usare, con detergenti e consumabili dallo stesso partner.","cta":"Parla con un consulente","request":"consultation","img":"settore-horeca","text_pos":"right"},
+   {"id":"horeca","name":"HORECA","text":"Lavapavimenti compatte e i-mop facili da usare, con detergenti e consumabili dallo stesso partner.","cta":"Parla con un consulente","request":"consultation","img":"settore-horeca-foto","text_pos":"right"},
    {"id":"retail-gdo","name":"Retail e GDO","text":"Pavimenti impeccabili anche in orario di apertura, con noleggio, service e assistenza rapida.","cta":"Richiedi una soluzione","request":"solution","img":null,"style":"glass"},
-   {"id":"logistica","name":"Logistica e grandi superfici","text":"Lavapavimenti uomo a bordo per pulire grandi superfici senza rallentare i carrelli.","cta":"Richiedi una demo","request":"demo","img":"settore-logistica","text_pos":"top"}
+   {"id":"logistica","name":"Logistica e grandi superfici","text":"Lavapavimenti uomo a bordo per pulire grandi superfici senza rallentare i carrelli.","cta":"Richiedi una demo","request":"demo","img":"settore-logistica-foto","text_pos":"top"}
   ]},
- "offers":{"title":"Oltre all'acquisto, altre soluzioni per le tue esigenze",
+ "offers":{"img":{"rental":"offerta-noleggio","used":"offerta-usato"},"title":"Oltre all'acquisto, altre soluzioni per le tue esigenze",
   "rental":{"title":"Noleggio","lead":"Noleggi tutte le macchine del catalogo, senza immobilizzare capitale.","plans":[["Breve termine, da 1 giorno a 6 mesi","formazione all'uso e assistenza con materiali di consumo incluse."],["Full Rent, da 24 a 60 mesi","in più consegna e manutenzione, in un unico canone."]],"cta":"Richiedi preventivo"},
   "used":{"title":"Usato garantito","lead":"Risparmi senza rischi: le macchine usate sono revisionate nelle nostre officine, con garanzia da 3 a 12 mesi. Valutiamo anche la tua macchina vecchia.","cta":"Richiedi disponibilità"}},
  "faq":{"title":"Domande frequenti","items":[
@@ -42,5 +42,5 @@
   ["Conviene comprarla, noleggiarla o prenderla usata?","Se la userai ogni giorno per anni, l'acquisto è un investimento che resta tuo. Il noleggio a breve termine, da 1 giorno a 6 mesi, copre i picchi di lavoro con formazione e assistenza incluse. Con il Full Rent a lungo termine, da 24 a 60 mesi, hai anche consegna e manutenzione in un unico canone. L'usato garantito ti fa risparmiare, con garanzia da 3 a 12 mesi."],
   ["Che assistenza è compresa?","Ti seguiamo con pronto intervento, ricambi originali e manutenzione programmata, per evitare i fermi macchina. La stessa assistenza vale anche per le macchine usate e a noleggio."]
  ]},
- "finalCta":{"title":"Più superfici pulite, in meno tempo","text":"Dicci quanto è grande la tua superficie e come la pulisci oggi. Ti proponiamo la lavapavimenti giusta, da comprare, noleggiare o prendere usata garantita.","cta":"Richiedi informazioni","img":"la511","alt":"Lavapavimenti LA 511-40 BT"}
+ "finalCta":{"title":"Più superfici pulite, in meno tempo","text":"Dicci quanto è grande la tua superficie e come la pulisci oggi. Ti proponiamo la lavapavimenti giusta, da comprare, noleggiare o prendere usata garantita.","cta":"Richiedi informazioni","img":"chiusura-la511","photo":true,"alt":"Lavapavimenti LA 511-40 BT"}
 }

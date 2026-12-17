@@ -112,7 +112,7 @@ const place = img => {
   const right = d.side === 'R', bottom = d.at === 'bottom', cy = d.flip ? 1 - CY : CY;
   const rects = [...document.querySelectorAll(d.behind)].map(e => e.getBoundingClientRect())
     .filter(r => r.width && r.height).map(r => ({ l: r.left, r: r.right, t: r.top - st, b: r.bottom - st }))
-    .sort((a, b) => bottom ? b.b - a.b : a.t - b.t);
+    .sort((a, b) => a.t - b.t);
   img.classList.remove('is-placed');
   if (!rects.length) return;
   const pref = Math.min(MAXW, Math.round(vw * (vw < 641 ? 1.4 : +d.ratio)));

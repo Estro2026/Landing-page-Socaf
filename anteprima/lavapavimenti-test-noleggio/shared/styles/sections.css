@@ -369,3 +369,8 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
 @media (max-width:420px){.hdr-phone{width:44px;padding:0;justify-content:center}.hdr-phone .num{display:none}.hdr-phone svg{display:block}}
 @media (max-width:560px){.rental .plans{grid-template-columns:1fr}.proofs li{min-height:104px}}
 
+/* Foto ambientate intere (lavapavimenti, foto 17/12/2026): al posto del prodotto scontornato, la foto incorniciata (hero e CTA finale); sfondo hero = stessa foto sfocata. */
+.hero.is-photo .hero-machine img{aspect-ratio:5/4;object-fit:cover;border-radius:var(--r-l);filter:none;box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.final.is-photo .final-media{min-height:0}
+.final.is-photo .final-media::after{display:none}
+.final.is-photo .final-media .product{height:auto;width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:var(--r-l);filter:none;box-shadow:0 30px 60px -30px rgba(60,0,8,.6)}
