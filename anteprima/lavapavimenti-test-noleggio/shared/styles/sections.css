@@ -318,7 +318,8 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .hero-machine{align-self:center;flex:none;min-height:0;margin:12px 0 0}
  .hm{position:relative;top:auto;bottom:auto;display:block}
  .hero-machine img{height:auto;width:min(92vw,540px);max-height:min(24svh,220px);object-fit:contain;object-position:center bottom}
- .hero .form-card{position:relative;margin:-44px var(--pad) 40px}
+ .hero{overflow:visible}
+ .hero .form-card{position:relative;margin:-44px var(--pad) 40px;box-shadow:var(--glass-hi),0 34px 70px -34px rgba(0,20,30,.32)}
  .sector-grid{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:minmax(300px,auto)}
  .sector-grid.l-split{grid-auto-rows:minmax(300px,auto)}
  .sector:nth-child(1){grid-area:1/1/3/2}.sector:nth-child(5){grid-area:1/2/3/3}

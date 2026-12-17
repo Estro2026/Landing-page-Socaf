@@ -67,3 +67,4 @@
 | 17/12/2026 | G4 | Spazzatrici: la scia dei settori deve andare più in alto, senza sovrapporsi al testo | APPROVATO (Sara) | ui-art-direction |
 | 17/12/2026 | G4 | Mobile. Spazzatrici: dietro il box «Alimentazione e autonomia cambiano da modello a modello» lasciare una sola scia; scia dei settori più in alto, tra le due sezioni, senza sovrapporsi ai testi. Tutte e tre le landing: si vede lo stacco di colore del fondo tra hero e noleggio/usato, da eliminare | APPROVATO (Sara) | ui-art-direction, responsive-device |
 | 17/12/2026 | G4 | Tutte e tre le landing, sezione trust (box rosso del gruppo): togliere i loghi Bottoni e Tecno-Clean (resta il logo Socaf; footer invariato) | APPROVATO (Sara) | ui-art-direction |
+| 17/12/2026 | G4 | Tre landing, mobile: rendere più sfumato lo stacco di colore tra il fondo dietro il form della hero (anche per l'ombra del form) e la sezione dopo | APPROVATO (Sara) | ui-art-direction, responsive-device |
