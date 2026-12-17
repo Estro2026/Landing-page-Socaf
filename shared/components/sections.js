@@ -60,7 +60,7 @@ ${[['new','Macchina nuova'],['rental','Macchina a noleggio'],['used','Macchina u
 
 exports.trust = g => `<section id="trust" class="trust on-red"><div class="wrap">
 <h2>${brand(e(g.trust.title))}</h2>
-<ul class="logos"><li><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf" loading="lazy"></li><li><img src="shared/logo/bottoni-bianco.svg" alt="Bottoni" loading="lazy"></li><li><img src="shared/logo/tecnoclean-bianco.svg" alt="Tecno-Clean" loading="lazy"></li></ul>
+<ul class="logos"><li><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf" loading="lazy"></li></ul>
 <ul class="proofs">${g.trust.items.map(t=>`<li class="glass-tint">${e(t)}</li>`).join('')}</ul></div></section>`;
 
 // Confronto tra due tipologie principali: macro-card affiancate con foto, punti e tag.
