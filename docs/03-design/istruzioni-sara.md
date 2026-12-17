@@ -65,3 +65,4 @@
 | 17/12/2026 | G4 | Lavapavimenti: nelle tipologie la scia deve scendere sotto il testo; nei settori alzare la scia in modo che non si sovrapponga al testo | APPROVATO (Sara) | ui-art-direction |
 | 17/12/2026 | G4 | Regola «niente scie sui testi» (titoli e introduzioni delle sezioni chiare) estesa a spazzatrici e idropulitrici | APPROVATO (Sara) | ui-art-direction |
 | 17/12/2026 | G4 | Spazzatrici: la scia dei settori deve andare più in alto, senza sovrapporsi al testo | APPROVATO (Sara) | ui-art-direction |
+| 17/12/2026 | G4 | Mobile. Spazzatrici: dietro il box «Alimentazione e autonomia cambiano da modello a modello» lasciare una sola scia; scia dei settori più in alto, tra le due sezioni, senza sovrapporsi ai testi. Tutte e tre le landing: si vede lo stacco di colore del fondo tra hero e noleggio/usato, da eliminare | APPROVATO (Sara) | ui-art-direction, responsive-device |

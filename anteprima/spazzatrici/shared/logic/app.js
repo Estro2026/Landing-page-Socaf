@@ -127,8 +127,9 @@ const hits = (pts, left, top, w, h, fx, fy, texts) => {
   }
   return n;
 };
-const textRects = st => [...document.querySelectorAll(AVOID)].map(e => e.getBoundingClientRect()).filter(r => r.width && r.height)
-  .map(r => ({ l: r.left - PAD, r: r.right + PAD, t: r.top - st - PAD, b: r.bottom - st + PAD }));
+// data-gap: distanza minima dai testi in px (predefinita PAD)
+const textRects = (st, pad = PAD) => [...document.querySelectorAll(AVOID)].map(e => e.getBoundingClientRect()).filter(r => r.width && r.height)
+  .map(r => ({ l: r.left - pad, r: r.right + pad, t: r.top - st - pad, b: r.bottom - st + pad }));
 const place = img => {
   const d = img.dataset, vw = document.documentElement.clientWidth, st = img.parentElement.getBoundingClientRect().top;
   const right = d.side === 'R', bottom = d.at === 'bottom', cy = d.flip ? 1 - CY : CY;
@@ -151,7 +152,7 @@ const place = img => {
   }
   if (!cands.length) return;
   const pts = 'avoid' in d ? mask(img.currentSrc || img.src) : null;
-  const texts = textRects(st);
+  const texts = textRects(st, +d.gap || PAD);
   let best = null;
   const tryAt = (r, w) => {
     const { h, band } = dims(w), y0 = bottom ? r.b - band - M : r.t + band + M, y1 = bottom ? r.t + band + M : r.b - band - M;
@@ -191,7 +192,7 @@ const arc = img => {
   // con data-avoid l'arco non copre i testi: se nessuna posizione lo consente resta nascosto e compare l'onda di riserva
   const pts = 'avoid' in d ? mask(img.currentSrc || img.src) : null;
   if ('avoid' in d && !pts) return;
-  const texts = pts ? textRects(st) : [];
+  const texts = pts ? textRects(st, +d.gap || PAD) : [];
   for (const b of bots) for (let s = .4; s <= 1.0001; s += .01) {
     const h = AH * s;
     for (const t of tops) for (let dx = 0; dx <= vw / 2; dx += 4) {

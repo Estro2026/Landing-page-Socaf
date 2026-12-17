@@ -99,3 +99,5 @@ main>.hero{z-index:1}
 .motion .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* Scie da non mostrare su mobile (data-mobile=0), stessa soglia di app.js (641 px). */
+@media (max-width:640px){.liquid[data-mobile="0"]{display:none}}

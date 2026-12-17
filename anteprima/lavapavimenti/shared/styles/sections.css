@@ -305,7 +305,7 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .site-header .logo-w{display:none}.site-header .logo-c{display:block}
  .hdr-cta{display:none}
  .hdr-phone{height:44px;padding:0 16px;font-size:1rem}.hdr-phone .lbl{display:none}
- .hero{display:block;min-height:0;color:var(--jet);background:linear-gradient(180deg,var(--jet) 0,var(--mist) 1px,#fff 100%)}
+ .hero{display:block;min-height:0;color:var(--jet);background:linear-gradient(180deg,var(--jet) 0,var(--mist) 1px,var(--page) 100%)}
  .hero-grid{display:block;padding:0;max-width:none}
  .hero-stage{position:relative;isolation:isolate;overflow:hidden;padding:calc(var(--hdr) + 12px) var(--pad) 64px;color:#fff}
  .hero-bg img{width:260%;object-position:0 60%}
