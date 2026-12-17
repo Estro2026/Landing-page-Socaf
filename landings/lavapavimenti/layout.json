@@ -1,11 +1,13 @@
 {
-  "_nota": "Lavapavimenti (Sara, 17/12/2026): tipologie, modelli e settori nel contenitore comune. Scia dei modelli con l'estremità sinistra agganciata al bordo basso delle foto (più in basso dietro le card). Scia dei settori fino a dietro la card LA560-67/B non realizzabile con onda e arco forniti (estremità troppo vicine in orizzontale, anche a scala 3): resta la scia predefinita, in attesa di una grafica più verticale (Q35).",
+  "_nota": "Lavapavimenti (Sara, 17/12/2026): tipologie, modelli e settori nel contenitore comune. Tipologie: scia più in basso, sotto il testo introduttivo (avoid). Modelli: estremità sinistra al bordo basso delle foto. Settori: scia alzata, parte da dietro l'ultima riga di card modelli e non tocca il testo (avoid). La scia fino alla LA560-67/B resta non realizzabile con le grafiche attuali (Q35).",
   "liquid": {
     "tipologie": [
       {
         "img": "onda",
         "side": "L",
-        "behind": "#tipologie .type-card .media,#tipologie .compare-card .media"
+        "behind": "#tipologie .type-card .media,#tipologie .compare-card .media",
+        "at": "bottom",
+        "avoid": true
       }
     ],
     "modelli": [
@@ -20,7 +22,11 @@
       {
         "img": "onda",
         "side": "L",
-        "behind": "#settori .sector.photo,#settori .sector.red"
+        "behind": "#modelli .model",
+        "at": "bottom",
+        "pick": "last",
+        "flip": false,
+        "avoid": true
       }
     ],
     "faq": [

@@ -107,6 +107,26 @@ form.addEventListener('focusout', () => document.body.classList.remove('typing')
 // data-flip ribalta l'onda in verticale. Scala massima 0,7 del file: mai ingrandita. Senza aggancio resta nascosta.
 (() => {
 const NAT = 1122, H = 890, CY = 480 / 890, BAND = 52 / 890, M = 24, MAXW = Math.round(NAT * .7);
+// Con data-avoid l'onda non copre titoli e introduzioni delle sezioni chiare (Sara, 17/12/2026). Della grafica si usa una maschera
+// ridotta dei pixel visibili; il punto di contatto scorre lungo l'elemento di aggancio finché nessun pixel tocca un testo.
+const AVOID = 'section.light .head > *', G = 8, PAD = 10, MASKS = {};
+const mask = src => {
+  if (MASKS[src]) return MASKS[src].pts;
+  const im = new Image(); MASKS[src] = { pts: null }; im.onload = () => {
+    const c = document.createElement('canvas'), cw = Math.ceil(NAT / G), ch = Math.ceil(H / G); c.width = cw; c.height = ch;
+    const x = c.getContext('2d'); x.drawImage(im, 0, 0, cw, ch); const a = x.getImageData(0, 0, cw, ch).data, pts = [];
+    for (let y = 0; y < ch; y++) for (let k = 0; k < cw; k++) if (a[(y * cw + k) * 4 + 3] > 20) pts.push([(k + .5) / cw, (y + .5) / ch]);
+    MASKS[src].pts = pts; all();
+  }; im.src = src; return null;
+};
+const hits = (pts, left, top, w, h, fx, fy, texts) => {
+  let n = 0;
+  for (const [u, v] of pts) {
+    const px = left + (fx ? 1 - u : u) * w, py = top + (fy ? 1 - v : v) * h;
+    for (const t of texts) if (px >= t.l && px <= t.r && py >= t.t && py <= t.b) { n++; break; }
+  }
+  return n;
+};
 const place = img => {
   const d = img.dataset, vw = document.documentElement.clientWidth, st = img.parentElement.getBoundingClientRect().top;
   const right = d.side === 'R', bottom = d.at === 'bottom', cy = d.flip ? 1 - CY : CY;
@@ -117,18 +137,32 @@ const place = img => {
   if (!rects.length) return;
   const pref = Math.min(MAXW, Math.round(vw * (vw < 641 ? 1.4 : +d.ratio)));
   const dims = w => { const h = H * w / NAT; return { x: right ? vw - w : w, h, band: BAND * h }; };
-  let hit = null, w = pref;
-  if (right ? dims(pref).x <= -M : dims(pref).x >= vw + M) hit = rects[0];
+  // candidati: per ogni aggancio (in ordine di preferenza) la larghezza più grande che entra; con il contatto fuori pagina
+  // (mobile) vale solo il primo aggancio
+  let cands = [];
+  if (right ? dims(pref).x <= -M : dims(pref).x >= vw + M) cands = [{ r: rects[0], w: pref }];
   else {
     // l'aggancio più in alto (così l'onda resta visibile sopra il contenuto) o, con data-pick=last, il più in basso; a parità quello che consente l'onda più larga
     const ok = (r, w) => { const k = dims(w); return k.x >= r.l + M && k.x <= r.r - M && r.b - r.t >= 2 * (k.band + M); };
-    const c = rects.map(r => { for (let w = pref; w >= 220; w -= 6) if (ok(r, w)) return { r, w }; return null; })
-      .filter(Boolean).sort((a, b) => (d.pick === 'last' ? b.r.b - a.r.b : a.r.t - b.r.t) || b.w - a.w)[0];
-    if (c) { hit = c.r; w = c.w; }
+    cands = rects.map(r => { for (let w = pref; w >= 220; w -= 6) if (ok(r, w)) return { r, w }; return null; })
+      .filter(Boolean).sort((a, b) => (d.pick === 'last' ? b.r.b - a.r.b : a.r.t - b.r.t) || b.w - a.w);
   }
-  if (!hit) return;
-  const { h, band } = dims(w), yc = bottom ? hit.b - band - M : hit.t + band + M;
-  img.style.width = w + 'px'; img.style.top = (yc - cy * h) + 'px'; img.classList.add('is-placed');
+  if (!cands.length) return;
+  const pts = 'avoid' in d ? mask(img.currentSrc || img.src) : null;
+  const texts = [...document.querySelectorAll(AVOID)].map(e => e.getBoundingClientRect()).filter(r => r.width && r.height)
+    .map(r => ({ l: r.left - PAD, r: r.right + PAD, t: r.top - st - PAD, b: r.bottom - st + PAD }));
+  let best = null;
+  for (const { r, w } of cands) {
+    const { h, band } = dims(w), y0 = bottom ? r.b - band - M : r.t + band + M, y1 = bottom ? r.t + band + M : r.b - band - M;
+    const step = y1 >= y0 ? 8 : -8;
+    for (let yc = y0; step > 0 ? yc <= y1 : yc >= y1; yc += step) {
+      const top = yc - cy * h, n = pts ? hits(pts, right ? vw - w : 0, top, w, h, right, !!d.flip, texts) : 0;
+      if (!best || n < best.n) best = { n, w, top };
+      if (!n || !pts) break;
+    }
+    if (best.n === 0) break;
+  }
+  img.style.width = best.w + 'px'; img.style.top = best.top + 'px'; img.classList.add('is-placed');
 };
 // Arco (Riflessi 01, 736×1254): il lato sinistro del file esce dalla pagina (data-side L, o R specchiato); i fili tagliati
 // del bordo alto (x 290–712) vanno dietro un elemento di data-top, quelli del bordo basso (x 120–230) dietro uno di
