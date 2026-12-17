@@ -127,6 +127,8 @@ const hits = (pts, left, top, w, h, fx, fy, texts) => {
   }
   return n;
 };
+const textRects = st => [...document.querySelectorAll(AVOID)].map(e => e.getBoundingClientRect()).filter(r => r.width && r.height)
+  .map(r => ({ l: r.left - PAD, r: r.right + PAD, t: r.top - st - PAD, b: r.bottom - st + PAD }));
 const place = img => {
   const d = img.dataset, vw = document.documentElement.clientWidth, st = img.parentElement.getBoundingClientRect().top;
   const right = d.side === 'R', bottom = d.at === 'bottom', cy = d.flip ? 1 - CY : CY;
@@ -149,18 +151,23 @@ const place = img => {
   }
   if (!cands.length) return;
   const pts = 'avoid' in d ? mask(img.currentSrc || img.src) : null;
-  const texts = [...document.querySelectorAll(AVOID)].map(e => e.getBoundingClientRect()).filter(r => r.width && r.height)
-    .map(r => ({ l: r.left - PAD, r: r.right + PAD, t: r.top - st - PAD, b: r.bottom - st + PAD }));
+  const texts = textRects(st);
   let best = null;
-  for (const { r, w } of cands) {
+  const tryAt = (r, w) => {
     const { h, band } = dims(w), y0 = bottom ? r.b - band - M : r.t + band + M, y1 = bottom ? r.t + band + M : r.b - band - M;
     const step = y1 >= y0 ? 8 : -8;
     for (let yc = y0; step > 0 ? yc <= y1 : yc >= y1; yc += step) {
       const top = yc - cy * h, n = pts ? hits(pts, right ? vw - w : 0, top, w, h, right, !!d.flip, texts) : 0;
       if (!best || n < best.n) best = { n, w, top };
-      if (!n || !pts) break;
+      if (!n || !pts) return true;
     }
-    if (best.n === 0) break;
+    return false;
+  };
+  // prima la larghezza preferita su ogni aggancio; se il testo resta coperto, l'onda si riduce (passi di 36 px, minimo 300)
+  if (!cands.some(c => tryAt(c.r, c.w)) && pts) {
+    const off = cands.length === 1 && (right ? dims(cands[0].w).x <= -M : dims(cands[0].w).x >= vw + M);
+    const ok = (r, w) => { const k = dims(w); return off || (k.x >= r.l + M && k.x <= r.r - M && r.b - r.t >= 2 * (k.band + M)); };
+    outer: for (const c of cands) for (let w = c.w - 36; w >= 300; w -= 36) if (ok(c.r, w) && tryAt(c.r, w)) break outer;
   }
   img.style.width = best.w + 'px'; img.style.top = best.top + 'px'; img.classList.add('is-placed');
 };
@@ -181,6 +188,10 @@ const arc = img => {
   const inX = (r, [a, b]) => a >= r.l + E && b <= r.r - E;
   const tops = rectsOf(d.top, st), bots = rectsOf(d.bottom, st);
   img.classList.remove('is-placed');
+  // con data-avoid l'arco non copre i testi: se nessuna posizione lo consente resta nascosto e compare l'onda di riserva
+  const pts = 'avoid' in d ? mask(img.currentSrc || img.src) : null;
+  if ('avoid' in d && !pts) return;
+  const texts = pts ? textRects(st) : [];
   for (const b of bots) for (let s = .4; s <= 1.0001; s += .01) {
     const h = AH * s;
     for (const t of tops) for (let dx = 0; dx <= vw / 2; dx += 4) {
@@ -188,10 +199,12 @@ const arc = img => {
       if (dx && !(edge >= b.l + E && edge <= b.r - E)) continue;
       if (!inX(b, xs(BOTX, s, dx)) || !inX(t, xs(TOPX, s, dx))) continue;
       const lo = Math.max(t.t + M, b.t + M - h, dx ? b.t + M - SIDEY * s : -Infinity), hi = Math.min(t.b - M, b.b - M - h);
-      if (lo <= hi) {
-        img.style.width = Math.round(AW * s) + 'px'; img.style.top = lo + 'px';
-        img.style[R ? 'right' : 'left'] = dx + 'px'; img.classList.add('is-placed'); return;
-      }
+      if (lo > hi) continue;
+      let y = lo;
+      if (pts) { y = null; for (let yy = lo; yy <= hi; yy += 8) if (!hits(pts, R ? vw - dx - AW * s : dx, yy, AW * s, h, R, false, texts)) { y = yy; break; } }
+      if (y === null) continue;
+      img.style.width = Math.round(AW * s) + 'px'; img.style.top = y + 'px';
+      img.style[R ? 'right' : 'left'] = dx + 'px'; img.classList.add('is-placed'); return;
     }
   }
 };
