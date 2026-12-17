@@ -1,11 +1,5 @@
 {
-  "_nota": "Spazzatrici (Sara, 17/12/2026): tipologie e modelli in un solo contenitore; tre scie. Se l'arco non entra tra i due elementi senza essere ingrandito, al suo posto compare l'onda di riserva (fallback).",
-  "groups": [
-    [
-      "types",
-      "models"
-    ]
-  ],
+  "_nota": "Spazzatrici (Sara, 17/12/2026): tipologie, modelli e settori nel contenitore comune. Scia 1 arco dalla fascia blu al box rosso; scia 2 onda da dietro il box rosso, coda bassa che esce dallo schermo a sinistra; scia a sinistra tra modelli e settori; scia 3 arco dal trust alla CTA finale. Dove l'arco non entra senza ingrandirlo compare l'onda di riserva.",
   "liquid": {
     "tipologie": [
       {
@@ -21,14 +15,10 @@
     ],
     "modelli": [
       {
-        "img": "arco",
+        "img": "onda",
         "side": "L",
-        "top": "#tipologie .type-foot",
-        "bottom": "#modelli .model:has([data-model=tk-506]) .media",
-        "fallback": {
-          "side": "L",
-          "behind": "#modelli .model .media"
-        }
+        "behind": "#tipologie .type-foot",
+        "at": "bottom"
       }
     ],
     "faq": [
@@ -42,6 +32,13 @@
           "behind": "#cta-finale",
           "ratio": 0.6
         }
+      }
+    ],
+    "settori": [
+      {
+        "img": "onda",
+        "side": "L",
+        "behind": "#settori .sector.photo,#settori .sector.red"
       }
     ]
   }

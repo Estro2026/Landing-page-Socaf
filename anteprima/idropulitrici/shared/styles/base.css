@@ -50,9 +50,8 @@ section{position:relative;scroll-margin-top:var(--hdr)}
    Le sezioni scure e rosse (hero, fascia assistenza, trust, CTA finale) la coprono: lì nascono e finiscono le forme. */
 main{position:relative;isolation:isolate;background:var(--page)}
 main>section,.sec-group>section{position:relative;z-index:auto}
-/* Sezioni chiare in un solo contenitore: fondo unico (quello della pagina) e un solo spazio tra le due. Niente z-index qui, la grafica Liquid resta sotto. */
+/* Sezioni chiare in un solo contenitore: fondo unico (quello della pagina), ogni sezione mantiene i suoi spazi standard. Niente z-index qui, la grafica Liquid resta sotto. */
 .sec-group{position:relative}
-.sec-group>section+section{padding-top:0}
 main>.hero{z-index:1}
 .light{background:transparent;overflow-x:clip;overflow-y:visible}
 /* Vetro su fondo scuro o rosso: stessa ricetta della capsula dell'header sopra la hero */

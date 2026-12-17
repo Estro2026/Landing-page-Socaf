@@ -1,0 +1,38 @@
+{
+  "_nota": "Idropulitrici (Sara, 17/12/2026): prima scia più su, coda destra nascosta dalla fascia scura di assistenza; scia dei settori più su, coperta dalle card dei modelli (ultima riga).",
+  "liquid": {
+    "tipologie": [
+      {
+        "img": "onda",
+        "side": "L",
+        "behind": "#formule .assist",
+        "at": "bottom",
+        "flip": false
+      }
+    ],
+    "modelli": [
+      {
+        "img": "onda",
+        "side": "R",
+        "behind": "#modelli .model .media"
+      }
+    ],
+    "settori": [
+      {
+        "img": "onda",
+        "side": "L",
+        "behind": "#modelli .model .media",
+        "at": "bottom",
+        "pick": "last"
+      }
+    ],
+    "faq": [
+      {
+        "img": "onda",
+        "side": "R",
+        "behind": "#cta-finale",
+        "ratio": 0.6
+      }
+    ]
+  }
+}

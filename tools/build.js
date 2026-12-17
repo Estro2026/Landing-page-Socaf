@@ -13,6 +13,8 @@ const ORDER = ['offers','types','models','sectors','trust','faq','finalCta'];
 // Toni della struttura definitiva: trust blu notte, Noleggio e usato in una schermata (desktop).
 const TONES = {trust:'dark', offers:'fit'};
 const ANCHOR = {types:'tipologie', models:'modelli', sectors:'settori', offers:'formule', faq:'faq'};
+// Tipologie, modelli e settori in un solo contenitore con fondo unico, ciascuna con i suoi spazi standard (Sara, 17/12/2026).
+const GROUPS = [['types','models','sectors']];
 const LIQUID = JSON.parse(fs.readFileSync(p('shared/liquid.json'),'utf8'));
 const built = [];
 const render = (slug, c, outSlug, order, tones = TONES, layout = {}) => {
@@ -44,7 +46,7 @@ ${s.footer(g)}${s.stickyBar(g)}
 const body = (order, sec, layout) => {
   const lq = layout.liquid || LIQUID;
   const html = Object.fromEntries(order.map(k => [k, sec[k]().replace(/^(<section id="([^"]+)"[^>]*>)/, (m, open, id) => open + (lq[id] || []).map(s.liquid).join(''))]));
-  const groups = layout.groups || [];
+  const groups = layout.groups || GROUPS;
   return order.map(k => {
     const gr = groups.find(x => x.includes(k));
     if (!gr) return html[k];

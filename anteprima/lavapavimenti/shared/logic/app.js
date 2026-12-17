@@ -112,7 +112,7 @@ const place = img => {
   const right = d.side === 'R', bottom = d.at === 'bottom', cy = d.flip ? 1 - CY : CY;
   const rects = [...document.querySelectorAll(d.behind)].map(e => e.getBoundingClientRect())
     .filter(r => r.width && r.height).map(r => ({ l: r.left, r: r.right, t: r.top - st, b: r.bottom - st }))
-    .sort((a, b) => a.t - b.t);
+    .sort((a, b) => d.pick === 'last' ? b.b - a.b : a.t - b.t);
   img.classList.remove('is-placed');
   if (!rects.length) return;
   const pref = Math.min(MAXW, Math.round(vw * (vw < 641 ? 1.4 : +d.ratio)));
@@ -120,10 +120,10 @@ const place = img => {
   let hit = null, w = pref;
   if (right ? dims(pref).x <= -M : dims(pref).x >= vw + M) hit = rects[0];
   else {
-    // l'aggancio più in alto (così l'onda resta visibile sopra il contenuto), a parità quello che consente l'onda più larga
+    // l'aggancio più in alto (così l'onda resta visibile sopra il contenuto) o, con data-pick=last, il più in basso; a parità quello che consente l'onda più larga
     const ok = (r, w) => { const k = dims(w); return k.x >= r.l + M && k.x <= r.r - M && r.b - r.t >= 2 * (k.band + M); };
     const c = rects.map(r => { for (let w = pref; w >= 220; w -= 6) if (ok(r, w)) return { r, w }; return null; })
-      .filter(Boolean).sort((a, b) => a.r.t - b.r.t || b.w - a.w)[0];
+      .filter(Boolean).sort((a, b) => (d.pick === 'last' ? b.r.b - a.r.b : a.r.t - b.r.t) || b.w - a.w)[0];
     if (c) { hit = c.r; w = c.w; }
   }
   if (!hit) return;
