@@ -110,7 +110,7 @@ exports.footer = g => `<footer class="site-footer"><div class="wrap">
 <div class="ft-cols">
 <div><h4>Contatti</h4><ul><li>Numero verde <a class="strong" href="${g.phone.href}">${g.phone.label}</a></li><li><a href="mailto:${g.footer.email}">${g.footer.email}</a></li><li>${e(g.footer.address)}</li></ul></div>
 <div><h4>In questa pagina</h4><ul>${g.nav.map(([id,l])=>`<li><a href="#${id}">${e(l)}</a></li>`).join('')}</ul></div>
-<div><h4>Il gruppo</h4><ul class="ft-logos"><li><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf" loading="lazy"></li><li><img src="shared/logo/bottoni-bianco.svg" alt="Bottoni" loading="lazy"></li><li><img src="shared/logo/tecnoclean-bianco.svg" alt="Tecno-Clean" loading="lazy"></li></ul></div>
+<div><h4>Il gruppo</h4><ul class="ft-logos"><li><img src="shared/logo/socaf21-payoff-rgb-white.svg" alt="Socaf" loading="lazy"></li></ul></div>
 </div>
 <div class="ft-bottom"><div class="ft-legal">${g.footer.legal.map(t=>`<p>${e(t)}</p>`).join('')}
 <p class="ft-policy">${g.footer.policies.map(([l,u])=>`<a href="${u}" target="_blank" rel="noopener">${e(l)}<span class="sr-only"> (si apre in una nuova scheda)</span></a>`).join('')}</p></div>
