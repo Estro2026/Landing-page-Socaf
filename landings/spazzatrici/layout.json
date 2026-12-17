@@ -24,7 +24,7 @@
         "img": "arco",
         "side": "L",
         "top": "#tipologie .type-foot",
-        "bottom": "#modelli .model:has([data-model=electra-2-0]) .media,#modelli .model .media",
+        "bottom": "#modelli .model:has([data-model=tk-506]) .media",
         "fallback": {
           "side": "L",
           "behind": "#modelli .model .media"

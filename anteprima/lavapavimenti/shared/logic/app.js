@@ -138,19 +138,26 @@ const AW = 736, AH = 1254, TOPX = [290, 712], BOTX = [120, 230], E = 8;
 const rectsOf = (sel, st) => [...new Set(sel.split(/,(?![^(]*\))/).flatMap(q => [...document.querySelectorAll(q)]))]
   .map(e => e.getBoundingClientRect()).filter(r => r.width && r.height)
   .map(r => ({ l: r.left, r: r.right, t: r.top - st, b: r.bottom - st }));
+// Se dal bordo pagina l'arco non entra, si sposta verso l'interno (dx) purché anche i fili tagliati del lato
+// (righe 823–1253) restino dentro l'elemento di arrivo: l'estremità bassa finisce tutta dietro quell'elemento.
+const SIDEY = 823;
 const arc = img => {
-  const d = img.dataset, vw = document.documentElement.clientWidth, st = img.parentElement.getBoundingClientRect().top;
-  const xs = ([a, b], s) => d.side === 'R' ? [vw - b * s, vw - a * s] : [a * s, b * s];
+  const d = img.dataset, vw = document.documentElement.clientWidth, st = img.parentElement.getBoundingClientRect().top, R = d.side === 'R';
+  const xs = ([a, b], s, dx) => R ? [vw - dx - b * s, vw - dx - a * s] : [dx + a * s, dx + b * s];
   const inX = (r, [a, b]) => a >= r.l + E && b <= r.r - E;
   const tops = rectsOf(d.top, st), bots = rectsOf(d.bottom, st);
   img.classList.remove('is-placed');
   for (const b of bots) for (let s = .4; s <= 1.0001; s += .01) {
     const h = AH * s;
-    if (!inX(b, xs(BOTX, s))) continue;
-    for (const t of tops) {
-      if (!inX(t, xs(TOPX, s))) continue;
-      const lo = Math.max(t.t + M, b.t + M - h), hi = Math.min(t.b - M, b.b - M - h);
-      if (lo <= hi) { img.style.width = Math.round(AW * s) + 'px'; img.style.top = lo + 'px'; img.classList.add('is-placed'); return; }
+    for (const t of tops) for (let dx = 0; dx <= vw / 2; dx += 4) {
+      const edge = R ? vw - dx : dx;
+      if (dx && !(edge >= b.l + E && edge <= b.r - E)) continue;
+      if (!inX(b, xs(BOTX, s, dx)) || !inX(t, xs(TOPX, s, dx))) continue;
+      const lo = Math.max(t.t + M, b.t + M - h, dx ? b.t + M - SIDEY * s : -Infinity), hi = Math.min(t.b - M, b.b - M - h);
+      if (lo <= hi) {
+        img.style.width = Math.round(AW * s) + 'px'; img.style.top = lo + 'px';
+        img.style[R ? 'right' : 'left'] = dx + 'px'; img.classList.add('is-placed'); return;
+      }
     }
   }
 };

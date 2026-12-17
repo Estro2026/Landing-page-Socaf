@@ -17,3 +17,4 @@
 | 15/12/2026 | GitHub Pages pubblica dal branch principale chore/bootstrap (root): ogni landing ha la sua cartella anteprima/<slug>/, i branch delle landing restano separati | APPROVATO (Sara) |
 | 17/12/2026 | Struttura definitiva delle landing = test lavapavimenti-test-noleggio (ordine e toni come predefiniti in tools/build.js) | APPROVATO (Sara) |
 | 17/12/2026 | Grafica Liquid (Riflessi) come raccordo nello sfondo tra le sezioni chiare; posizioni e dimensioni da validare | APPROVATO (Sara) il concetto, posizioni PROPOSTA |
+- 17/12/2026 · Spazzatrici, scia 2 Liquid: dal box rosso «Non sai quale scegliere?» alla card TK 506 (Electra 2.0 troppo distante senza ingrandire la grafica). Fonte: Sara, APPROVATO. Chiude Q34.
