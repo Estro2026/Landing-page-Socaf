@@ -69,3 +69,4 @@
 | 17/12/2026 | G4 | Tutte e tre le landing, sezione trust (box rosso del gruppo): togliere i loghi Bottoni e Tecno-Clean (resta il logo Socaf; footer invariato) | APPROVATO (Sara) | ui-art-direction |
 | 17/12/2026 | G4 | Tre landing, mobile: rendere più sfumato lo stacco di colore tra il fondo dietro il form della hero (anche per l'ombra del form) e la sezione dopo | APPROVATO (Sara) | ui-art-direction, responsive-device |
 | 17/12/2026 | G4 | Tre landing: togliere i loghi Bottoni e Tecno-Clean anche dal footer (resta il logo Socaf) | APPROVATO (Sara) | ui-art-direction |
+| 17/12/2026 | G4 | Footer delle tre landing: niente più colonna «Il gruppo»; il logo Socaf diventa il logo del footer | APPROVATO (Sara) | ui-art-direction |

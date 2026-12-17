@@ -248,7 +248,8 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
 .site-footer a{display:inline-flex;align-items:center;min-height:32px;color:#fff;text-decoration:none}
 .site-footer a:hover{text-decoration:underline;text-underline-offset:4px}
 .site-footer a.strong{font:700 1rem var(--display)}
-.ft-logos{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}.ft-logos img{height:30px;width:auto}
+/* Logo del footer: Socaf con payoff, versione negativa ufficiale, proporzioni originali. */
+.ft-brand img{display:block;height:56px;width:auto}
 .ft-bottom{display:flex;justify-content:space-between;align-items:flex-start;gap:24px 48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14)}
 .ft-legal{max-width:880px;font-size:.8125rem;line-height:1.55;color:rgba(255,255,255,.66)}.ft-legal p{margin:0 0 6px}
 .ft-policy{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:10px!important}.site-footer .ft-policy a{color:rgba(255,255,255,.86);font-size:.8125rem;text-decoration:underline;text-underline-offset:3px}
