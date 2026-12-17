@@ -101,22 +101,34 @@ form.addEventListener('focusin', e => e.target.matches('input:not([type=radio]):
 form.addEventListener('focusout', () => document.body.classList.remove('typing'));
 })();
 
-// Grafica Liquid: l'onda (specchiata) esce dal bordo destro della pagina; l'estremità sinistra del file, tagliata,
-// va dietro una foto opaca (data-behind), appena sotto il suo bordo superiore, o fuori pagina. Larghezza massima = file originale, mai ingrandito.
+// Grafica Liquid: l'onda (Riflessi 03) ha fili tagliati solo sui due lati. Un lato esce dal bordo della pagina
+// (data-side R = destra, specchiata; L = sinistra); l'altro, con un solo punto di contatto, va dietro un elemento opaco
+// (data-behind: foto, fascia rossa, CTA finale), appena dentro il suo bordo superiore (data-at top) o inferiore (bottom).
+// data-flip ribalta l'onda in verticale. Scala massima 0,7 del file: mai ingrandita. Senza aggancio resta nascosta.
 (() => {
-const NAT = 1122, H = 760, CY = 480 / 760, BAND = 52 / 760, M = 24;
+const NAT = 1122, H = 890, CY = 480 / 890, BAND = 52 / 890, M = 24, MAXW = Math.round(NAT * .7);
 const place = img => {
-  const sec = img.parentElement, vw = document.documentElement.clientWidth, st = sec.getBoundingClientRect().top;
-  const rects = [...sec.querySelectorAll(img.dataset.behind)].map(e => e.getBoundingClientRect())
-    .filter(r => r.width && r.height).map(r => ({ l: r.left, r: r.right, t: r.top - st, b: r.bottom - st })).sort((a, b) => a.t - b.t);
+  const d = img.dataset, vw = document.documentElement.clientWidth, st = img.parentElement.getBoundingClientRect().top;
+  const right = d.side === 'R', bottom = d.at === 'bottom', cy = d.flip ? 1 - CY : CY;
+  const rects = [...document.querySelectorAll(d.behind)].map(e => e.getBoundingClientRect())
+    .filter(r => r.width && r.height).map(r => ({ l: r.left, r: r.right, t: r.top - st, b: r.bottom - st }))
+    .sort((a, b) => bottom ? b.b - a.b : a.t - b.t);
   img.classList.remove('is-placed');
   if (!rects.length) return;
-  const ratio = vw < 641 ? 1.4 : +img.dataset.ratio, pref = Math.min(NAT, Math.round(vw * ratio));
-  for (let w = pref; w >= 240; w -= 6) {
-    const x = vw - w, h = H * w / NAT, band = BAND * h;
-    const hit = x <= -M ? rects[0] : rects.filter(r => x >= r.l + M && x <= r.r - M && r.b - r.t >= 2 * (band + M)).sort((a, b) => a.t - b.t)[0];
-    if (hit) { img.style.width = w + 'px'; img.style.top = (hit.t + band + M - CY * h) + 'px'; img.classList.add('is-placed'); return; }
+  const pref = Math.min(MAXW, Math.round(vw * (vw < 641 ? 1.4 : +d.ratio)));
+  const dims = w => { const h = H * w / NAT; return { x: right ? vw - w : w, h, band: BAND * h }; };
+  let hit = null, w = pref;
+  if (right ? dims(pref).x <= -M : dims(pref).x >= vw + M) hit = rects[0];
+  else {
+    // l'aggancio più in alto (così l'onda resta visibile sopra il contenuto), a parità quello che consente l'onda più larga
+    const ok = (r, w) => { const k = dims(w); return k.x >= r.l + M && k.x <= r.r - M && r.b - r.t >= 2 * (k.band + M); };
+    const c = rects.map(r => { for (let w = pref; w >= 220; w -= 6) if (ok(r, w)) return { r, w }; return null; })
+      .filter(Boolean).sort((a, b) => a.r.t - b.r.t || b.w - a.w)[0];
+    if (c) { hit = c.r; w = c.w; }
   }
+  if (!hit) return;
+  const { h, band } = dims(w), yc = bottom ? hit.b - band - M : hit.t + band + M;
+  img.style.width = w + 'px'; img.style.top = (yc - cy * h) + 'px'; img.classList.add('is-placed');
 };
 const all = () => document.querySelectorAll('.lq-snake').forEach(place);
 addEventListener('resize', all); addEventListener('load', all); document.fonts && document.fonts.ready.then(all); all();
