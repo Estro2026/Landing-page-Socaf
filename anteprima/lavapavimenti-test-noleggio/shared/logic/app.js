@@ -100,3 +100,24 @@ addEventListener('resize', size); size();
 form.addEventListener('focusin', e => e.target.matches('input:not([type=radio]):not([type=checkbox]),textarea') && document.body.classList.add('typing'));
 form.addEventListener('focusout', () => document.body.classList.remove('typing'));
 })();
+
+// Grafica Liquid: l'onda (specchiata) esce dal bordo destro della pagina; l'estremità sinistra del file, tagliata,
+// va dietro una foto opaca (data-behind), appena sotto il suo bordo superiore, o fuori pagina. Larghezza massima = file originale, mai ingrandito.
+(() => {
+const NAT = 1122, H = 760, CY = 480 / 760, BAND = 52 / 760, M = 24;
+const place = img => {
+  const sec = img.parentElement, vw = document.documentElement.clientWidth, st = sec.getBoundingClientRect().top;
+  const rects = [...sec.querySelectorAll(img.dataset.behind)].map(e => e.getBoundingClientRect())
+    .filter(r => r.width && r.height).map(r => ({ l: r.left, r: r.right, t: r.top - st, b: r.bottom - st })).sort((a, b) => a.t - b.t);
+  img.classList.remove('is-placed');
+  if (!rects.length) return;
+  const ratio = vw < 641 ? 1.4 : +img.dataset.ratio, pref = Math.min(NAT, Math.round(vw * ratio));
+  for (let w = pref; w >= 240; w -= 6) {
+    const x = vw - w, h = H * w / NAT, band = BAND * h;
+    const hit = x <= -M ? rects[0] : rects.filter(r => x >= r.l + M && x <= r.r - M && r.b - r.t >= 2 * (band + M)).sort((a, b) => a.t - b.t)[0];
+    if (hit) { img.style.width = w + 'px'; img.style.top = (hit.t + band + M - CY * h) + 'px'; img.classList.add('is-placed'); return; }
+  }
+};
+const all = () => document.querySelectorAll('.lq-snake').forEach(place);
+addEventListener('resize', all); addEventListener('load', all); document.fonts && document.fonts.ready.then(all); all();
+})();
