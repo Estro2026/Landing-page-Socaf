@@ -8,10 +8,13 @@ const ver = Date.now().toString(36); // evita CSS/JS vecchi in cache durante la 
 const out = p('dist'); fs.rmSync(out,{recursive:true,force:true});
 const slugs = fs.readdirSync(p('landings')).filter(x => fs.existsSync(p('landings',x,'content.json')));
 // Ordine standard delle sezioni dopo la hero; ogni chiave corrisponde all'ancora della sezione.
-const ORDER = ['trust','types','models','sectors','offers','faq','finalCta'];
+// Struttura definitiva (Sara, 17/12/2026) = test lavapavimenti-test-noleggio: noleggio e usato sotto la hero, trust prima delle FAQ.
+const ORDER = ['offers','types','models','sectors','trust','faq','finalCta'];
+// Toni della struttura definitiva: trust blu notte, Noleggio e usato in una schermata (desktop).
+const TONES = {trust:'dark', offers:'fit'};
 const ANCHOR = {types:'tipologie', models:'modelli', sectors:'settori', offers:'formule', faq:'faq'};
 const built = [];
-const render = (slug, c, outSlug, order, tones = {}) => {
+const render = (slug, c, outSlug, order, tones = TONES) => {
   const d = p('dist',outSlug);
   fs.cpSync(p('landings',slug,'assets'), path.join(d,'assets'), {recursive:true});
   for (const [from,to] of [['shared/assets/logo','logo'],['shared/assets/img','img'],['shared/assets/fonts','fonts'],['shared/styles','styles'],['shared/logic','logic']])
@@ -42,7 +45,7 @@ for (const slug of slugs) {
   const vf = p('landings',slug,'variants.json');
   if (fs.existsSync(vf)) for (const v of JSON.parse(fs.readFileSync(vf,'utf8'))) {
     if (v.order.length !== ORDER.length || !ORDER.every(k => v.order.includes(k))) throw new Error(`variante ${v.slug}: ordine non valido`);
-    render(slug, c, v.slug, v.order, v.tones);
+    render(slug, c, v.slug, v.order, {...TONES, ...v.tones});
   }
 }
 fs.writeFileSync(p('dist/index.html'), `<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><title>Preview interna</title><ul>${built.map(x=>`<li><a href="${x}/">${x}</a></li>`).join('')}</ul>`);

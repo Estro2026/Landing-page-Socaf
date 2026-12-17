@@ -46,10 +46,12 @@ section{position:relative;scroll-margin-top:var(--hdr)}
 .btn[disabled]{opacity:.65;cursor:progress;transform:none}
 
 .on-red{background:radial-gradient(120% 140% at 0% 0%,var(--red) 50%,var(--deep-red) 135%);color:var(--white)}
-/* Sezioni chiare trasparenti: lasciano vedere il serpente di vetro disegnato dietro (app.js) */
+/* Sezioni chiare trasparenti: lasciano vedere la grafica Liquid nello sfondo di main.
+   Non creano un proprio livello (z-index:auto), così la grafica passa sotto i contenuti di entrambe le sezioni che raccorda
+   e sotto le sezioni scure o rosse, che la coprono. In verticale non tagliano: la grafica può attraversare il confine. */
 main{position:relative;isolation:isolate;background:var(--page)}
 main>section{z-index:1}
-.light{background:transparent;overflow:hidden}
+.light{position:relative;z-index:auto;background:transparent;overflow-x:clip;overflow-y:visible}
 /* Vetro su fondo scuro o rosso: stessa ricetta della capsula dell'header sopra la hero */
 .glass-tint{background:rgba(255,255,255,.12);border-radius:var(--r);box-shadow:inset 0 0 0 1px rgba(255,255,255,.32),inset 0 1.5px 0 rgba(255,255,255,.55),0 24px 48px -30px rgba(40,0,8,.55)}
 
@@ -69,6 +71,19 @@ main>section{z-index:1}
  -webkit-mask-composite:source-in;mask-composite:intersect}
 .ribbon.flush{-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 72%,transparent 100%),linear-gradient(to right,transparent 0,#000 14%);
  mask-image:linear-gradient(to bottom,#000 0,#000 72%,transparent 100%),linear-gradient(to right,transparent 0,#000 14%)}
+
+/* Grafica Liquid: raccordo sinuoso tra le sezioni chiare, nello sfondo (sotto testi e card).
+   I lati in cui la forma è tagliata nel file sfumano; il lato che esce dalla pagina resta pieno, sul bordo della viewport. */
+.liquid{position:absolute;z-index:-1;height:auto;max-width:none;pointer-events:none;user-select:none}
+.lq-models{right:0;top:0;width:clamp(300px,34vw,560px);transform:translateY(-58%);
+ -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 22%,#000 76%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 22%,#000 76%,transparent 100%)}
+.lq-sectors{right:0;top:0;width:clamp(320px,38vw,620px);transform:translateY(-52%);
+ -webkit-mask-image:linear-gradient(to right,transparent 0,#000 30%);mask-image:linear-gradient(to right,transparent 0,#000 30%)}
+.lq-faq{left:0;bottom:0;width:clamp(280px,30vw,480px);
+ -webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 24%);mask-image:linear-gradient(to bottom,transparent 0,#000 24%)}
+@media (max-width:820px){
+ .lq-models{width:54vw;transform:translateY(-32%)}.lq-sectors{width:70vw}.lq-faq{width:60vw}
+}
 
 .ph{display:grid;place-items:center;width:100%;height:100%;padding:16px;text-align:center;font-size:.875rem;color:var(--steel);border:1px dashed #9a9a99;border-radius:var(--r)}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:60;background:#fff;padding:10px}

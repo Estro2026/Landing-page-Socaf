@@ -5,6 +5,9 @@ const missing = label => `<div class="ph" role="img" aria-label="Foto ${e(label)
 const cta = (label, ctx, cls='btn') => `<a class="${cls}" href="#contatti" ${Object.entries(ctx).map(([k,v])=>`data-${k}="${e(v)}"`).join(' ')}>${e(label)}</a>`;
 // Vetro liquido: forma estratta dalla brochure V2, solo decorativa.
 const ribbon = cls => `<img class="ribbon ${cls}" src="shared/img/glass-ribbon.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">`;
+// Grafica Liquid (Riflessi 01, 03, 04 di quelli fornita da Sara il 17/12/2026): raccordo sinuoso nello sfondo tra le sezioni chiare, solo decorativa.
+const LQ = {1:[1000,1003],3:[900,1108],4:[900,1125]};
+const liquid = (n, cls) => `<img class="liquid ${cls}" src="shared/img/liquid/riflessi-0${n}.webp" alt="" aria-hidden="true" width="${LQ[n][0]}" height="${LQ[n][1]}" loading="lazy" decoding="async">`;
 // I nomi dei marchi non vanno a capo; la «e» che li precede resta con il marchio.
 const brand = s => s.replace(/(e )?Tecno-Clean/g, m => `<span class="nowrap">${m.replace(' ', '&nbsp;')}</span>`);
 const socialIcon = { facebook: '<path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"/>', instagram: '<rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/>', linkedin: '<path fill="currentColor" d="M4.5 9h3v11h-3zM6 3.8a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6M10 9h2.9v1.5c.4-.8 1.4-1.7 3-1.7 3.1 0 3.6 2 3.6 4.7V20h-3v-5.8c0-1.4 0-3.1-1.9-3.1s-2.2 1.5-2.2 3V20h-3z"/>', youtube: '<path fill="currentColor" d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4a2.5 2.5 0 0 0-1.8 1.8C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8M10 15V9l5.2 3z"/>', x: '<path fill="currentColor" d="M17.6 3.5h3l-6.6 7.5 7.7 9.5h-6l-4.7-6-5.4 6h-3l7-8L2.3 3.5h6.2l4.3 5.6zm-1 15.3h1.7L7.5 5.2H5.7z"/>' };
@@ -68,7 +71,7 @@ ${c.types.compare?compare(c):''}<ul class="type-grid n${c.types.items.length}">$
 ${cta(c.types.cta,{source:'tipologie',request:'consultation'},'btn btn-white')}</li></ul></div></section>`;
 
 exports.models = (c,g) => { const m=c.models; const typeName = id => [...(c.types.compare||[]),...c.types.items].find(t=>t.id===id).name;
-return `<section id="modelli" class="models light"><div class="wrap">
+return `<section id="modelli" class="models light">${liquid(4,'lq-models')}<div class="wrap">
 <header class="head reveal">${eyebrow(g,'modelli')}<h2>${e(m.title)}</h2>${m.intro?`<p>${e(m.intro)}</p>`:''}</header>
 <ul class="model-grid n${m.items.length}">${m.items.map(x=>`<li class="model glass-visual reveal">
 <div class="media${x.cut?' cut':''}">${x.img?img(x.img,x.name):missing(x.name)}</div>
@@ -76,7 +79,7 @@ return `<section id="modelli" class="models light"><div class="wrap">
 <dl>${x.specs.map((v,i)=>`<div><dt>${e(m.labels[i])}</dt><dd>${e(v)}</dd></div>`).join('')}</dl>
 ${cta(m.cta,{source:'modello',model:x.id,type:x.type},'btn')}</div></li>`).join('')}</ul></div></section>`; };
 
-exports.sectors = (c,g) => `<section id="settori" class="sectors light"><div class="wrap">
+exports.sectors = (c,g) => `<section id="settori" class="sectors light">${liquid(3,'lq-sectors')}<div class="wrap">
 <header class="head wide reveal">${eyebrow(g,'settori')}<h2 class="one-line">${e(c.sectors.title)}</h2>${c.sectors.intro?`<p>${e(c.sectors.intro)}</p>`:''}</header></div>
 <ul class="sector-grid n${c.sectors.items.length}${c.sectors.layout?' l-'+e(c.sectors.layout):''}">${c.sectors.items.map(s=>`<li class="sector s-${e(s.id)} ${s.img?'photo text-'+(s.text_pos||'bottom'):s.style}"${s.pos?` style="--pos:${e(s.pos)}"`:''}>${s.img?img(s.img,''):''}
 <div class="body"><h3>${e(s.name)}</h3><p>${e(s.text)}</p>${cta(s.cta,{source:'settore',sector:s.id,request:s.request},'more')}</div></li>`).join('')}</ul></section>`;
@@ -91,7 +94,7 @@ ${cta(r.cta,{source:'noleggio',offer:'rental',request:'quote'},'btn btn-white')}
 ${cta(u.cta,{source:'usato',offer:'used',request:'availability'},'btn')}</div></article></div>
 <div class="assist"><div class="wrap"><p>${e(g.assistance.text)}</p>${cta(g.assistance.cta,{source:'assistenza',request:'assistance'},'btn btn-line')}</div></div></section>`; };
 
-exports.faq = (c,g) => `<section id="faq" class="faq light"><div class="wrap faq-grid">
+exports.faq = (c,g) => `<section id="faq" class="faq light">${liquid(1,'lq-faq')}<div class="wrap faq-grid">
 <header class="head reveal">${eyebrow(g,'faq')}<h2>${e(c.faq.title)}</h2></header>
 <div class="faq-list glass-visual reveal">${c.faq.items.map(([q,a],i)=>`<div class="qa"><h3><button type="button" aria-expanded="true" aria-controls="a${i}">${e(q)}</button></h3><div class="answer" id="a${i}"><p>${e(a)}</p></div></div>`).join('')}</div></div></section>`;
 

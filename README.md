@@ -13,7 +13,7 @@ Avvio: `node tools/build.js`, poi `python -m http.server 4173 -d dist`.
 | lavapavimenti (master) | in review |
 | spazzatrici | anteprima: `anteprima/spazzatrici/` |
 | idropulitrici | anteprima: `anteprima/idropulitrici/` |
-| lavapavimenti, test C | anteprima: `anteprima/lavapavimenti-test-noleggio/` (noleggio sotto la hero, trust prima delle FAQ, trust blu, noleggio in una schermata) |
+| lavapavimenti, test C | anteprima: `anteprima/lavapavimenti-test-noleggio/`; dal 17/12/2026 è la struttura definitiva di tutte le landing, quindi uguale alla lavapavimenti |
 | aspiratori, lavastoviglie, lavatrici | in attesa di brief |
 
 ## Documenti

@@ -15,3 +15,5 @@
 | 15/12/2026 | Pulsante numero verde verde (#15803d) come nel mockup del sito, fuori palette VI | APPROVATO (Sara) |
 | 15/12/2026 | Footer senza logo e senza CTA | APPROVATO (Sara) |
 | 15/12/2026 | GitHub Pages pubblica dal branch principale chore/bootstrap (root): ogni landing ha la sua cartella anteprima/<slug>/, i branch delle landing restano separati | APPROVATO (Sara) |
+| 17/12/2026 | Struttura definitiva delle landing = test lavapavimenti-test-noleggio (ordine e toni come predefiniti in tools/build.js) | APPROVATO (Sara) |
+| 17/12/2026 | Grafica Liquid (Riflessi) come raccordo nello sfondo tra le sezioni chiare; posizioni e dimensioni da validare | APPROVATO (Sara) il concetto, posizioni PROPOSTA |

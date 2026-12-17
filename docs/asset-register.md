@@ -106,3 +106,4 @@ Originali: Basecamp › STATICHE › 01 Macchine › Idropulitrici, scaricati in
 | noleggio / usato | Assets/Noleggio/noleggio -1.webp / AF K 200-15/DSCF0043.jpg | Formule | pending |
 
 Per Autolavaggi, Edilizia e Agricoltura non ci sono foto ambientate di settore: card rosse e glass senza foto, nessuna immagine generata.
+| shared/assets/img/liquid/riflessi-01, -03, -04.webp | Grafica Liquid, raccordo tra sezioni chiare (tutte le landing) | 1000×1003, 900×1108, 900×1125 (ridotti e ritagliati dai trasparenti 1254–1724 px, WebP q74, 110–222 KB) | fornita da Sara il 17/12/2026 (Trasparenti.zip); originali in Originali/ e Trasparenti/, fuori da Git; Riflessi 02 non usato |
