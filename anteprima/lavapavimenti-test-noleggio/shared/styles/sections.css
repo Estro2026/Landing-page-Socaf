@@ -368,3 +368,15 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
 @media (max-width:1180px){.hdr-phone .lbl{display:none}}
 @media (max-width:420px){.hdr-phone{width:44px;padding:0;justify-content:center}.hdr-phone .num{display:none}.hdr-phone svg{display:block}}
 @media (max-width:560px){.rental .plans{grid-template-columns:1fr}.proofs li{min-height:104px}}
+
+/* Fondi pieni sotto la grafica Liquid (vedi base.css): stesso aspetto di prima, dipinti su ::before */
+main>section.on-red.trust,main>section.on-red.final,main .assist{background:transparent}
+.trust,.final{overflow-x:clip;overflow-y:visible;isolation:auto}
+.assist{position:relative}
+.trust::before,.final::before,.assist::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none}
+.trust::before,.final::before{background:radial-gradient(120% 140% at 0% 0%,var(--red) 50%,var(--deep-red) 135%)}
+[data-tone-trust="dark"] .trust::before{background:radial-gradient(70% 120% at 100% 0%,rgba(0,133,207,.42) 0%,rgba(2,85,179,.16) 45%,rgba(0,30,42,0) 75%),var(--jet)}
+.assist::before{background:var(--jet)}
+.trust::after,.final::after{z-index:-2}
+/* Le card del trust restano leggibili quando l'onda passa dietro: fondo scuro velato sotto il vetro */
+.trust .proofs li{background-color:rgba(0,30,42,.42)}

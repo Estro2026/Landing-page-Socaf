@@ -55,3 +55,4 @@
 | 17/12/2026 | G4 | La struttura del test lavapavimenti-test-noleggio è definitiva: aggiornare idropulitrici, spazzatrici e lavapavimenti | APPROVATO (Sara) | ux-architect, ui-art-direction, responsive-device |
 | 17/12/2026 | G4 | Grafica Liquid (Originali.zip, Trasparenti.zip: Riflessi 01–04) come elemento sinuoso di raccordo tra le sezioni a sfondo chiaro, nello sfondo | APPROVATO (Sara) il concetto; posizioni PROPOSTA | ui-art-direction, image-curator, responsive-device |
 | 17/12/2026 | G4 | Controllare su socaf.it modelli e informazioni («mi è stato detto che hai messo modelli e info sbagliate») | APPROVATO (Sara) la verifica; correzioni del copy WAITING_FOR_APPROVAL | content-language |
+| 17/12/2026 | G4 | Liquid glass non va bene: deve attraversare proprio le sezioni, non devono vedersi tagli o forme incomplete | APPROVATO (Sara) | ui-art-direction, responsive-device |
