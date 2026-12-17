@@ -1,5 +1,5 @@
 {
-  "_nota": "Spazzatrici (Sara, 17/12/2026): tipologie, modelli e settori nel contenitore comune. Scia 1 arco dalla fascia blu al box rosso; scia 2 onda da dietro il box rosso, coda bassa che esce dallo schermo a sinistra; scia a sinistra tra modelli e settori; scia 3 arco dal trust alla CTA finale. Dove l'arco non entra senza ingrandirlo compare l'onda di riserva.",
+  "_nota": "Spazzatrici (Sara, 17/12/2026): tipologie, modelli e settori nel contenitore comune. Scia 1 arco dalla fascia blu al box rosso; scia 2 onda da dietro il box rosso, coda bassa che esce dallo schermo a sinistra; scia a sinistra tra modelli e settori; scia 3 arco dal trust alla CTA finale. Dove l'arco non entra senza ingrandirlo compare l'onda di riserva. Settori (Sara, 17/12/2026): scia alzata, esce dal fondo dell'ultima riga di card modelli e non tocca il testo dei settori.",
   "liquid": {
     "tipologie": [
       {
@@ -38,7 +38,10 @@
       {
         "img": "onda",
         "side": "L",
-        "behind": "#settori .sector.photo,#settori .sector.red"
+        "behind": "#modelli .model",
+        "at": "bottom",
+        "pick": "last",
+        "flip": false
       }
     ]
   }
