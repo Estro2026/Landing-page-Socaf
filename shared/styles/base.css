@@ -49,7 +49,10 @@ section{position:relative;scroll-margin-top:var(--hdr)}
 /* Sezioni chiare trasparenti: la grafica Liquid sta nello sfondo di main, sotto testi, card e foto.
    Le sezioni scure e rosse (hero, fascia assistenza, trust, CTA finale) la coprono: lì nascono e finiscono le forme. */
 main{position:relative;isolation:isolate;background:var(--page)}
-main>section{position:relative;z-index:auto}
+main>section,.sec-group>section{position:relative;z-index:auto}
+/* Sezioni chiare in un solo contenitore: fondo unico (quello della pagina) e un solo spazio tra le due. Niente z-index qui, la grafica Liquid resta sotto. */
+.sec-group{position:relative}
+.sec-group>section+section{padding-top:0}
 main>.hero{z-index:1}
 .light{background:transparent;overflow-x:clip;overflow-y:visible}
 /* Vetro su fondo scuro o rosso: stessa ricetta della capsula dell'header sopra la hero */
@@ -81,7 +84,10 @@ main>.hero{z-index:1}
 .lq-snake[data-side=L]{left:0}
 .lq-snake[data-side=R][data-flip]{transform:scale(-1,-1)}
 .lq-snake[data-side=L][data-flip]{transform:scaleY(-1)}
-.lq-snake.is-placed{visibility:visible}
+.lq-arc{top:0;height:auto;visibility:hidden}
+.lq-arc[data-side=L]{left:0}
+.lq-arc[data-side=R]{right:0;transform:scaleX(-1)}
+.lq-snake.is-placed,.lq-arc.is-placed{visibility:visible}
 /* Testo piccolo protetto quando passa sopra la grafica: alone del colore di pagina, invisibile dove la grafica non c'è. */
 .light .head p{text-shadow:0 0 6px var(--page),0 0 12px var(--page),0 0 2px var(--page)}
 

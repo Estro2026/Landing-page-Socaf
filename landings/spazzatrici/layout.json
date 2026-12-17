@@ -1,0 +1,48 @@
+{
+  "_nota": "Spazzatrici (Sara, 17/12/2026): tipologie e modelli in un solo contenitore; tre scie. Se l'arco non entra tra i due elementi senza essere ingrandito, al suo posto compare l'onda di riserva (fallback).",
+  "groups": [
+    [
+      "types",
+      "models"
+    ]
+  ],
+  "liquid": {
+    "tipologie": [
+      {
+        "img": "arco",
+        "side": "R",
+        "top": "#formule .assist",
+        "bottom": "#tipologie .type-foot",
+        "fallback": {
+          "side": "R",
+          "behind": "#tipologie .type-foot"
+        }
+      }
+    ],
+    "modelli": [
+      {
+        "img": "arco",
+        "side": "L",
+        "top": "#tipologie .type-foot",
+        "bottom": "#modelli .model:has([data-model=electra-2-0]) .media,#modelli .model .media",
+        "fallback": {
+          "side": "L",
+          "behind": "#modelli .model .media"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "img": "arco",
+        "side": "R",
+        "top": "#trust",
+        "bottom": "#cta-finale",
+        "fallback": {
+          "side": "R",
+          "behind": "#cta-finale",
+          "ratio": 0.6
+        }
+      }
+    ]
+  }
+}

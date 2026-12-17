@@ -1,0 +1,32 @@
+{
+  "_nota": "Grafica Liquid predefinita (Sara, 17/12/2026): lati alternati. Chiave = id della sezione che contiene l'immagine. Una landing può sostituirla con landings/<slug>/layout.json → liquid.",
+  "tipologie": [
+    {
+      "img": "onda",
+      "side": "L",
+      "behind": "#tipologie .type-card .media,#tipologie .compare-card .media"
+    }
+  ],
+  "modelli": [
+    {
+      "img": "onda",
+      "side": "R",
+      "behind": "#modelli .model .media"
+    }
+  ],
+  "settori": [
+    {
+      "img": "onda",
+      "side": "L",
+      "behind": "#settori .sector.photo,#settori .sector.red"
+    }
+  ],
+  "faq": [
+    {
+      "img": "onda",
+      "side": "R",
+      "behind": "#cta-finale",
+      "ratio": 0.6
+    }
+  ]
+}

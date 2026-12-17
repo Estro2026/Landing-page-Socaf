@@ -130,6 +130,36 @@ const place = img => {
   const { h, band } = dims(w), yc = bottom ? hit.b - band - M : hit.t + band + M;
   img.style.width = w + 'px'; img.style.top = (yc - cy * h) + 'px'; img.classList.add('is-placed');
 };
-const all = () => document.querySelectorAll('.lq-snake').forEach(place);
+// Arco (Riflessi 01, 736×1254): il lato sinistro del file esce dalla pagina (data-side L, o R specchiato); i fili tagliati
+// del bordo alto (x 290–712) vanno dietro un elemento di data-top, quelli del bordo basso (x 120–230) dietro uno di
+// data-bottom (in ordine di preferenza). Si usa la scala più piccola che entra, mai oltre 1. Se non entra, compare
+// l'onda di riserva che segue (.lq-fallback).
+const AW = 736, AH = 1254, TOPX = [290, 712], BOTX = [120, 230], E = 8;
+const rectsOf = (sel, st) => [...new Set(sel.split(/,(?![^(]*\))/).flatMap(q => [...document.querySelectorAll(q)]))]
+  .map(e => e.getBoundingClientRect()).filter(r => r.width && r.height)
+  .map(r => ({ l: r.left, r: r.right, t: r.top - st, b: r.bottom - st }));
+const arc = img => {
+  const d = img.dataset, vw = document.documentElement.clientWidth, st = img.parentElement.getBoundingClientRect().top;
+  const xs = ([a, b], s) => d.side === 'R' ? [vw - b * s, vw - a * s] : [a * s, b * s];
+  const inX = (r, [a, b]) => a >= r.l + E && b <= r.r - E;
+  const tops = rectsOf(d.top, st), bots = rectsOf(d.bottom, st);
+  img.classList.remove('is-placed');
+  for (const b of bots) for (let s = .4; s <= 1.0001; s += .01) {
+    const h = AH * s;
+    if (!inX(b, xs(BOTX, s))) continue;
+    for (const t of tops) {
+      if (!inX(t, xs(TOPX, s))) continue;
+      const lo = Math.max(t.t + M, b.t + M - h), hi = Math.min(t.b - M, b.b - M - h);
+      if (lo <= hi) { img.style.width = Math.round(AW * s) + 'px'; img.style.top = lo + 'px'; img.classList.add('is-placed'); return; }
+    }
+  }
+};
+const all = () => {
+  document.querySelectorAll('.lq-arc').forEach(arc);
+  document.querySelectorAll('.lq-snake').forEach(i => {
+    const p = i.previousElementSibling;
+    if (i.classList.contains('lq-fallback') && p && p.classList.contains('is-placed')) i.classList.remove('is-placed'); else place(i);
+  });
+};
 addEventListener('resize', all); addEventListener('load', all); document.fonts && document.fonts.ready.then(all); all();
 })();
