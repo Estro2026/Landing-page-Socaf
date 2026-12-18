@@ -82,7 +82,7 @@ return `<section id="modelli" class="models light"><div class="wrap">
 <ul class="model-grid n${m.items.length}">${m.items.map(x=>`<li class="model glass-visual reveal">
 <div class="media${x.cut?' cut':''}">${x.img?img(x.img,x.name):missing(x.name)}</div>
 <div class="model-body"><p class="kind">${e(x.kind||typeName(x.type))}</p><h3>${e(x.name)}</h3>
-<dl>${x.specs.map((v,i)=>`<div><dt>${e(m.labels[i])}</dt><dd>${e(v)}</dd></div>`).join('')}</dl>
+<dl>${x.specs.map((v,i)=>`<div><dt>${e(m.labels[i])}</dt><dd>${rich(v)}</dd></div>`).join('')}</dl>
 ${cta(m.cta,{source:'modello',model:x.id,type:x.type},'btn')}</div></li>`).join('')}</ul></div></section>`; };
 
 exports.sectors = (c,g) => `<section id="settori" class="sectors light"><div class="wrap">

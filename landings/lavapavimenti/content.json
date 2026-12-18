@@ -19,7 +19,7 @@
    {"id":"la-511-40","name":"LA 511-40","type":"uomo-a-terra","specs":["51 cm","2.040 m²/h","Batteria 24 V, fino a 2 h","40 l / 40 l"],"img":"modello-la511-40-bt"},
    {"id":"la-560-67-b","name":"LA 560-67 B","type":"uomo-a-bordo","specs":["56 cm","3.000 m²/h","24 V","67 l / 66 l"],"img":"modello-la560-67-b"},
    {"id":"la-851-110-b","name":"LA 851-110 B","type":"uomo-a-bordo","specs":["86 cm","5.100 m²/h","Batteria 24 V, fino a 4 h","105 l / 110 l"],"img":null},
-   {"id":"gmg-combinata","name":"GMG COMBINATA","type":"uomo-a-bordo","specs":["100 cm a disco / 85 cm cilindriche","17.000 m²/h","Batteria 36 V, fino a 7 h","300 l / 350 l"],"img":"tipologia-combinate"}
+   {"id":"gmg-combinata","name":"GMG COMBINATA","type":"uomo-a-bordo","specs":["100 cm a disco / 85 cm cilindriche","17.000 m²/h","Batteria 36 V, fino a {{6 h (WET)}} / {{7 h (Li-ion)}}","300 l / 350 l"],"img":"tipologia-combinate"}
   ]},
  "sectors":{"title":"Una lavapavimenti per ogni modo di lavorare","intro":"Ogni settore ha i suoi tempi e i suoi spazi. Ecco come ti aiutiamo nel tuo.",
   "items":[
