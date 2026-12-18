@@ -135,9 +135,9 @@
     "text": "Corsie e baie di carico pulite senza rallentare i carrelli, con macchine uomo a bordo per grandi superfici.",
     "cta": "Richiedi una demo",
     "request": "demo",
-    "img": "settore-logistica",
-    "text_pos": "left",
-    "pos": "100% 60%"
+    "img": "settore-industria",
+    "text_pos": "right",
+    "pos": "0 55%"
    },
    {
     "id": "industria",
@@ -145,9 +145,9 @@
     "text": "Polvere e detriti via da reparti e piazzali, con manutenzione programmata per non fermare la produzione.",
     "cta": "Richiedi un sopralluogo",
     "request": "site_visit",
-    "img": "settore-industria",
-    "text_pos": "right",
-    "pos": "0 55%"
+    "img": "settore-logistica",
+    "text_pos": "left",
+    "pos": "100% 60%"
    },
    {
     "id": "piazzali-parcheggi",
