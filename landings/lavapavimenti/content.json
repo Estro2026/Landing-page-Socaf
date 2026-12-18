@@ -19,7 +19,7 @@
    {"id":"la-511-40","name":"LA 511-40","type":"uomo-a-terra","specs":["51 cm","2.040 m²/h","Batteria 24 V, fino a 2 h","40 l / 40 l"],"img":"modello-la511-40-bt"},
    {"id":"la-560-67-b","name":"LA 560-67 B","type":"uomo-a-bordo","specs":["56 cm","3.000 m²/h","24 V","67 l / 66 l"],"img":"modello-la560-67-b"},
    {"id":"la-851-110-b","name":"LA 851-110 B","type":"uomo-a-bordo","specs":["86 cm","5.100 m²/h","Batteria 24 V, fino a 4 h","105 l / 110 l"],"img":null},
-   {"id":"gmg-combinata","name":"GMG COMBINATA","type":"uomo-a-bordo","specs":["100 cm a disco / 85 cm cilindriche","17.000 m²/h","Batteria 36 V, fino a 7 h","300 l / 350 l"],"img":null}
+   {"id":"gmg-combinata","name":"GMG COMBINATA","type":"uomo-a-bordo","specs":["100 cm a disco / 85 cm cilindriche","17.000 m²/h","Batteria 36 V, fino a 7 h","300 l / 350 l"],"img":"tipologia-combinate"}
   ]},
  "sectors":{"title":"Una lavapavimenti per ogni modo di lavorare","intro":"Ogni settore ha i suoi tempi e i suoi spazi. Ecco come ti aiutiamo nel tuo.",
   "items":[
@@ -33,7 +33,7 @@
   "rental":{"title":"Noleggio","lead":"Noleggi tutte le macchine del catalogo, senza immobilizzare capitale.","plans":[["Breve termine, da 1 giorno a 6 mesi","formazione all'uso e assistenza con materiali di consumo incluse."],["Full Rent, da 24 a 60 mesi","in più consegna e manutenzione, in un unico canone."]],"cta":"Richiedi preventivo"},
   "used":{"title":"Usato garantito","lead":"Risparmi senza rischi: le macchine usate sono revisionate nelle nostre officine, con garanzia da 3 a 12 mesi. Valutiamo anche la tua macchina vecchia.","cta":"Richiedi disponibilità"}},
  "faq":{"title":"Domande frequenti","items":[
-  ["Come scelgo la lavapavimenti giusta per la mia superficie?","Conta prima di tutto il tipo di sporco, quanti metri quadrati devi pulire e quanti ostacoli ci sono. Per spazi piccoli e pieni di arredi vanno bene le piccole o l'i-mop. Per superfici medie conviene la uomo a terra, per magazzini e capannoni la uomo a bordo. Se non sei sicuro, un nostro consulente valuta con te gli spazi e il tipo di pavimento."],
+  ["Come scelgo la lavapavimenti giusta per la mia superficie?","Conta prima di tutto **il tipo di sporco**, quanti metri quadrati devi pulire e quanti ostacoli ci sono. Per spazi piccoli e pieni di arredi vanno bene le piccole {{o l'i-mop}}. Per superfici medie conviene la uomo a terra, per magazzini e capannoni la uomo a bordo. Se non sei sicuro, un nostro consulente valuta con te gli spazi e il tipo di pavimento."],
   ["Quanta superficie pulisce in un'ora?","Dipende dal modello: la resa oraria cresce con la larghezza di lavoro e con la velocità. Trovi il dato in m²/h su ogni scheda macchina, oppure chiedilo al consulente."],
   ["Quanto dura la batteria?","Dipende dal modello e dal tipo di batteria: si va da circa un'ora delle lavapavimenti compatte fino a 7 ore delle uomo a bordo più grandi con batteria al litio. Trovi il dato su ogni scheda e ti aiutiamo a scegliere quella giusta per i tuoi turni."],
   ["Che detergenti devo usare?","Servono detergenti professionali adatti al tipo di sporco: alcalini, acidi, sgrassanti o disinfettanti. Vanno sempre usati secondo le istruzioni del produttore. Ti consigliamo noi quelli giusti per la tua macchina."],

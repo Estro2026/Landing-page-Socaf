@@ -1,6 +1,8 @@
 // Componenti condivisi: ricevono i contenuti e restituiscono HTML. Nessun testo di landing qui.
 const e = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
 const img = (name, alt, cls='', eager=false) => `<img class="${cls}" src="assets/${name}.webp" alt="${e(alt)}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async">`;
+// testo con **grassetto** e {{parole sulla stessa riga}}
+const rich = s => e(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\{\{(.+?)\}\}/g,'<span class="nowrap">$1</span>');
 const missing = label => `<div class="ph" role="img" aria-label="Foto ${e(label)} non disponibile">Foto ${e(label)} da fornire</div>`;
 const cta = (label, ctx, cls='btn') => `<a class="${cls}" href="#contatti" ${Object.entries(ctx).map(([k,v])=>`data-${k}="${e(v)}"`).join(' ')}>${e(label)}</a>`;
 // Vetro liquido: forma estratta dalla brochure V2, solo decorativa.
@@ -100,7 +102,7 @@ ${cta(u.cta,{source:'usato',offer:'used',request:'availability'},'btn')}</div></
 
 exports.faq = (c,g) => `<section id="faq" class="faq light"><div class="wrap faq-grid">
 <header class="head reveal">${eyebrow(g,'faq')}<h2>${e(c.faq.title)}</h2></header>
-<div class="faq-list glass-visual reveal">${c.faq.items.map(([q,a],i)=>`<div class="qa"><h3><button type="button" aria-expanded="true" aria-controls="a${i}">${e(q)}</button></h3><div class="answer" id="a${i}"><p>${e(a)}</p></div></div>`).join('')}</div></div></section>`;
+<div class="faq-list glass-visual reveal">${c.faq.items.map(([q,a],i)=>`<div class="qa"><h3><button type="button" aria-expanded="true" aria-controls="a${i}">${e(q)}</button></h3><div class="answer" id="a${i}"><p>${rich(a)}</p></div></div>`).join('')}</div></div></section>`;
 
 exports.finalCta = c => `<section id="cta-finale" class="final on-red${c.finalCta.photo?' is-photo':''}"><div class="wrap">
 <div class="final-copy reveal"><h2>${e(c.finalCta.title)}</h2><p>${e(c.finalCta.text)}</p>${cta(c.finalCta.cta,{source:'cta-finale'},'btn btn-white')}</div>
