@@ -174,8 +174,9 @@
     "text": "Spazzatrici stradali per strade e marciapiedi, anche elettriche, con assistenza in tutto il Nord Italia.",
     "cta": "Richiedi una soluzione",
     "request": "solution",
-    "img": null,
-    "style": "red"
+    "img": "settore-comuni-electra",
+    "text_pos": "left",
+    "pos": "50% 50%"
    }
   ]
  },

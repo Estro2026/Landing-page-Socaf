@@ -98,3 +98,7 @@ Aggiornamento: la hero usa `la511-hero.webp` (939×895), copia di `la511-chiusur
 ### Foto ambientate nelle card modelli e nuovi settori (21/12)
 
 Scaricate da Drive le 17 foto indicate da Sara (12 modelli, 5 settori), controllate una per una: ogni foto mostra il modello o l'ambiente indicato (PSL 200 con targhetta leggibile). PB 115 e PB 200 riportano l'etichetta «KÄRCHER Professional» accanto al logo Socaf, come gli scontornati precedenti. Tagli ricostruiti alle misure reali delle card (245×280, 348×280, 426×280): macchine sempre intere. Settori verificati a 1440: il testo resta su parete, scaffali o sfumatura, nessun soggetto coperto. 24 controlli (4 pagine × 6 larghezze) senza immagini rotte né overflow.
+
+### Comuni e multiservizi, foto Electra (21/12)
+
+Foto scaricata da Drive (1403×1121). Mostra una Electra 2.0 evos+ con marchio TENAX International e indirizzo tenaxinternational.com; il logo Socaf non c'è. Testo a sinistra con inquadratura 50% 50%: la macchina è intera a tutte le larghezze (a 1920 resta visibile la fascia 24–76% dell'altezza, che contiene antenna, spazzola e ruote). Su desktop il testo copre il frontale della cabina e la spazzola; su tablet e mobile la foto è sopra il testo. 24 controlli senza immagini rotte né overflow.
