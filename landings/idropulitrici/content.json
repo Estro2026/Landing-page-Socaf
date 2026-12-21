@@ -26,7 +26,8 @@
     "name": "Acqua fredda",
     "points": ["Per fango, terra, polvere e sporco non grasso", "Più semplici e leggere da gestire"],
     "tags": "Edilizia, agricoltura, piazzali",
-    "img": "tipologia-acqua-fredda"
+    "img": "tipologia-acqua-fredda",
+    "pos": "70% 50%"
    },
    {
     "id": "acqua-calda",
@@ -93,8 +94,9 @@
  },
  "offers": {
   "title": "Oltre all'acquisto, altre soluzioni per le tue esigenze",
-  "img": {"rental": "noleggio-srl-super-200"},
-  "pos": {"rental": "50% 42%"},
+  "img": {"rental": "noleggio-srl-super-200", "used": "usato-centrata"},
+  "pos": {"rental": "50% 42%", "used": "50% 32%"},
+  "minRatio": 1.9,
   "rental": {
    "title": "Noleggio",
    "lead": "Noleggi tutte le idropulitrici del catalogo, impianti fissi compresi, senza immobilizzare capitale.",

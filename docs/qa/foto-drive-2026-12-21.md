@@ -47,3 +47,12 @@ Regola di Sara (21/12/2026): il prodotto resta **scontornato**. Quindi dalle map
 ## Da confermare (Q39)
 
 Molti file hanno nel nome «DA APPROVARE»: le mappe dicono che le foto sono approvate da Gae, ma la conferma Marvel non è registrata. La LA 851-110 B è una foto armonizzata (Q36).
+
+## Correzioni del 21/12 (seconda revisione di Sara)
+
+| Landing | Sezione | Modifica |
+|---|---|---|
+| Idropulitrici | Usato garantito | usato-centrata.webp: dall'originale DSCF0043.jpg, tolta una striscia a sinistra perché la macchina sia al centro; macchina intera a tutte le larghezze (320–1920 px) |
+| Spazzatrici | Usato garantito | usato-centrata.webp: dall'originale DSC_0264.JPG, stesso criterio; macchina intera a tutte le larghezze |
+| Spazzatrici, idropulitrici | Noleggio e usato (desktop) | riquadri foto mai sotto 1,9:1 (`offers.minRatio`): sui portatili bassi la sezione è più alta dello schermo di circa 130 px |
+| Idropulitrici | Acqua fredda | inquadratura spostata: si vedono viso, mani, lancia e ugello |

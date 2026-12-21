@@ -185,11 +185,14 @@
  "offers": {
   "title": "Oltre all'acquisto, altre soluzioni per le tue esigenze",
   "img": {
-   "rental": "noleggio-sp1300"
+   "rental": "noleggio-sp1300",
+   "used": "usato-centrata"
   },
   "pos": {
-   "rental": "50% 48%"
+   "rental": "50% 48%",
+   "used": "50% 47%"
   },
+  "minRatio": 1.9,
   "rental": {
    "title": "Noleggio",
    "lead": "Noleggi tutte le spazzatrici del catalogo, stradali comprese, senza immobilizzare capitale.",

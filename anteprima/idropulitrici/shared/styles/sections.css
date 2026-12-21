@@ -89,6 +89,9 @@ textarea{resize:vertical}
  [data-tone-offers="fit"] .offer-media img{position:absolute;inset:0}
  [data-tone-offers="fit"] .rental .offer-media img{object-position:50% 58%}
  [data-tone-offers="fit"] .used .offer-media img{object-position:50% 66%}
+ /* Foto mai più basse del rapporto indicato (offers.minRatio): il soggetto resta intero; la sezione può superare lo schermo sui portatili bassi. */
+ [data-tone-offers="fit"] .offer-grid[style*="--media-min"]{container-type:inline-size}
+ [data-tone-offers="fit"] .offer-grid[style*="--media-min"] .offer-media{min-height:calc((50cqi - var(--gap) / 2 - 24px) / var(--media-min))}
  [data-tone-offers="fit"] .offer-body{padding:clamp(12px,2.2vh,30px) clamp(14px,2vw,28px) clamp(6px,1vh,16px)}
  [data-tone-offers="fit"] .offer h3{font-size:min(clamp(1.9rem,2.8vw,2.6rem),4.2vh);margin-bottom:.25em}
  [data-tone-offers="fit"] .rental .plans{margin:clamp(10px,1.8vh,24px) 0 clamp(12px,2.2vh,28px)}
