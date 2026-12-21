@@ -12,7 +12,7 @@ Nome sulla scheda: «SOCAF I-MOP» · Nome nella card: «SOCAF I-MOP» · Tipolo
 |---|---|---|
 | Larghezza di lavoro | «46 cm» | «Pista di lavaggio» → «460 mm» |
 | Resa oraria (fino a) | «1.800 m²/h» | «Prestazioni teoriche» → «fino a 1.800 m²/h»<br>«Prestazioni pratiche» → «1.000 - 1.300 m²/h» |
-| Alimentazione | «non indicata» | — nessuna riga sulla scheda |
+| Alimentazione | «1 batteria i-power 20, autonomia 90 min» | nessuna riga sulla scheda socaf.it; dato fornito da Sara il 21/12/2026: «Alimentazione: 1 batteria i-power 20; Autonomia 90 min» |
 | Serbatoi soluzione / recupero | «4 l / 8 l» | «Contenitore d'acqua pulita» → «4 L»<br>«Serbatoio di recupero acqua sporca» → «8 L» |
 
 ## VIVA

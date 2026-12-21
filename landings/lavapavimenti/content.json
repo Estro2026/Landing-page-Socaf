@@ -14,7 +14,7 @@
  "models":{"title":"Le lavapavimenti più richieste dai nostri clienti","intro":"Scopri i modelli più scelti dalle aziende come la tua.","cta":"Richiedi informazioni",
   "labels":["Larghezza di lavoro","Resa oraria (fino a)","Alimentazione","Serbatoi soluzione / recupero"],
   "items":[
-   {"id":"socaf-i-mop","name":"SOCAF I-MOP","type":"i-mop","kind":"Verticali","specs":["46 cm","1.800 m²/h","2 batterie {{i-power 9}}, {{60–70 min}} per batteria","4 l / 8 l"],"img":"tipologia-i-mop"},
+   {"id":"socaf-i-mop","name":"SOCAF I-MOP","type":"i-mop","kind":"Verticali","specs":["46 cm","1.800 m²/h","1 batteria {{i-power 20}}, autonomia {{90 min}}","4 l / 8 l"],"img":"tipologia-i-mop"},
    {"id":"viva","name":"VIVA","type":"piccole","specs":["28 cm","900 m²/h","Batteria al litio 36 V","3 l / 4 l"],"img":"tipologia-piccole"},
    {"id":"la-511-40","name":"LA 511-40","type":"uomo-a-terra","specs":["51 cm","2.040 m²/h","Batteria 24 V, fino a 2 h","40 l / 40 l"],"img":"modello-la511-40-bt"},
    {"id":"la-560-67-b","name":"LA 560-67 B","type":"uomo-a-bordo","specs":["56 cm","3.000 m²/h","24 V","67 l / 66 l"],"img":"modello-la560-67-b"},
