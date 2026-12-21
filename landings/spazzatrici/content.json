@@ -72,18 +72,6 @@
     "cut": true
    },
    {
-    "id": "tk-706",
-    "name": "TK 706",
-    "type": "uomo-a-terra",
-    "specs": [
-     "90 cm",
-     "3.150 m²/h",
-     "65 l",
-     "24 V"
-    ],
-    "img": "tk706"
-   },
-   {
     "id": "sp-1000",
     "name": "SP 1000",
     "type": "uomo-a-bordo",
@@ -110,17 +98,42 @@
     "cut": true
    },
    {
-    "id": "electra-2-0",
-    "name": "Electra 2.0",
-    "type": "stradali",
-    "kind": "Stradale elettrica",
+    "id": "sw-3000",
+    "name": "SW 3000",
+    "type": "uomo-a-bordo",
     "specs": [
-     "fino a 253 cm",
-     "non indicata",
-     "2 m³",
-     "Elettrica, oltre 8 ore di utilizzo"
+     "fino a 135 cm",
+     "8.100 m²/h",
+     "100 l, in due cassetti separati",
+     "Batteria 24 V"
     ],
-    "img": "electra2",
+    "img": "sw3000",
+    "cut": true
+   },
+   {
+    "id": "pb-115",
+    "name": "PB 115",
+    "type": "uomo-a-bordo",
+    "specs": [
+     "fino a 130 cm",
+     "7.800 m²/h",
+     "180 l",
+     "Batteria 36 V"
+    ],
+    "img": "pb115",
+    "cut": true
+   },
+   {
+    "id": "pb-200",
+    "name": "PB 200",
+    "type": "uomo-a-bordo",
+    "specs": [
+     "fino a 200 cm",
+     "28.000 m²/h",
+     "600 l",
+     "Diesel"
+    ],
+    "img": "pb200",
     "cut": true
    }
   ]

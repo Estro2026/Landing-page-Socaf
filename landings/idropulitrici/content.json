@@ -72,11 +72,12 @@
   "cta": "Richiedi informazioni",
   "labels": ["Pressione max", "Portata max", "Alimentazione"],
   "items": [
-   {"id": "af-k-120-11", "name": "AF K 120-11", "type": "acqua-fredda", "kind": "Acqua fredda", "specs": ["120 bar", "660 l/h", "Elettrica 230 V"], "img": "afk-120", "cut": true},
    {"id": "af-inox-200-15", "name": "AF INOX 200-15", "type": "acqua-fredda", "kind": "Acqua fredda", "specs": ["200 bar", "900 l/h", "Elettrica 400 V"], "img": "af-inox-200", "cut": true},
-   {"id": "srl-150-tsi", "name": "SRL 150 TSI", "type": "acqua-calda", "kind": "Acqua calda, fino a 140 °C", "specs": ["150 bar", "600 l/h", "Elettrica 230 V"], "img": "srl150", "cut": true},
-   {"id": "spl-200-tsi", "name": "SPL 200 TSI", "type": "acqua-calda", "kind": "Acqua calda, fino a 140 °C", "specs": ["200 bar", "900 l/h", "Elettrica 400 V"], "img": "spl200", "cut": true},
-   {"id": "hc-pro-10-d", "name": "HC PRO 10 D", "type": "autonome", "kind": "Autonoma", "specs": ["180 bar", "1.020 l/h", "Motore diesel"], "img": "hc-pro-10", "cut": true}
+   {"id": "spl-200-201-tsi", "name": "SPL 200-201 TSI", "type": "acqua-calda", "kind": "Acqua calda", "specs": ["200 bar", "{{900 / 1.260 l/h}}", "Elettrica 400 V"], "img": "spl200", "cut": true},
+   {"id": "srl-super-200", "name": "SRL SUPER 200", "type": "acqua-calda", "kind": "Acqua calda", "specs": ["200 bar", "900 l/h", "Elettrica 400 V"], "img": "srl-super-200", "cut": true},
+   {"id": "hot-modus", "name": "HOT MODUS", "type": "impianti-fissi", "kind": "Impianti fissi", "specs": ["200 bar", "{{900 / 1.260 l/h}}", "Elettrica 400 V"], "img": "hot-modus", "cut": true},
+   {"id": "psl-200-15-200-21", "name": "PSL 200-15 / 200-21", "type": "impianti-fissi", "kind": "Impianti fissi", "specs": ["{{90 / 150 bar}}", "{{480 / 720 l/h}}", "Elettrica monofase"], "img": "psl-200", "cut": true},
+   {"id": "hc-pro-13-l", "name": "HC PRO 13 L", "type": "autonome", "kind": "Autonome", "specs": ["250 bar", "1.080 l/h", "Motore a benzina"], "img": "hc-pro-13", "cut": true}
   ]
  },
  "sectors": {
