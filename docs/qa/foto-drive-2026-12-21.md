@@ -89,3 +89,7 @@ Da segnalare: sulla LA 511 su fondo rosso le etichette riportano il payoff in in
 ### Ripristino degli scontornati (21/12)
 
 Con le foto su fondo rosso la differenza di colore restava visibile, perché il gradiente della sezione cambia colore punto per punto. Su indicazione di Sara sono tornati gli scontornati trasparenti `la511-chiusura.webp` e `sp1500-chiusura.webp`; i file `-rossa` e il campo `finalCta.onRed` sono stati rimossi. Verificato a 1440 px; 24 controlli senza immagini rotte né overflow.
+
+### Hero lavapavimenti (21/12)
+
+Lo scontornato `hero-cut.webp` (LA 700-110R, ricavato in automatico da `SOCAF-27.jpg`) era tagliato in alto e in basso, con residui di sfondo sotto la macchina; l'originale non è più in locale e nella distinta Drive non c'è uno scontornato per la hero. Su indicazione di Sara la hero usa `la511-chiusura.webp`, lo stesso del prefooter. Verificato a 1440 e 390 px; 24 controlli senza immagini rotte né overflow.

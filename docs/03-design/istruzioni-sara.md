@@ -83,3 +83,4 @@
 | 21/12/2026 | G4 | Prefooter lavapavimenti e spazzatrici: «queste sono le due foto giuste» (scontornati LA 511 e SP 1500 inviati in chat), in WebP e nel percorso giusto | APPROVATO (Sara) | image-curator |
 | 21/12/2026 | G4 | Prefooter lavapavimenti e spazzatrici: «sostituiscile con queste» (LA 511 e SP 1500 su fondo rosso, inviate in chat) e «l'immagine deve confondersi con lo sfondo, non si deve vedere la differenza di colore» | APPROVATO (Sara) | image-curator, ui-art-direction |
 | 21/12/2026 | G4 | «Si vede ancora la differenza di sfondo. Se non riesci ripristina quelle che ti ho mandato poco fa senza sfondo e sistema i percorsi» | APPROVATO (Sara) | image-curator |
+| 21/12/2026 | G4 | «Attenzione all'immagine nella hero che è scontornata malissimo nella pagina lavapavimenti» → «prendi quella nel pre footer di lavapavimenti» | APPROVATO (Sara) | image-curator |
