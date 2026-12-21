@@ -85,3 +85,4 @@
 | 21/12/2026 | G4 | «Si vede ancora la differenza di sfondo. Se non riesci ripristina quelle che ti ho mandato poco fa senza sfondo e sistema i percorsi» | APPROVATO (Sara) | image-curator |
 | 21/12/2026 | G4 | «Attenzione all'immagine nella hero che è scontornata malissimo nella pagina lavapavimenti» → «prendi quella nel pre footer di lavapavimenti» | APPROVATO (Sara) | image-curator |
 | 21/12/2026 | G4 | Hero lavapavimenti: «troppo piccola, deve apparire visivamente della stessa grandezza dell'immagine che c'era prima» | APPROVATO (Sara) | image-curator |
+| 21/12/2026 | G4 | Idropulitrici e spazzatrici: nelle card «più richieste» sostituire gli scontornati con le foto ambientate (link Drive per i 6+6 modelli); sostituire le foto dei settori Officine e autofficine, Industria e alimentare (idropulitrici) e Logistica e magazzini, Industria, Piazzali e parcheggi (spazzatrici) | APPROVATO (Sara) | image-curator, frontend |

@@ -133,3 +133,10 @@ Scaricate da Drive (cartelle della «Distinta operativa per Sara») e convertite
 Non più usati in pagina (file lasciati in cartella): spazzatrici tipo-terra, tipo-bordo, tipo-stradali, noleggio; idropulitrici tipo-fredda, tipo-calda, tipo-alte, tipo-autonome, tipo-fissi, noleggio; lavapavimenti offerta-usato, hero-foto, chiusura-la511.
 | lavapavimenti/assets/la511-chiusura (968×1000, RGBA) | scontornato LA 511-40 BT fornito da Sara in chat il 21/12/2026 (originale 1936×2000) | CTA finale | approved (Sara) |
 | spazzatrici/assets/sp1500-chiusura (1310×1106, RGBA) | scontornato SP 1500 fornito da Sara in chat il 21/12/2026 | CTA finale | approved (Sara) |
+| lavapavimenti/assets/la511-hero (939×895, RGBA) | la511-chiusura senza margine trasparente | Hero | approved (Sara) |
+| idropulitrici/assets/{af-inox-200,spl200,srl-super-200,hot-modus,psl-200,hc-pro-13}-amb (1000×800) | foto ambientate da Drive (link di Sara del 21/12/2026), originali 2000×1600 | Card modelli | approved (Sara) |
+| idropulitrici/assets/settore-{officine,industria}-amb (1500×1000) | foto da Drive (link di Sara del 21/12/2026), originali 1536×1024 | Settori | approved (Sara) |
+| spazzatrici/assets/{tk506,sp1000,sw3000,pb115,pb200}-amb (1000×800) e sp1500-amb (1000×800, originale 1402×1122) | foto ambientate da Drive (link di Sara del 21/12/2026) | Card modelli | approved (Sara) |
+| spazzatrici/assets/settore-{logistica,industria,piazzali}-amb (1500×1000) | foto da Drive (link di Sara del 21/12/2026), originali 1536×1024 | Settori | approved (Sara) |
+
+Non più usati in pagina dopo il 21/12 (file lasciati in cartella): hero-cut (lavapavimenti); scontornati dei modelli idropulitrici (spl200, srl-super-200, hot-modus, psl-200, hc-pro-13; af-inox-200 resta nella CTA finale) e spazzatrici (tk506, sp1000, sp1500, sw3000, pb115, pb200); settore-officine, settore-industria (idropulitrici); settore-industria, settore-logistica, settore-piazzali (spazzatrici).

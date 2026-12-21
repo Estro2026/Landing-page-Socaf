@@ -94,3 +94,7 @@ Con le foto su fondo rosso la differenza di colore restava visibile, perché il 
 
 Lo scontornato `hero-cut.webp` (LA 700-110R, ricavato in automatico da `SOCAF-27.jpg`) era tagliato in alto e in basso, con residui di sfondo sotto la macchina; l'originale non è più in locale e nella distinta Drive non c'è uno scontornato per la hero. Su indicazione di Sara la hero usa `la511-chiusura.webp`, lo stesso del prefooter. Verificato a 1440 e 390 px; 24 controlli senza immagini rotte né overflow.
 Aggiornamento: la hero usa `la511-hero.webp` (939×895), copia di `la511-chiusura.webp` senza margine trasparente, così la macchina ha la stessa altezza di quella di prima (1440×900: 389 px; 390×844: 202 px).
+
+### Foto ambientate nelle card modelli e nuovi settori (21/12)
+
+Scaricate da Drive le 17 foto indicate da Sara (12 modelli, 5 settori), controllate una per una: ogni foto mostra il modello o l'ambiente indicato (PSL 200 con targhetta leggibile). PB 115 e PB 200 riportano l'etichetta «KÄRCHER Professional» accanto al logo Socaf, come gli scontornati precedenti. Tagli ricostruiti alle misure reali delle card (245×280, 348×280, 426×280): macchine sempre intere. Settori verificati a 1440: il testo resta su parete, scaffali o sfumatura, nessun soggetto coperto. 24 controlli (4 pagine × 6 larghezze) senza immagini rotte né overflow.

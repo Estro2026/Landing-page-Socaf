@@ -67,8 +67,8 @@
      "50 l",
      "12 V"
     ],
-    "img": "tk506",
-    "cut": true
+    "img": "tk506-amb",
+    "photo": true
    },
    {
     "id": "sp-1000",
@@ -80,8 +80,8 @@
      "65 l",
      "24 V"
     ],
-    "img": "sp1000",
-    "cut": true
+    "img": "sp1000-amb",
+    "photo": true
    },
    {
     "id": "sp-1500",
@@ -93,8 +93,8 @@
      "90 l",
      "36 V"
     ],
-    "img": "sp1500",
-    "cut": true
+    "img": "sp1500-amb",
+    "photo": true
    },
    {
     "id": "sw-3000",
@@ -106,8 +106,8 @@
      "100 l, in due cassetti separati",
      "Batteria 24 V"
     ],
-    "img": "sw3000",
-    "cut": true
+    "img": "sw3000-amb",
+    "photo": true
    },
    {
     "id": "pb-115",
@@ -119,8 +119,8 @@
      "180 l",
      "Batteria 36 V"
     ],
-    "img": "pb115",
-    "cut": true
+    "img": "pb115-amb",
+    "photo": true
    },
    {
     "id": "pb-200",
@@ -132,8 +132,8 @@
      "600 l",
      "Diesel"
     ],
-    "img": "pb200",
-    "cut": true
+    "img": "pb200-amb",
+    "photo": true
    }
   ]
  },
@@ -147,9 +147,8 @@
     "text": "Corsie e baie di carico pulite senza rallentare i carrelli, con macchine uomo a bordo per grandi superfici.",
     "cta": "Richiedi una demo",
     "request": "demo",
-    "img": "settore-industria",
-    "text_pos": "right",
-    "pos": "0 55%"
+    "img": "settore-logistica-amb",
+    "text_pos": "right"
    },
    {
     "id": "industria",
@@ -157,9 +156,8 @@
     "text": "Polvere e detriti via da reparti e piazzali, con manutenzione programmata per non fermare la produzione.",
     "cta": "Richiedi un sopralluogo",
     "request": "site_visit",
-    "img": "settore-logistica",
-    "text_pos": "left",
-    "pos": "100% 60%"
+    "img": "settore-industria-amb",
+    "text_pos": "left"
    },
    {
     "id": "piazzali-parcheggi",
@@ -167,9 +165,8 @@
     "text": "Spazzatrici robuste per l'esterno, che raccolgono foglie, sabbia e rifiuti in un solo passaggio.",
     "cta": "Richiedi informazioni",
     "request": "information",
-    "img": "settore-piazzali",
-    "text_pos": "right",
-    "pos": "0 75%"
+    "img": "settore-piazzali-amb",
+    "text_pos": "right"
    },
    {
     "id": "comuni-multiservizi",
