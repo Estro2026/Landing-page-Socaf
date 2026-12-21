@@ -131,5 +131,5 @@ Scaricate da Drive (cartelle della «Distinta operativa per Sara») e convertite
 | lavapavimenti/assets/modello-la851-110-b (1000×800) | LA851-110-B_LANDING_ARMONIZZATA_v01.webp | Card LA 851-110 B | pending (Q36, Q39) |
 
 Non più usati in pagina (file lasciati in cartella): spazzatrici tipo-terra, tipo-bordo, tipo-stradali, noleggio; idropulitrici tipo-fredda, tipo-calda, tipo-alte, tipo-autonome, tipo-fissi, noleggio; lavapavimenti offerta-usato, hero-foto, chiusura-la511.
-| lavapavimenti/assets/la511-chiusura-rossa (1234×1274, fondo rosso #dc011e) | LA 511 fornita da Sara in chat il 21/12/2026 | CTA finale | approved (Sara) |
-| spazzatrici/assets/sp1500-chiusura-rossa (1366×1152, fondo rosso #de0228) | SP 1500 fornita da Sara in chat il 21/12/2026 | CTA finale | approved (Sara) |
+| lavapavimenti/assets/la511-chiusura (968×1000, RGBA) | scontornato LA 511-40 BT fornito da Sara in chat il 21/12/2026 (originale 1936×2000) | CTA finale | approved (Sara) |
+| spazzatrici/assets/sp1500-chiusura (1310×1106, RGBA) | scontornato SP 1500 fornito da Sara in chat il 21/12/2026 | CTA finale | approved (Sara) |

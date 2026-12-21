@@ -104,9 +104,9 @@ exports.faq = (c,g) => `<section id="faq" class="faq light"><div class="wrap faq
 <header class="head reveal">${eyebrow(g,'faq')}<h2>${e(c.faq.title)}</h2></header>
 <div class="faq-list glass-visual reveal">${c.faq.items.map(([q,a],i)=>`<div class="qa"><h3><button type="button" aria-expanded="true" aria-controls="a${i}">${e(q)}</button></h3><div class="answer" id="a${i}"><p>${rich(a)}</p></div></div>`).join('')}</div></div></section>`;
 
-exports.finalCta = c => `<section id="cta-finale" class="final on-red${c.finalCta.photo?' is-photo':''}${c.finalCta.onRed?' is-onred':''}"><div class="wrap">
+exports.finalCta = c => `<section id="cta-finale" class="final on-red${c.finalCta.photo?' is-photo':''}"><div class="wrap">
 <div class="final-copy reveal"><h2>${e(c.finalCta.title)}</h2><p>${e(c.finalCta.text)}</p>${cta(c.finalCta.cta,{source:'cta-finale'},'btn btn-white')}</div>
-<div class="final-media"><img class="product" src="assets/${c.finalCta.img}.webp"${c.finalCta.onRed?` style="--photo-bg:${e(c.finalCta.onRed)}"`:''} alt="${e(c.finalCta.alt)}" loading="lazy" decoding="async"></div></div></section>`;
+<div class="final-media"><img class="product" src="assets/${c.finalCta.img}.webp" alt="${e(c.finalCta.alt)}" loading="lazy" decoding="async"></div></div></section>`;
 
 exports.footer = g => `<footer class="site-footer"><div class="wrap">
 <div class="ft-cols">
