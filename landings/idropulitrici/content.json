@@ -26,14 +26,14 @@
     "name": "Acqua fredda",
     "points": ["Per fango, terra, polvere e sporco non grasso", "Più semplici e leggere da gestire"],
     "tags": "Edilizia, agricoltura, piazzali",
-    "img": "tipo-fredda"
+    "img": "tipologia-acqua-fredda"
    },
    {
     "id": "acqua-calda",
     "name": "Acqua calda",
     "points": ["Per grasso, olio e incrostazioni, e quando serve igienizzare", "Riscaldano l'acqua e accorciano i tempi di lavaggio"],
     "tags": "Officine, autolavaggi, industria alimentare",
-    "img": "tipo-calda"
+    "img": "tipologia-acqua-calda"
    }
   ],
   "others": "Le altre tipologie",
@@ -45,24 +45,23 @@
     "name": "Alte prestazioni",
     "text": "Pressioni e portate elevate per lo sporco più incrostato e l'uso intensivo.",
     "tags": "Industria, manutenzione impianti",
-    "img": "tipo-alte",
-    "cut": true
+    "img": "tipologia-alte-prestazioni"
    },
    {
     "id": "autonome",
     "name": "Autonome",
     "text": "Con motore a benzina o diesel, lavorano dove non c'è corrente.",
     "tags": "Cantieri, agricoltura, aree esterne",
-    "img": "tipo-autonome",
-    "cut": true
+    "img": "tipologia-autonome",
+    "pos": "78% 50%"
    },
    {
     "id": "impianti-fissi",
     "name": "Impianti fissi",
     "text": "A parete o su cavalletto, anche in un locale separato dal punto di lavaggio. Per l'uso continuo.",
     "tags": "Autolavaggi, reparti produttivi, flotte",
-    "img": "tipo-fissi",
-    "cut": true
+    "img": "tipologia-impianti-fissi",
+    "pos": "32% 50%"
    }
   ]
  },
@@ -94,6 +93,8 @@
  },
  "offers": {
   "title": "Oltre all'acquisto, altre soluzioni per le tue esigenze",
+  "img": {"rental": "noleggio-srl-super-200"},
+  "pos": {"rental": "50% 42%"},
   "rental": {
    "title": "Noleggio",
    "lead": "Noleggi tutte le idropulitrici del catalogo, impianti fissi compresi, senza immobilizzare capitale.",

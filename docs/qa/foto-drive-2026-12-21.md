@@ -1,0 +1,49 @@
+# Foto dalle mappe Drive — 21/12/2026
+
+Fonti: «00_MAPPA_LANDING_SPAZZATRICI.html» e «00_MAPPA_LANDING_IDROPULITRICI.html» (Distinta operativa per Sara, 21/12/2026), più due file singoli per la lavapavimenti.
+
+Regola di Sara (21/12/2026): il prodotto resta **scontornato**. Quindi dalle mappe ho montato solo noleggio e tipologie; per hero, card modelli, usato, settori e CTA finale di spazzatrici e idropulitrici resta tutto com'era.
+
+## Spazzatrici
+
+| Sezione | Prima | Ora |
+|---|---|---|
+| Noleggio | noleggio.webp | noleggio-sp1300.webp (02_NOLEGGIO_SP1300) |
+| Tipologia Uomo a terra | tipo-terra.webp | tipologia-uomo-a-terra-tk506.webp (03 TK506) |
+| Tipologia Uomo a bordo | tipo-bordo.webp | tipologia-uomo-a-bordo-sp1500.webp (04 SP1500) |
+| Tipologia Stradali | tipo-stradali.webp, scontornata | tipologia-stradali-electra.webp (05 Electra), foto piena |
+| Hero, modelli, usato, settori, CTA finale | — | invariati |
+
+## Idropulitrici
+
+| Sezione | Prima | Ora |
+|---|---|---|
+| Noleggio | noleggio.webp | noleggio-srl-super-200.webp (02_NOLEGGIO_SRL_SUPER200) |
+| Acqua fredda / Acqua calda | tipo-fredda / tipo-calda, scontornate | tipologia-acqua-fredda / -acqua-calda (03, 04), foto piene |
+| Alte prestazioni | tipo-alte, scontornata | tipologia-alte-prestazioni (05), foto piena |
+| Autonome | tipo-autonome, scontornata | tipologia-autonome (06), foto piena, inquadratura spostata a destra |
+| Impianti fissi | tipo-fissi, scontornata | tipologia-impianti-fissi (07), foto piena, inquadratura spostata a sinistra per mostrare l'impianto |
+| Hero, modelli, usato, settori, CTA finale | — | invariati |
+
+## Lavapavimenti
+
+| Sezione | Prima | Ora |
+|---|---|---|
+| Hero | hero-foto.webp (foto incorniciata, dal 17/12) | hero.webp + hero-cut.webp (sfondo + prodotto scontornato, come prima del 17/12) |
+| Usato garantito | offerta-usato.webp | offerta-usato-restauro.webp (17_USATO_GARANTITO_RESTAURO_v02) |
+| Card LA 851-110 B | placeholder «Foto da fornire» | modello-la851-110-b.webp (LA851-110-B_LANDING_ARMONIZZATA_v01) |
+| CTA finale | chiusura-la511.webp (foto incorniciata) | la511.webp (scontornata, come prima del 17/12) |
+
+## Codice condiviso
+
+- Card di confronto (acqua fredda / calda): lo scontorno ora dipende da `cut`, come nelle card tipologia (prima era sempre scontornato).
+- Campo facoltativo `pos` per l'inquadratura: card tipologia e confronto (`"pos": "78% 50%"`), noleggio e usato (`"offers.pos": {"rental": "50% 48%"}`).
+
+## Verifiche
+
+- 4 pagine × 6 larghezze (320, 390, 768, 1024, 1280, 1440): nessuna immagine rotta, nessuno scorrimento orizzontale.
+- Controllo a vista a 1440 e 390 px: hero e CTA della lavapavimenti, usato, card LA 851, noleggio e tipologie di spazzatrici e idropulitrici.
+
+## Da confermare (Q39)
+
+Molti file hanno nel nome «DA APPROVARE»: le mappe dicono che le foto sono approvate da Gae, ma la conferma Marvel non è registrata. La LA 851-110 B è una foto armonizzata (Q36).

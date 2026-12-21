@@ -1,7 +1,7 @@
 {
  "slug":"lavapavimenti",
  "title":"Lavapavimenti professionali e industriali | Socaf",
- "hero":{"h1":"Lavapavimenti professionali e industriali","sub":"La lavasciuga giusta per le tue esigenze: nuova, a noleggio o usata garantita. Con l'assistenza pluriennale di Socaf!","img":"hero-foto","alt":"Lavapavimenti Socaf uomo a bordo"},
+ "hero":{"h1":"Lavapavimenti professionali e industriali","sub":"La lavasciuga giusta per le tue esigenze: nuova, a noleggio o usata garantita. Con l'assistenza pluriennale di Socaf!","img":"hero","cut":"hero-cut","alt":"Lavapavimenti Socaf uomo a bordo"},
  "form":{"title":"Richiedi informazioni","text":"Raccontaci cosa devi pulire: un nostro consulente ti ricontatta entro 48 ore.","placeholder":"Es. magazzino di 2.000 m² in cemento, pulizia giornaliera","submit":"Invia richiesta","micro":"Preferisci parlarne? Chiama l'800 480110, anche su WhatsApp."},
  "types":{"title":"Quale lavapavimenti ti serve?","intro":"Dipende dal tipo di sporco, da quanto è grande la superficie, da quanti ostacoli ci sono e da quanto spesso pulisci. Parti dalla tipologia: al modello giusto ci pensiamo insieme.","note":"Alimentazione e autonomia cambiano da modello a modello: le trovi nella sezione 5. Quasi tutti i modelli sono a batteria; tra le piccole c'è anche una versione a cavo.","cta":"Non sai quale scegliere? Parla con un consulente",
   "items":[
@@ -18,7 +18,7 @@
    {"id":"viva","name":"VIVA","type":"piccole","specs":["28 cm","900 m²/h","Batteria al litio 36 V","3 l / 4 l"],"img":"tipologia-piccole"},
    {"id":"la-511-40","name":"LA 511-40","type":"uomo-a-terra","specs":["51 cm","2.040 m²/h","Batteria 24 V, fino a 2 h","40 l / 40 l"],"img":"modello-la511-40-bt"},
    {"id":"la-560-67-b","name":"LA 560-67 B","type":"uomo-a-bordo","specs":["56 cm","3.000 m²/h","24 V","67 l / 66 l"],"img":"modello-la560-67-b"},
-   {"id":"la-851-110-b","name":"LA 851-110 B","type":"uomo-a-bordo","specs":["86 cm","5.100 m²/h","Batteria 24 V, fino a 4 h","105 l / 110 l"],"img":null},
+   {"id":"la-851-110-b","name":"LA 851-110 B","type":"uomo-a-bordo","specs":["86 cm","5.100 m²/h","Batteria 24 V, {{fino a 4 h}}","105 l / 110 l"],"img":"modello-la851-110-b"},
    {"id":"gmg-combinata","name":"GMG COMBINATA","type":"uomo-a-bordo","specs":["100 cm a disco / 85 cm cilindriche","17.000 m²/h","Batteria 36 V, fino a {{6 h (WET)}} / {{7 h (Li-ion)}}","300 l / 350 l"],"img":"tipologia-combinate"}
   ]},
  "sectors":{"title":"Una lavapavimenti per ogni modo di lavorare","intro":"Ogni settore ha i suoi tempi e i suoi spazi. Ecco come ti aiutiamo nel tuo.",
@@ -29,7 +29,7 @@
    {"id":"retail-gdo","name":"Retail e GDO","text":"Pavimenti impeccabili anche in orario di apertura, con noleggio, service e assistenza rapida.","cta":"Richiedi una soluzione","request":"solution","img":null,"style":"glass"},
    {"id":"logistica","name":"Logistica e grandi superfici","text":"Lavapavimenti uomo a bordo per pulire grandi superfici senza rallentare i carrelli.","cta":"Richiedi una demo","request":"demo","img":"settore-logistica-foto","text_pos":"top"}
   ]},
- "offers":{"img":{"rental":"offerta-noleggio","used":"offerta-usato"},"title":"Oltre all'acquisto, altre soluzioni per le tue esigenze",
+ "offers":{"img":{"rental":"offerta-noleggio","used":"offerta-usato-restauro"},"title":"Oltre all'acquisto, altre soluzioni per le tue esigenze",
   "rental":{"title":"Noleggio","lead":"Noleggi tutte le macchine del catalogo, senza immobilizzare capitale.","plans":[["Breve termine, da 1 giorno a 6 mesi","formazione all'uso e assistenza con materiali di consumo incluse."],["Full Rent, da 24 a 60 mesi","in più consegna e manutenzione, in un unico canone."]],"cta":"Richiedi preventivo"},
   "used":{"title":"Usato garantito","lead":"Risparmi senza rischi: le macchine usate sono revisionate nelle nostre officine, con garanzia da 3 a 12 mesi. Valutiamo anche la tua macchina vecchia.","cta":"Richiedi disponibilità"}},
  "faq":{"title":"Domande frequenti","items":[
@@ -40,5 +40,5 @@
   ["Conviene comprarla, noleggiarla o prenderla usata?","Se la userai ogni giorno per anni, l'acquisto è un investimento che resta tuo. Il noleggio a breve termine, da 1 giorno a 6 mesi, copre i picchi di lavoro con formazione e assistenza incluse. Con il Full Rent a lungo termine, da 24 a 60 mesi, hai anche consegna e manutenzione in un unico canone. L'usato garantito ti fa risparmiare, con garanzia da 3 a 12 mesi."],
   ["Che assistenza è compresa?","Ti seguiamo con pronto intervento, ricambi originali e manutenzione programmata, per evitare i fermi macchina. La stessa assistenza vale anche per le macchine usate e a noleggio."]
  ]},
- "finalCta":{"title":"Più superfici pulite, in meno tempo","text":"Dicci quanto è grande la tua superficie e come la pulisci oggi. Ti proponiamo la lavapavimenti giusta, da comprare, noleggiare o prendere usata garantita.","cta":"Richiedi informazioni","img":"chiusura-la511","photo":true,"alt":"Lavapavimenti LA 511-40 BT"}
+ "finalCta":{"title":"Più superfici pulite, in meno tempo","text":"Dicci quanto è grande la tua superficie e come la pulisci oggi. Ti proponiamo la lavapavimenti giusta, da comprare, noleggiare o prendere usata garantita.","cta":"Richiedi informazioni","img":"la511","alt":"Lavapavimenti LA 511-40 BT"}
 }

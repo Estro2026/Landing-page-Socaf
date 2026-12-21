@@ -28,22 +28,21 @@
     "name": "Uomo a terra",
     "text": "Compatte e maneggevoli, per la pulizia di ogni giorno di superfici piccole e medie, dentro e fuori.",
     "tags": "Magazzini, officine, negozi, parcheggi piccoli",
-    "img": "tipo-terra"
+    "img": "tipologia-uomo-a-terra-tk506"
    },
    {
     "id": "uomo-a-bordo",
     "name": "Uomo a bordo",
     "text": "L'operatore guida seduto e copre grandi aree interne ed esterne in meno tempo.",
     "tags": "Logistica, industria, piazzali",
-    "img": "tipo-bordo"
+    "img": "tipologia-uomo-a-bordo-sp1500"
    },
    {
     "id": "stradali",
     "name": "Stradali",
     "text": "Per strade, marciapiedi e grandi spazi pubblici, in ogni stagione.",
     "tags": "Comuni e multiservizi",
-    "img": "tipo-stradali",
-    "cut": true
+    "img": "tipologia-stradali-electra"
    }
   ]
  },
@@ -185,6 +184,12 @@
  },
  "offers": {
   "title": "Oltre all'acquisto, altre soluzioni per le tue esigenze",
+  "img": {
+   "rental": "noleggio-sp1300"
+  },
+  "pos": {
+   "rental": "50% 48%"
+  },
   "rental": {
    "title": "Noleggio",
    "lead": "Noleggi tutte le spazzatrici del catalogo, stradali comprese, senza immobilizzare capitale.",

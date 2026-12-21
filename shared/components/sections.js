@@ -66,12 +66,12 @@ exports.trust = g => `<section id="trust" class="trust on-red"><div class="wrap"
 <ul class="proofs">${g.trust.items.map(t=>`<li class="glass-tint">${e(t)}</li>`).join('')}</ul></div></section>`;
 
 // Confronto tra due tipologie principali: macro-card affiancate con foto, punti e tag.
-const compare = c => `<div class="compare-grid">${c.types.compare.map(t=>`<article class="compare-card glass-visual reveal"><div class="media cut">${img(t.img,(c.alt_noun||'')+' '+t.name)}</div>
+const compare = c => `<div class="compare-grid">${c.types.compare.map(t=>`<article class="compare-card glass-visual reveal"><div class="media${t.cut?' cut':''}"${t.pos?` style="--pos:${e(t.pos)}"`:''}>${img(t.img,(c.alt_noun||'')+' '+t.name)}</div>
 <div class="body"><h3>${e(t.name)}</h3><ul class="points">${t.points.map(p=>`<li>${e(p)}</li>`).join('')}</ul><p class="tags">${e(t.tags)}</p></div></article>`).join('')}</div>
 ${c.types.others?`<h3 class="types-sub reveal">${e(c.types.others)}</h3>`:''}`;
 exports.types = (c,g) => `<section id="tipologie" class="types light"><div class="wrap">
 <header class="head wide reveal">${eyebrow(g,'tipologie')}<h2 class="one-line">${e(c.types.title)}</h2><p>${e(c.types.intro)}</p></header>
-${c.types.compare?compare(c):''}<ul class="type-grid n${c.types.items.length}">${c.types.items.map(t=>`<li class="type-card glass-visual reveal"><div class="media${t.cut?' cut':''}">${t.img?img(t.img,(c.alt_noun||'Lavapavimenti')+' '+t.name):missing(t.name)}</div>
+${c.types.compare?compare(c):''}<ul class="type-grid n${c.types.items.length}">${c.types.items.map(t=>`<li class="type-card glass-visual reveal"><div class="media${t.cut?' cut':''}"${t.pos?` style="--pos:${e(t.pos)}"`:''}>${t.img?img(t.img,(c.alt_noun||'Lavapavimenti')+' '+t.name):missing(t.name)}</div>
 <div class="body"><h3>${e(t.name)}</h3><p>${e(t.text)}</p><p class="tags">${e(t.tags)}</p></div></li>`).join('')}
 <li class="type-foot on-red reveal"><p class="note">${e(c.types.note)}</p>
 ${cta(c.types.cta,{source:'tipologie',request:'consultation'},'btn btn-white')}</li></ul></div></section>`;
@@ -93,10 +93,10 @@ exports.sectors = (c,g) => `<section id="settori" class="sectors light"><div cla
 exports.offers = (c,g) => { const {rental:r,used:u}=c.offers; return `<section id="formule" class="offers light">
 <div class="wrap offers-head">${eyebrow(g,'formule')}<h2 class="reveal">${e(c.offers.title)}</h2></div>
 <div class="wrap offer-grid">
-<article class="offer rental on-red reveal"><div class="offer-media">${img((c.offers.img||{}).rental||'noleggio','')}</div><div class="offer-body"><h3>${e(r.title)}</h3><p class="offer-lead">${e(r.lead)}</p>
+<article class="offer rental on-red reveal"><div class="offer-media"${(c.offers.pos||{}).rental?` style="--pos:${e(c.offers.pos.rental)}"`:''}>${img((c.offers.img||{}).rental||'noleggio','')}</div><div class="offer-body"><h3>${e(r.title)}</h3><p class="offer-lead">${e(r.lead)}</p>
 <dl class="plans">${r.plans.map(([t,d])=>{const i=t.indexOf(', ');return `<div class="glass-tint"><dt>${i>0?`<span class="plan-name">${e(t.slice(0,i))}<span class="sr-only">,</span></span> <span class="plan-time">${e(t.slice(i+2))}</span>`:e(t)}</dt><dd>${e(d)}</dd></div>`}).join('')}</dl>
 ${cta(r.cta,{source:'noleggio',offer:'rental',request:'quote'},'btn btn-white')}</div></article>
-<article class="offer used glass-visual reveal"><div class="offer-media">${img((c.offers.img||{}).used||'usato','')}</div><div class="offer-body"><h3>${e(u.title)}</h3><p class="offer-lead">${e(u.lead)}</p>
+<article class="offer used glass-visual reveal"><div class="offer-media"${(c.offers.pos||{}).used?` style="--pos:${e(c.offers.pos.used)}"`:''}>${img((c.offers.img||{}).used||'usato','')}</div><div class="offer-body"><h3>${e(u.title)}</h3><p class="offer-lead">${e(u.lead)}</p>
 ${cta(u.cta,{source:'usato',offer:'used',request:'availability'},'btn')}</div></article></div>
 <div class="assist"><div class="wrap"><p>${e(g.assistance.text)}</p>${cta(g.assistance.cta,{source:'assistenza',request:'assistance'},'btn btn-line')}</div></div></section>`; };
 

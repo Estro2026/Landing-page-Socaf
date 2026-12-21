@@ -112,3 +112,22 @@ Per Autolavaggi, Edilizia e Agricoltura non ci sono foto ambientate di settore: 
 | shared/assets/img/liquid/onda.webp | Grafica Liquid (tutte le landing) | 1122×890 (Riflessi 03, righe 340–1230 del trasparente, nessun pixel sui bordi alto/basso); WebP q82, 170 KB; mostrata al massimo a 785 px | fornita da Sara il 17/12/2026; arco.webp rimosso |
 | shared/assets/img/liquid/arco.webp | Grafica Liquid, scie tra due elementi (spazzatrici) | 736×1254 (Riflessi 01, ritaglio orizzontale senza bordo destro); WebP q82 | fornita da Sara il 17/12/2026 |
 | landings/lavapavimenti/assets/{hero-foto, tipologia-*, modello-*, settore-*-foto, offerta-noleggio, offerta-usato, chiusura-la511}.webp | Lavapavimenti, tutte le sezioni | WebP q80, max 1000–2000 px; da Lavapavimenti/Assetslavapavimenti (WebP piena risoluzione) | Sara 17/12/2026; mappa: da approvare (Marvel), Q36 |
+
+### Foto dalle mappe Drive del 21/12/2026
+
+Scaricate da Drive (cartelle della «Distinta operativa per Sara») e convertite in WebP q82, senza ingrandimenti. Originali solo su Drive.
+
+| File web | File Drive | Uso | Stato |
+|---|---|---|---|
+| spazzatrici/assets/noleggio-sp1300 (1200×960) | 02_NOLEGGIO_SP1300_DA_APPROVARE.webp | Noleggio | pending (Q39) |
+| spazzatrici/assets/tipologia-uomo-a-terra-tk506 (1000×800) | 03_TIPOLOGIA_E_MODELLO_TK506_OK.webp | Tipologia Uomo a terra | pending (Q39) |
+| spazzatrici/assets/tipologia-uomo-a-bordo-sp1500 (1000×800) | 04_TIPOLOGIA_MODELLO_CHIUSURA_SP1500_OK.webp | Tipologia Uomo a bordo | pending (Q39) |
+| spazzatrici/assets/tipologia-stradali-electra (1000×799) | 05_TIPOLOGIA_STRADALI_ELECTRA_OK.webp | Tipologia Stradali | pending (Q39) |
+| idropulitrici/assets/noleggio-srl-super-200 (1200×960) | 02_NOLEGGIO_SRL_SUPER200_DA_APPROVARE.webp | Noleggio | pending (Q39) |
+| idropulitrici/assets/tipologia-acqua-fredda / -acqua-calda (1400×552) | 03_TIPOLOGIA_ACQUA_FREDDA / 04_TIPOLOGIA_ACQUA_CALDA _DA_APPROVARE.webp | Confronto acqua fredda / calda | pending (Q39) |
+| idropulitrici/assets/tipologia-alte-prestazioni (1000×800) | 05_TIPOLOGIA_ALTE_PRESTAZIONI_DA_APPROVARE.webp | Tipologia Alte prestazioni | pending (Q39) |
+| idropulitrici/assets/tipologia-autonome / -impianti-fissi (1400×552) | 06_TIPOLOGIA_AUTONOME / 07_TIPOLOGIA_IMPIANTI_FISSI _DA_APPROVARE.webp | Tipologie Autonome, Impianti fissi | pending (Q39) |
+| lavapavimenti/assets/offerta-usato-restauro (1600×542) | 17_USATO_GARANTITO_RESTAURO_v02.webp | Usato garantito | pending (Q39) |
+| lavapavimenti/assets/modello-la851-110-b (1000×800) | LA851-110-B_LANDING_ARMONIZZATA_v01.webp | Card LA 851-110 B | pending (Q36, Q39) |
+
+Non più usati in pagina (file lasciati in cartella): spazzatrici tipo-terra, tipo-bordo, tipo-stradali, noleggio; idropulitrici tipo-fredda, tipo-calda, tipo-alte, tipo-autonome, tipo-fissi, noleggio; lavapavimenti offerta-usato, hero-foto, chiusura-la511.
