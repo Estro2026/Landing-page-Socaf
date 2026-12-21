@@ -251,7 +251,8 @@
   "title": "Piazzali e magazzini puliti, senza fatica",
   "text": "Dicci quanto è grande l'area e che sporco devi raccogliere. Ti proponiamo la spazzatrice giusta, da comprare, noleggiare o prendere usata garantita.",
   "cta": "Richiedi informazioni",
-  "img": "sp1500-chiusura",
-  "alt": "Spazzatrice uomo a bordo SP 1500"
+  "img": "sp1500-chiusura-rossa",
+  "alt": "Spazzatrice uomo a bordo SP 1500",
+  "onRed": "#de0228"
  }
 }

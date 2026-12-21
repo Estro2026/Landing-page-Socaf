@@ -79,3 +79,9 @@ Molti file hanno nel nome «DA APPROVARE»: le mappe dicono che le foto sono app
 | Spazzatrici | assets/sp1500-chiusura.webp, 1310×1106, trasparente | scontornato SP 1500 inviato da Sara | dimensione originale; la card modello SP 1500 resta con sp1500.webp |
 
 Verificato a 1440 e 390 px; 24 controlli senza immagini rotte né overflow.
+
+### Aggiornamento: foto su fondo rosso (21/12)
+
+Sara ha sostituito i due scontornati con foto su fondo rosso pieno: `la511-chiusura-rossa.webp` (1234×1274, fondo #dc011e) e `sp1500-chiusura-rossa.webp` (1366×1152, fondo #de0228). Il gradiente della sezione, nella zona della foto, va da #d40420 a #c10914: per non far vedere il riquadro, la foto ha un alone dello stesso rosso del suo fondo che sfuma nel gradiente (`finalCta.onRed`). Verificato a 1440 e 390 px (riquadro non visibile, titolo non coperto); 24 controlli senza immagini rotte né overflow. Gli scontornati trasparenti la511-chiusura / sp1500-chiusura sono stati rimossi.
+
+Da segnalare: sulla LA 511 su fondo rosso le etichette riportano il payoff in inglese («solutions for cleaning»).

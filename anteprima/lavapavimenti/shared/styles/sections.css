@@ -241,6 +241,11 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
 .final-media{position:relative;min-height:460px;display:grid;place-items:center}
 .final-media .product{position:relative;z-index:1;height:min(440px,38vw);width:auto;filter:drop-shadow(0 40px 30px rgba(70,0,10,.5))}
 .final-media::after{content:"";position:absolute;left:20%;right:20%;bottom:5%;height:40px;border-radius:50%;background:radial-gradient(closest-side,rgba(60,0,8,.55),transparent)}
+/* Prodotto fotografato su fondo rosso (finalCta.onRed = colore del fondo foto): niente ombra; alone dello stesso rosso che sfuma nel gradiente della sezione, così il bordo della foto non si vede. */
+.final.is-onred .final-media::after{display:none}
+.final.is-onred .final-copy{position:relative;z-index:2}
+.final.is-onred::after{z-index:2}
+.final.is-onred .final-media .product{filter:none;background:var(--photo-bg);box-shadow:0 0 160px 90px var(--photo-bg)}
 .final::after{content:"";position:absolute;right:0;bottom:-1px;width:min(16vw,200px);aspect-ratio:1/.9;background:var(--jet);clip-path:polygon(100% 0,100% 100%,0 100%)}
 
 /* ---------- Footer, come nel sito ---------- */
