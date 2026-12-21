@@ -70,3 +70,12 @@ Molti file hanno nel nome «DA APPROVARE»: le mappe dicono che le foto sono app
 | Lavapavimenti | Usato garantito | 36% 50% | operatore, macchina e logo sul furgone sempre visibili; su mobile si perde il muso del furgone |
 | Idropulitrici | Noleggio | 50% 48% | macchina intera e al centro |
 | Idropulitrici | Industria e alimentare | 50% 37% | persona, piedi e ruote interi; su mobile leggera sfumatura in basso (stile comune delle foto settore) |
+
+## Prefooter, foto fornite da Sara (21/12)
+
+| Landing | File | Origine | Note |
+|---|---|---|---|
+| Lavapavimenti | assets/la511-chiusura.webp, 968×1000, trasparente | scontornato LA 511 inviato da Sara (1936×2000) | ridotto a metà: nel prefooter è mostrato a 426×440 px |
+| Spazzatrici | assets/sp1500-chiusura.webp, 1310×1106, trasparente | scontornato SP 1500 inviato da Sara | dimensione originale; la card modello SP 1500 resta con sp1500.webp |
+
+Verificato a 1440 e 390 px; 24 controlli senza immagini rotte né overflow.
