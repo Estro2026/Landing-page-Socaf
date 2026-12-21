@@ -29,7 +29,7 @@
    {"id":"retail-gdo","name":"Retail e GDO","text":"Pavimenti impeccabili anche in orario di apertura, con noleggio, service e assistenza rapida.","cta":"Richiedi una soluzione","request":"solution","img":null,"style":"glass"},
    {"id":"logistica","name":"Logistica e grandi superfici","text":"Lavapavimenti uomo a bordo per pulire grandi superfici senza rallentare i carrelli.","cta":"Richiedi una demo","request":"demo","img":"settore-logistica-foto","text_pos":"top"}
   ]},
- "offers":{"img":{"rental":"offerta-noleggio","used":"offerta-usato-restauro"},"title":"Oltre all'acquisto, altre soluzioni per le tue esigenze",
+ "offers":{"img":{"rental":"offerta-noleggio","used":"offerta-usato-restauro"},"pos":{"rental":"50% 50%","used":"36% 50%"},"minRatio":2.6,"title":"Oltre all'acquisto, altre soluzioni per le tue esigenze",
   "rental":{"title":"Noleggio","lead":"Noleggi tutte le macchine del catalogo, senza immobilizzare capitale.","plans":[["Breve termine, da 1 giorno a 6 mesi","formazione all'uso e assistenza con materiali di consumo incluse."],["Full Rent, da 24 a 60 mesi","in più consegna e manutenzione, in un unico canone."]],"cta":"Richiedi preventivo"},
   "used":{"title":"Usato garantito","lead":"Risparmi senza rischi: le macchine usate sono revisionate nelle nostre officine, con garanzia da 3 a 12 mesi. Valutiamo anche la tua macchina vecchia.","cta":"Richiedi disponibilità"}},
  "faq":{"title":"Domande frequenti","items":[

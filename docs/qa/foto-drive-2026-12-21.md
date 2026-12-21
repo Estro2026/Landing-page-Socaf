@@ -56,3 +56,17 @@ Molti file hanno nel nome «DA APPROVARE»: le mappe dicono che le foto sono app
 | Spazzatrici | Usato garantito | usato-centrata.webp: dall'originale DSC_0264.JPG, stesso criterio; macchina intera a tutte le larghezze |
 | Spazzatrici, idropulitrici | Noleggio e usato (desktop) | riquadri foto mai sotto 1,9:1 (`offers.minRatio`): sui portatili bassi la sezione è più alta dello schermo di circa 130 px |
 | Idropulitrici | Acqua fredda | inquadratura spostata: si vedono viso, mani, lancia e ugello |
+
+## Correzioni del 21/12 (terza revisione di Sara)
+
+**Prefooter (CTA finale), scontornati su Drive:**
+- spazzatrici: `15_CHIUSURA_SP1500_SCONTORNATA_ORIGINALE.webp` (900×754) è identico a `sp1500.webp` già in pagina (stessa trasparenza);
+- idropulitrici: `08_MODELLO_E_CHIUSURA_AF_INOX_200_ORIGINALE.webp` (685×869) è identico a `af-inox-200.webp`;
+- lavapavimenti: c'è solo `18_CHIUSURA_CONTATTI_LA511`, foto ambientata (non scontornata); resta lo scontornato LA 511 per la regola di Sara.
+
+| Landing | Sezione | Inquadratura | Verifica (320–1920 px) |
+|---|---|---|---|
+| Lavapavimenti | Noleggio | 50% 50%; riquadri desktop ≥ 2,6:1 (`minRatio`) | macchina intera e al centro |
+| Lavapavimenti | Usato garantito | 36% 50% | operatore, macchina e logo sul furgone sempre visibili; su mobile si perde il muso del furgone |
+| Idropulitrici | Noleggio | 50% 48% | macchina intera e al centro |
+| Idropulitrici | Industria e alimentare | 50% 37% | persona, piedi e ruote interi; su mobile leggera sfumatura in basso (stile comune delle foto settore) |
