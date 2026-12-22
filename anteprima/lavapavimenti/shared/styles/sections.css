@@ -369,6 +369,12 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .text-right{align-items:flex-end;justify-content:flex-start}.text-right .body{max-width:none}
  .text-right::after{background:linear-gradient(0deg,rgba(0,30,42,.92) 0%,rgba(0,30,42,.5) 34%,rgba(0,30,42,0) 58%)}
  .text-right>img{object-position:30% 0}
+ /* Quattro settori (spazzatrici): su mobile testo sopra la foto, come nelle altre landing (annulla l'impilamento del tablet) */
+ .sector-grid.n4 .sector.photo{flex-direction:row;justify-content:flex-start;align-items:flex-end;background:none;min-height:440px}
+ .sector-grid.n4 .sector.photo>img:not(.ribbon){position:absolute;inset:0;z-index:-2;height:100%;aspect-ratio:auto}
+ .sector-grid.n4 .sector.photo::after{display:block}
+ .sector-grid.n4 .text-right::after,.sector-grid.n4 .text-left::after{background:linear-gradient(0deg,rgba(0,30,42,.92) 0%,rgba(0,30,42,.5) 34%,rgba(0,30,42,0) 58%)}
+ .sector-grid.n4 .text-right .body,.sector-grid.n4 .text-left .body{max-width:none}
  .ft-cols{grid-template-columns:1fr}
  .faq-list{padding:4px 20px}
 }
