@@ -89,3 +89,4 @@
 | 21/12/2026 | G4 | Spazzatrici, «Comuni e multiservizi — richiesta Marvel»: nel riquadro oggi testuale montare la foto «Electra stradale — proposta di abbinamento» (Drive) | APPROVATO (Sara, su richiesta Marvel) | image-curator, ui-art-direction |
 | 22/12/2026 | G4 | Commenti al copy per spazzatrici, idropulitrici, lavapavimenti: Noleggio (breve termine, Full Rent), nota Tipologie (rimosso il rimando alla «sezione 5»), CTA Tipologie idropulitrici, FAQ uomo a terra/bordo e durata batteria. Testi applicati come scritti; dettaglio in docs/decisions.md | APPROVATO (Sara) | content-language |
 | 22/12/2026 | G4 | Spazzatrici mobile, «Una spazzatrice per ogni spazio»: «i testi devono essere sopra le immagini come nelle altre landing nella versione mobile» | APPROVATO (Sara) | responsive-device, ui-art-direction |
+| 22/12/2026 | G4 | Settori spazzatrici: testo sopra le foto «anche tablet» | APPROVATO (Sara) | responsive-device |

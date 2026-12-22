@@ -292,9 +292,9 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .compare-card{grid-template-columns:1fr}.compare-card .media{min-height:0;height:260px}
  .sector-grid.n4 .sector:nth-child(1){grid-area:1/1/2/2}.sector-grid.n4 .sector:nth-child(2){grid-area:1/2/2/3}
  .sector-grid.n4 .sector:nth-child(4){grid-area:2/1/3/2}.sector-grid.n4 .sector:nth-child(3){grid-area:2/2/3/3;min-height:0}
- .sector-grid.n4 .sector.photo{flex-direction:column;justify-content:flex-start;align-items:stretch;background:var(--jet);min-height:0}
- .sector-grid.n4 .sector.photo>img:not(.ribbon){position:relative;inset:auto;z-index:0;height:auto;aspect-ratio:3/2;object-position:50% 50%}
- .sector-grid.n4 .sector.photo::after{display:none}
+ /* Quattro settori (spazzatrici), tablet e mobile: testo sopra la foto, in basso sulla sfumatura, come nelle altre landing */
+ .sector-grid.n4 .sector.photo{flex-direction:row;justify-content:flex-start;align-items:flex-end;min-height:440px}
+ .sector-grid.n4 .text-right::after,.sector-grid.n4 .text-left::after{background:linear-gradient(0deg,rgba(0,30,42,.92) 0%,rgba(0,30,42,.5) 34%,rgba(0,30,42,0) 58%)}
  .sector-grid.n4 .sector .body{max-width:none}
  .proofs{grid-template-columns:repeat(3,minmax(0,1fr))}
  .faq-grid{grid-template-columns:1fr;gap:8px}.faq .head{position:static}
@@ -369,12 +369,7 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .text-right{align-items:flex-end;justify-content:flex-start}.text-right .body{max-width:none}
  .text-right::after{background:linear-gradient(0deg,rgba(0,30,42,.92) 0%,rgba(0,30,42,.5) 34%,rgba(0,30,42,0) 58%)}
  .text-right>img{object-position:30% 0}
- /* Quattro settori (spazzatrici): su mobile testo sopra la foto, come nelle altre landing (annulla l'impilamento del tablet) */
- .sector-grid.n4 .sector.photo{flex-direction:row;justify-content:flex-start;align-items:flex-end;background:none;min-height:440px}
- .sector-grid.n4 .sector.photo>img:not(.ribbon){position:absolute;inset:0;z-index:-2;height:100%;aspect-ratio:auto}
- .sector-grid.n4 .sector.photo::after{display:block}
- .sector-grid.n4 .text-right::after,.sector-grid.n4 .text-left::after{background:linear-gradient(0deg,rgba(0,30,42,.92) 0%,rgba(0,30,42,.5) 34%,rgba(0,30,42,0) 58%)}
- .sector-grid.n4 .text-right .body,.sector-grid.n4 .text-left .body{max-width:none}
+ .sector-grid.n4 .sector.photo{min-height:440px}
  .ft-cols{grid-template-columns:1fr}
  .faq-list{padding:4px 20px}
 }
