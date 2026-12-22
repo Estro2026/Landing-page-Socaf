@@ -145,4 +145,8 @@ Non più usati in pagina dopo il 21/12 (file lasciati in cartella): hero-cut (la
 | idropulitrici/assets/settore-{autolavaggi,edilizia,agricoltura}-amb (1500×1000) | foto allegate da Sara in chat il 22/12/2026, originali 1536×1024 | Settori | approved (Sara) |
 | lavapavimenti/assets/settore-{facility,retail}-amb (1500×1000) | foto allegate da Sara in chat il 22/12/2026, originali 1536×1024 | Settori, Imprese di pulizia e facility; Retail e GDO | approved (Sara) |
 
-Non più usato in pagina dopo il 22/12 (file lasciato in cartella): idropulitrici/assets/psl-200-amb.
+| spazzatrici/assets/pb115-amb2, pb200-amb2 (1000×800) | foto allegate da Sara in chat il 22/12/2026, originali 2000×1600, «prospettiva rivista» | Modelli, PB 115 e PB 200 | approved (Sara) |
+| spazzatrici/assets/noleggio-sp1300-officina (1200×960) | foto allegata da Sara in chat il 22/12/2026, originale 2000×1600; scelta tra Officina e Magazzino logistico | Noleggio | approved (Sara) |
+| idropulitrici/assets/tipologia-acqua-fredda2 (1400×552) | foto allegata da Sara in chat il 22/12/2026, originale 1997×787, inclinazione e postura corrette | Confronto acqua fredda / calda | approved (Sara) |
+
+Non più usati in pagina dopo il 22/12 (file lasciati in cartella): idropulitrici/assets/psl-200-amb, tipologia-acqua-fredda; spazzatrici/assets/pb115-amb, pb200-amb, noleggio-sp1300.

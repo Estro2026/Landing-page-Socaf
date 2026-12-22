@@ -26,8 +26,8 @@
     "name": "Acqua fredda",
     "points": ["Per fango, terra, polvere e sporco non grasso", "Più semplici e leggere da gestire"],
     "tags": "Edilizia, agricoltura, piazzali",
-    "img": "tipologia-acqua-fredda",
-    "pos": "70% 50%"
+    "img": "tipologia-acqua-fredda2",
+    "pos": "38% 50%"
    },
    {
     "id": "acqua-calda",
