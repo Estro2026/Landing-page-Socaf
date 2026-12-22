@@ -92,3 +92,4 @@
 | 22/12/2026 | G4 | Settori spazzatrici: testo sopra le foto «anche tablet» | APPROVATO (Sara) | responsive-device |
 | 22/12/2026 | G4 | «sopra modelli vedo un po' di spazio di troppo» (spazzatrici, idropulitrici, lavapavimenti); lavapavimenti: «troppo spazio sopra /settori e /modelli» | APPROVATO (Sara) | precision-layout-qa |
 | 22/12/2026 | G4 | Foto allegate in chat: idropulitrici PSL 200-15 / 200-21 («corretto l'appoggio sul piano»), settori Autolavaggi e flotte, Edilizia, Agricoltura e zootecnia; lavapavimenti settori Retail e GDO, Imprese di pulizia e facility. In WebP, nel percorso di lavoro; su mobile testi sopra le immagini | APPROVATO (Sara) | image-curator, responsive-device |
+| 22/12/2026 | G4 | Lavapavimenti mobile, settori: «i testi su img devono essere in basso come negli elementi analoghi nelle altre landing» | APPROVATO (Sara) | responsive-device |

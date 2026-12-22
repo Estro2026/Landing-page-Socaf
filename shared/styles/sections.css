@@ -374,6 +374,9 @@ dt{font-size:.8125rem;color:var(--steel)}dd{margin:0;font-weight:700;font-varian
  .text-right{align-items:flex-end;justify-content:flex-start}.text-right .body{max-width:none}
  .text-right::after{background:linear-gradient(0deg,rgba(0,30,42,.92) 0%,rgba(0,30,42,.5) 34%,rgba(0,30,42,0) 58%)}
  .text-right>img{object-position:30% 0}
+ /* Lavapavimenti (Industria, Logistica): su mobile anche il testo «in alto» va in basso sulla sfumatura, come nelle altre landing */
+ .text-top{align-items:flex-end}
+ .text-top::after{background:linear-gradient(0deg,rgba(0,30,42,.92) 0%,rgba(0,30,42,.5) 34%,rgba(0,30,42,0) 58%)}
  .sector-grid.n4 .sector.photo{min-height:440px}
  .ft-cols{grid-template-columns:1fr}
  .faq-list{padding:4px 20px}
