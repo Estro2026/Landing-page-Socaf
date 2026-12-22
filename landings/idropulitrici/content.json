@@ -76,7 +76,7 @@
    {"id": "spl-200-201-tsi", "name": "SPL 200-201 TSI", "type": "acqua-calda", "kind": "Acqua calda", "specs": ["200 bar", "{{900 / 1.260 l/h}}", "Elettrica 400 V"], "img": "spl200-amb", "photo": true},
    {"id": "srl-super-200", "name": "SRL SUPER 200", "type": "acqua-calda", "kind": "Acqua calda", "specs": ["200 bar", "900 l/h", "Elettrica 400 V"], "img": "srl-super-200-amb", "photo": true},
    {"id": "hot-modus", "name": "HOT MODUS", "type": "impianti-fissi", "kind": "Impianti fissi", "specs": ["200 bar", "{{900 / 1.260 l/h}}", "Elettrica 400 V"], "img": "hot-modus-amb", "photo": true},
-   {"id": "psl-200-15-200-21", "name": "PSL 200-15 / 200-21", "type": "impianti-fissi", "kind": "Impianti fissi", "specs": ["{{90 / 150 bar}}", "{{480 / 720 l/h}}", "Elettrica monofase"], "img": "psl-200-amb", "photo": true},
+   {"id": "psl-200-15-200-21", "name": "PSL 200-15 / 200-21", "type": "impianti-fissi", "kind": "Impianti fissi", "specs": ["{{90 / 150 bar}}", "{{480 / 720 l/h}}", "Elettrica monofase"], "img": "psl-200-amb2", "photo": true},
    {"id": "hc-pro-13-l", "name": "HC PRO 13 L", "type": "autonome", "kind": "Autonome", "specs": ["250 bar", "1.080 l/h", "Motore a benzina"], "img": "hc-pro-13-amb", "photo": true}
   ]
  },
@@ -86,10 +86,10 @@
   "layout": "split",
   "items": [
    {"id": "officine-autofficine", "name": "Officine e autofficine", "text": "Grasso e olio via da mezzi, pezzi e pavimenti, con l'acqua calda e la pressione giusta.", "cta": "Parla con un consulente", "request": "consultation", "img": "settore-officine-amb", "text_pos": "left"},
-   {"id": "autolavaggi-flotte", "name": "Autolavaggi e flotte", "text": "Impianti fissi per lavare tutti i giorni, con assistenza rapida se qualcosa si ferma.", "cta": "Richiedi una consulenza", "request": "consultation", "img": null, "style": "red"},
+   {"id": "autolavaggi-flotte", "name": "Autolavaggi e flotte", "text": "Impianti fissi per lavare tutti i giorni, con assistenza rapida se qualcosa si ferma.", "cta": "Richiedi una consulenza", "request": "consultation", "img": "settore-autolavaggi-amb", "text_pos": "bottom"},
    {"id": "industria-alimentare", "name": "Industria e alimentare", "text": "Pulizia di impianti e reparti senza fermare la produzione, con manutenzione programmata.", "cta": "Richiedi un sopralluogo", "request": "site_visit", "img": "settore-industria-amb", "text_pos": "right"},
-   {"id": "edilizia", "name": "Edilizia", "text": "Macchine robuste e autonome per mezzi e attrezzature, anche in cantiere senza corrente.", "cta": "Richiedi informazioni", "request": "information", "img": null, "style": "glass"},
-   {"id": "agricoltura-zootecnia", "name": "Agricoltura e zootecnia", "text": "Fango e sporco organico via da stalle, mezzi e piazzali, con macchine fatte per l'uso intensivo.", "cta": "Richiedi informazioni", "request": "information", "img": null, "style": "red"}
+   {"id": "edilizia", "name": "Edilizia", "text": "Macchine robuste e autonome per mezzi e attrezzature, anche in cantiere senza corrente.", "cta": "Richiedi informazioni", "request": "information", "img": "settore-edilizia-amb", "text_pos": "bottom"},
+   {"id": "agricoltura-zootecnia", "name": "Agricoltura e zootecnia", "text": "Fango e sporco organico via da stalle, mezzi e piazzali, con macchine fatte per l'uso intensivo.", "cta": "Richiedi informazioni", "request": "information", "img": "settore-agricoltura-amb", "text_pos": "bottom"}
   ]
  },
  "offers": {

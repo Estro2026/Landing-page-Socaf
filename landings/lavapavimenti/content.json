@@ -24,9 +24,9 @@
  "sectors":{"title":"Una lavapavimenti per ogni modo di lavorare","intro":"Ogni settore ha i suoi tempi e i suoi spazi. Ecco come ti aiutiamo nel tuo.",
   "items":[
    {"id":"industria","name":"Industria","text":"Sopralluogo, demo e manutenzione programmata: puliamo i reparti senza fermare la produzione.","cta":"Richiedi un sopralluogo","request":"site_visit","img":"settore-industria-foto","text_pos":"top"},
-   {"id":"facility","name":"Imprese di pulizia e facility","text":"Macchine, noleggio, consumabili e assistenza prioritaria da un unico partner. Più efficienza, meno costi.","cta":"Richiedi una consulenza","request":"consultation","img":null,"style":"red"},
+   {"id":"facility","name":"Imprese di pulizia e facility","text":"Macchine, noleggio, consumabili e assistenza prioritaria da un unico partner. Più efficienza, meno costi.","cta":"Richiedi una consulenza","request":"consultation","img":"settore-facility-amb","text_pos":"bottom"},
    {"id":"horeca","name":"HORECA","text":"Lavapavimenti compatte e i-mop facili da usare, con detergenti e consumabili dallo stesso partner.","cta":"Parla con un consulente","request":"consultation","img":"settore-horeca-foto","text_pos":"right"},
-   {"id":"retail-gdo","name":"Retail e GDO","text":"Pavimenti impeccabili anche in orario di apertura, con noleggio, service e assistenza rapida.","cta":"Richiedi una soluzione","request":"solution","img":null,"style":"glass"},
+   {"id":"retail-gdo","name":"Retail e GDO","text":"Pavimenti impeccabili anche in orario di apertura, con noleggio, service e assistenza rapida.","cta":"Richiedi una soluzione","request":"solution","img":"settore-retail-amb","text_pos":"bottom"},
    {"id":"logistica","name":"Logistica e grandi superfici","text":"Lavapavimenti uomo a bordo per pulire grandi superfici senza rallentare i carrelli.","cta":"Richiedi una demo","request":"demo","img":"settore-logistica-foto","text_pos":"top"}
   ]},
  "offers":{"img":{"rental":"offerta-noleggio","used":"offerta-usato-restauro"},"pos":{"rental":"50% 50%","used":"36% 50%"},"minRatio":2.6,"title":"Oltre all'acquisto, altre soluzioni per le tue esigenze",

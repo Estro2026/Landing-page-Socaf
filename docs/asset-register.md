@@ -141,3 +141,8 @@ Non più usati in pagina (file lasciati in cartella): spazzatrici tipo-terra, ti
 
 Non più usati in pagina dopo il 21/12 (file lasciati in cartella): hero-cut (lavapavimenti); scontornati dei modelli idropulitrici (spl200, srl-super-200, hot-modus, psl-200, hc-pro-13; af-inox-200 resta nella CTA finale) e spazzatrici (tk506, sp1000, sp1500, sw3000, pb115, pb200); settore-officine, settore-industria (idropulitrici); settore-industria, settore-logistica, settore-piazzali (spazzatrici).
 | spazzatrici/assets/settore-comuni-electra (1403×1121) | foto Drive «Electra stradale — proposta di abbinamento» (link di Sara del 21/12/2026); macchina con marchio TENAX International, Electra 2.0 evos+, tenaxinternational.com | Settori, Comuni e multiservizi | approved (Sara), marchio terzo da confermare |
+| idropulitrici/assets/psl-200-amb2 (1000×800) | foto allegata da Sara in chat il 22/12/2026, originale 2000×1600, «corretto l'appoggio sul piano»; sostituisce psl-200-amb | Modelli, PSL 200-15 / 200-21 | approved (Sara) |
+| idropulitrici/assets/settore-{autolavaggi,edilizia,agricoltura}-amb (1500×1000) | foto allegate da Sara in chat il 22/12/2026, originali 1536×1024 | Settori | approved (Sara) |
+| lavapavimenti/assets/settore-{facility,retail}-amb (1500×1000) | foto allegate da Sara in chat il 22/12/2026, originali 1536×1024 | Settori, Imprese di pulizia e facility; Retail e GDO | approved (Sara) |
+
+Non più usato in pagina dopo il 22/12 (file lasciato in cartella): idropulitrici/assets/psl-200-amb.
