@@ -20,7 +20,7 @@
  "types": {
   "title": "Quale spazzatrice ti serve?",
   "intro": "Dipende da quanto è grande l'area, se è interna o esterna e da che sporco devi raccogliere.",
-  "note": "Alimentazione e autonomia cambiano da modello a modello: le trovi nella sezione 5. Il filtro a cartuccia o a sacco trattiene la polvere e migliora l'aria dell'ambiente.",
+  "note": "Ogni modello offre caratteristiche diverse in termini di alimentazione e autonomia. I sistemi di filtraggio, a cartuccia o a sacco, trattengono la polvere e contribuiscono a mantenere l'ambiente di lavoro più pulito.",
   "cta": "Non sai quale scegliere? Parla con un consulente",
   "items": [
    {
@@ -197,11 +197,11 @@
    "plans": [
     [
      "Breve termine, da 1 giorno a 6 mesi",
-     "formazione all'uso e assistenza con materiali di consumo incluse."
+     "Formazione all'uso, assistenza e materiali di consumo inclusi."
     ],
     [
      "Full Rent, da 24 a 60 mesi",
-     "in più consegna e manutenzione, in un unico canone."
+     "Nel canone sono comprese anche consegna e manutenzione."
     ]
    ],
    "cta": "Richiedi preventivo"
@@ -221,7 +221,7 @@
    ],
    [
     "Uomo a terra o uomo a bordo?",
-    "La uomo a terra va bene per superfici piccole e medie e per gli spazi stretti. Sopra qualche migliaio di metri quadrati conviene la uomo a bordo, che copre più superficie in meno tempo."
+    "La uomo a terra va bene per superfici piccole e medie e per gli spazi stretti. Sopra qualche migliaio di metri quadrati conviene scegliere una spazzatrice uomo a bordo, che copre più superficie in meno tempo."
    ],
    [
     "Si può usare all'esterno?",

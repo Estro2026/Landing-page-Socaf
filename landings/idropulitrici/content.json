@@ -38,8 +38,8 @@
    }
   ],
   "others": "Le altre tipologie",
-  "note": "Le versioni elettriche sono monofase per i lavori più leggeri e trifase per l'uso industriale intensivo.",
-  "cta": "Non sai quale scegliere? Parla con un consulente",
+  "note": "Le versioni elettriche sono disponibili con alimentazione monofase o trifase, in base alla potenza richiesta e all'intensità di utilizzo.",
+  "cta": "Hai dubbi sulla soluzione più adatta? Parla con un consulente",
   "items": [
    {
     "id": "alte-prestazioni",
@@ -101,8 +101,8 @@
    "title": "Noleggio",
    "lead": "Noleggi tutte le idropulitrici del catalogo, impianti fissi compresi, senza immobilizzare capitale.",
    "plans": [
-    ["Breve termine, da 1 giorno a 6 mesi", "formazione all'uso e assistenza con materiali di consumo incluse."],
-    ["Full Rent, da 24 a 60 mesi", "in più consegna e manutenzione, in un unico canone."]
+    ["Breve termine, da 1 giorno a 6 mesi", "Formazione all'uso, assistenza e materiali di consumo inclusi."],
+    ["Full Rent, da 24 a 60 mesi", "Nel canone sono comprese anche consegna e manutenzione."]
    ],
    "cta": "Richiedi preventivo"
   },
